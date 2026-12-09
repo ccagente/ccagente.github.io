@@ -1,6 +1,40 @@
 [
  {
   "data": "2026-12-09",
+  "hora": "12:38",
+  "conferidas": 8,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "sem novidade",
+   "fns": "sem novidade",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "ok"
+  },
+  "analise": "Coleta complementar do dia. O destaque é a nova Ordem de Pagamento de Parcerias (OPP) do Transferegov.br, que aparece no post do Fundo Nacional de Saúde e no guia do Conasems. A OPP muda a forma de pagar convênios, parcerias e Emendas Pix; a última região, o Sudeste, entra em 14/12. Exige conta bancária regular e usuário com gov.br nível Ouro. Nenhum valor para os municípios atendidos foi informado. O Conasems também trouxe a ampliação da vacina HPV para pessoas com HIV/aids e usuárias de PrEP acima de 45 anos (3 doses). A Sesab teve duas experiências selecionadas sobre câncer do colo do útero, só para conhecimento. A Legislação Diária de 09/12 já estava toda registrada e a CIB-BA segue na resolução 318. A nota do FNS sobre o documento CIB no InvestSUS é de setembro de 2025 e ficou de fora.",
+  "acoes": [
+   {
+    "texto": "Conferir nos municípios atendidos que recebem emendas ou convênios se a conta da parceria está regular e se o responsável tem gov.br nível Ouro, antes da OPP chegar à região.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Repassar a Nota Técnica Conjunta nº 10/2026 (vacina HPV) às UBS e serviços de HIV/PrEP.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Pedir à Sesab o manual do teste DNA-HPV quando sair.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Nenhuma fonte falhou.",
+   "Legislação Diária e notícias do Conasems lidas pela API pública do portal."
+  ]
+ },
+ {
+  "data": "2026-12-09",
   "hora": "12:40",
   "conferidas": 8,
   "status": {

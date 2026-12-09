@@ -1,5 +1,281 @@
 [
  {
+  "id": "ig-DgigvyAM1Zu",
+  "fonte": "ig",
+  "data": "2026-12-04",
+  "coletado": "2026-12-09",
+  "tipo": "Post",
+  "numero": "@fundonacionalsaude",
+  "orgao": "Instagram @fundonacionalsaude",
+  "titulo": "Nova Ordem de Pagamento de Parcerias (OPP) no Transferegov.br",
+  "tema": "Sistemas de informação",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Fundo Nacional de Saúde avisa que o Transferegov.br está implantando, por etapas, a nova Ordem de Pagamento de Parcerias (OPP). Ela permite emitir e acompanhar ordens de pagamento na plataforma.",
+  "pontos": [
+   "Vale para os módulos Gestão de Parcerias e Transferências Especiais.",
+   "Antes de operar: conta bancária da parceria aberta e regularizada.",
+   "O usuário responsável precisa de conta gov.br nível Ouro.",
+   "No módulo Gestão de Parcerias há uma autorização final no banco.",
+   "Dúvidas: 0800 978 9008, de segunda a sexta, das 8h às 18h."
+  ],
+  "impacto": "Municípios que pagam convênios, parcerias e emendas pelo Transferegov.br precisam ter conta e usuário prontos antes de a região entrar na OPP. Município atendido não é citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Legenda do post"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Gestores, o Transferegov.br está implantando, por etapas, a nova Ordem de Pagamento de Parcerias (OPP). A funcionalidade permite emitir ordens de pagamento na plataforma e acompanhar as operações, nos módulos Gestão de Parcerias e Transferências Especiais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Antes de operar, verifique se a conta bancária da parceria está aberta e regularizada e se o usuário responsável tem conta gov.br nível Ouro. No módulo Gestão de Parcerias, o fluxo também inclui uma autorização final no banco."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Consulte o cronograma da sua região no comunicado do MGI e o passo a passo nos manuais do Transferegov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dúvidas? 0800 978 9008, de segunda a sexta-feira, das 8h às 18h (horário de Brasília)."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Post no Instagram",
+    "url": "https://www.instagram.com/fundonacionalsaude/p/DgigvyAM1Zu/"
+   }
+  ],
+  "imagens": [
+   "data/img/ig-DgigvyAM1Zu.jpg"
+  ],
+  "link": "https://www.instagram.com/fundonacionalsaude/p/DgigvyAM1Zu/",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Não informado. Muda a forma de pagar, não o valor repassado.",
+   "afetados": "Secretarias e fundos municipais que executam parcerias e emendas pelo Transferegov.br.",
+   "riscos": "Conta bancária fechada ou irregular, ou usuário sem gov.br Ouro, pode travar pagamentos.",
+   "acoes": [
+    "Conferir se a conta da parceria está aberta e regularizada.",
+    "Conferir se o usuário responsável tem gov.br nível Ouro.",
+    "Ver o cronograma da região no comunicado do MGI."
+   ]
+  }
+ },
+ {
+  "id": "conasems-1540-guia-da-nova-ordem-de-pagamento-de-parceria",
+  "fonte": "conasems",
+  "data": "2026-12-04",
+  "coletado": "2026-12-09",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "CONASEMS",
+  "titulo": "Guia da nova Ordem de Pagamento de Parcerias (OPP): o que o gestor de saúde precisa saber",
+  "tema": "Sistemas de informação",
+  "municipios": [],
+  "prazo": "2026-12-14",
+  "resumo": "O MGI começou em novembro a implantação nacional da OPP, funcionalidade do Transferegov.br. O Conasems reuniu o que muda para os municípios. A última integração prevista, da região Sudeste, é em 14/12.",
+  "pontos": [
+   "OPP gera pagamentos direto no Transferegov.br e envia online aos bancos.",
+   "Vale para Gestão de Parcerias e Transferências Especiais (Emendas Pix).",
+   "Integração com Banco do Brasil, Caixa e Banco do Nordeste.",
+   "Implantação por região; Sudeste em 14/12.",
+   "MGI oferece webinários para órgãos municipais."
+  ],
+  "impacto": "Municípios atendidos que recebem emendas e convênios pelo Transferegov.br passam a pagar pela OPP quando a região entrar. Município atendido não é citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A forma como os municípios realizam pagamentos com recursos de transferências da União está passando por mudanças. O Ministério da Gestão e da Inovação em Serviços Públicos (MGI) iniciou, em novembro, a implementação nacional da nova Ordem de Pagamento de Parcerias, a OPP, funcionalidade integrada ao Transfergov.br que promete simplificar procedimentos e ampliar a transparência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A mudança merece atenção especial dos gestores municipais de saúde, especialmente daqueles que trabalham com recursos federais destinados à execução de políticas públicas, convênios, parcerias e emendas parlamentares."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para ajudar as secretarias municipais a compreenderem o novo funcionamento, o Conasems reuniu as principais informações e os pontos de atenção dessa novidade. Confira!"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O que é a nova Ordem de Pagamento de Parcerias?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Ordem de Pagamento de Parcerias (OPP) é uma funcionalidade do Transfergov.br, plataforma do Governo Federal utilizada para gerenciar transferências de recursos e parcerias com estados, municípios e organizações da sociedade civil organizada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na prática, a ferramenta permite que os pagamentos relacionados às parcerias sejam gerados diretamente no sistema e encaminhados, de forma on-line, às instituições oficiais para validação e execução. A nova sistemática contempla os módulos Gestão de Parcerias e Transferências Especiais, modalidade conhecida como “Emendas Pix”."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O que muda na prática para os Municípios?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma das principais mudanças está na integração entre o Transferegov.br e as instituições financeiras. Com a OPP, os procedimentos de pagamento passam a ser realizados diretamente pela plataforma, que encaminha as ordens às instituições bancárias para validação e processamento."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A ferramenta também incorpora mecanismos de segurança e controle, como níveis de autorização, segregação de funções e validações bancárias. Esses recursos contribuem para reduzir riscos de operações indevidas e fortalecer a rastreabilidade dos recursos públicos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A integração bancária ocorre com o Banco do Brasil, a Caixa Econômica Federal e o Banco do Nordeste, permitindo o retorno eletrônico das operações e o acompanhamento das movimentações financeiras diretamente pela plataforma."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A implantação da OPP está sendo realizada de maneira escalonada, por regiões. A última integração prevista é a da região sudeste, que deve acontecer no dia 14 de dezembro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para capacitar gestores e tirar dúvidas sobre a operação da nova ferramenta, o MGI oferece webinários voltados aos órgãos municipais, estaduais e federais. Você pode conferir a programação completa e os materiais de apoio no site do MGI."
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://portal.conasems.org.br/noticias/1540_guia-da-nova-ordem-de-pagamento-de-parcerias-o-que-muda-para-os-municipios-e-como-o-que-o-gestor-de-saude-precisa-saber",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Não informado. Afeta o fluxo de pagamento de recursos federais.",
+   "afetados": "Secretarias e fundos municipais de saúde com parcerias e emendas no Transferegov.br.",
+   "riscos": "Atraso em pagamentos se conta ou perfil de acesso não estiver regular.",
+   "acoes": [
+    "Ver no site do MGI a programação dos webinários.",
+    "Checar com o setor financeiro se a conta e os usuários estão prontos."
+   ]
+  }
+ },
+ {
+  "id": "conasems-1538-ministerio-da-saude-amplia-publico-da-vacin",
+  "fonte": "conasems",
+  "data": "2026-12-03",
+  "coletado": "2026-12-09",
+  "tipo": "Notícia",
+  "numero": "Nota Técnica Conjunta nº 10/2026-DATHI/DPNI/SVSA/MS",
+  "orgao": "CONASEMS",
+  "titulo": "Vacinação contra o HPV é ampliada para pessoas com HIV/aids e usuários de PrEP acima de 45 anos",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Ministério da Saúde ampliou a vacina HPV para pessoas vivendo com HIV/aids e usuárias de PrEP com mais de 45 anos, não vacinadas ou com esquema incompleto. São 3 doses (meses 0, 2 e 6).",
+  "pontos": [
+   "Vacina HPV quadrivalente, 3 doses: 0, 2 e 6 meses.",
+   "Oferta nas UBS, serviços de HIV e PrEP, CTA e RIE.",
+   "Aproveitar consultas de rotina e fazer busca ativa.",
+   "Registro nominal no SI-PNI, e-SUS APS ou RNDS, com CPF ou CNS."
+  ],
+  "impacto": "Municípios atendidos devem organizar a oferta e o registro das doses. Nenhum é citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde ampliou a vacinação contra o HPV para pessoas vivendo com HIV e/ou aids (PVHA) e pessoas em uso de profilaxia pré-exposição ao HIV (PrEP) com idade superior a 45 anos. A medida está prevista na Nota Técnica Conjunta nº 10/2026-DATHI/DPNI/SVSA/MS﻿ e traz novas orientações para a organização da estratégia nos municípios."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A ampliação contempla pessoas com mais de 45 anos que não foram vacinadas ou possuem esquema incompleto. O esquema prevê três doses da vacina HPV quadrivalente, aplicadas nos meses 0, 2 e 6."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para os gestores municipais, a orientação é organizar a oferta do imunizante nas Unidades Básicas de Saúde (UBS), serviços especializados em HIV, serviços de PrEP, Centros de Testagem e Aconselhamento (CTA) e Rede de Imunobiológicos para Pessoas com Situações Especiais (RIE)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Nota Técnica recomenda aproveitar consultas e atendimentos de rotina para identificar pessoas elegíveis, verificar a situação vacinal e realizar a busca ativa. Para pessoas vivendo com HIV, é necessária indicação de profissional de saúde. Para usuários do PrEP, a indicação profissional ou a apresentação de comprovante de uso da profilaxia permite o acesso à vacinação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Outro ponto de atenção é o registro das doses: a aplicação deve ser registrada nominalmente no SI-PNI, e-SUS APS ou sistema integrado à RNDS, com identificação pelo CPF ou Cartão Nacional de Saúde (CNS), permitindo o acompanhamento da conclusão do esquema vacinal."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A iniciativa reforça a integração entre as ações de imunização e prevenção combinada, ampliando o acesso à proteção contra o HPV no SUS."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/04299b46794c.jpg"
+  ],
+  "link": "https://portal.conasems.org.br/noticias/1538_ministerio-da-saude-amplia-publico-da-vacinacao-contra-o-hpv-confira-orientacoes-para-municipios",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Não informado.",
+   "afetados": "Secretarias municipais de saúde, UBS e serviços de HIV/PrEP.",
+   "riscos": "Doses sem registro nominal não permitem acompanhar o esquema completo.",
+   "acoes": [
+    "Repassar a nota técnica às UBS e aos serviços de HIV e PrEP.",
+    "Garantir o registro nominal das doses."
+   ]
+  }
+ },
+ {
+  "id": "sesab-sesab-tem-duas-experiencias-selecionadas-em-semina",
+  "fonte": "sesab",
+  "data": "2026-12-07",
+  "coletado": "2026-12-09",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "SESAB",
+  "titulo": "Sesab tem duas experiências selecionadas em seminário nacional sobre câncer do colo do útero",
+  "tema": "Atenção primária",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Duas experiências da Sesab foram escolhidas entre 15 de 61 inscritas no seminário do Ministério da Saúde, OPAS e Banco Mundial (1º e 2/12, Brasília). Uma é um painel de BI do rastreamento; a outra, um manual para trocar a citologia pelo teste DNA-HPV.",
+  "pontos": [
+   "Painel de BI para monitorar o rastreamento na Bahia.",
+   "Manual estadual para implantar o teste molecular DNA-HPV nos municípios.",
+   "Itabuna teve uma terceira experiência baiana selecionada."
+  ],
+  "impacto": "O manual do DNA-HPV deve orientar os municípios na mudança do exame. Nenhum município atendido é citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A Secretaria da Saúde do Estado da Bahia (SESAB) teve duas experiências exitosas selecionadas para o Seminário Nacional de Experiências Exitosas em Cuidado Integral para o Controle do Câncer do Colo do Útero, realizado nos dias 1º e 2 de dezembro de 2026, em Brasília (DF). Promovido pelo Ministério da Saúde, pela Organização Pan-Americana da Saúde (OPAS) e pelo Banco Mundial, o evento reuniu iniciativas de diferentes estados brasileiros voltadas ao fortalecimento das estratégias de prevenção e controle da doença."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As experiências da SESAB integram o conjunto de 15 iniciativas selecionadas entre 61 inscritas no edital nacional, que contemplou propostas de diferentes regiões do país. A Bahia teve ainda uma terceira experiência selecionada, desenvolvida pela Secretaria Municipal de Saúde de Itabuna, ampliando a representação do estado no encontro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma das iniciativas estaduais selecionadas foi o “Painel de Business Intelligence para monitoramento do rastreamento do câncer do colo do útero na Bahia”, que apresenta uma estratégia transversal de fortalecimento da linha de cuidado. A ferramenta possibilita a integração e a visualização de informações e indicadores relacionados ao rastreamento, contribuindo para o acompanhamento das ações e subsidiando os processos de planejamento, monitoramento e tomada de decisão pelos gestores do Sistema Único de Saúde (SUS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A segunda experiência, intitulada “Da citologia ao DNA-HPV: elaboração de um manual estadual de implantação do rastreamento organizado do câncer do colo do útero por teste molecular de DNA-HPV”, aborda a transição do modelo tradicional de rastreamento, realizado pelo exame citopatológico (Papanicolau), para o teste molecular DNA-HPV, que identifica a presença de tipos do papilomavírus humano associados ao desenvolvimento do câncer do colo do útero. A mudança representa um avanço na estratégia de rastreamento, ao possibilitar a identificação precoce da infecção pelo vírus antes mesmo do aparecimento de alterações celulares. O manual foi elaborado para orientar gestores e profissionais de saúde na implementação do novo método nos municípios baianos, apoiando a organização dos fluxos assistenciais e a continuidade do cuidado das mulheres."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O desenvolvimento das experiências contou com a atuação integrada de diferentes áreas técnicas da SESAB, envolvendo a Diretoria de Gestão do Cuidado (DGC) através da Área Técnica de Saúde da Mulher, a Diretoria de Atenção Básica (DAB), a Coordenação de Gestão de Tecnologia da Informação e Comunicação em Saúde (CGTICS), Diretoria de Atenção Especializada (DAE) e o Laboratório Central de Saúde Pública Prof. Gonçalo Moniz (LACEN) . A articulação entre essas áreas reforça a importância do trabalho colaborativo na construção de estratégias para qualificar a gestão e fortalecer a atenção integral à saúde das mulheres."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A seleção das experiências no cenário nacional representa o reconhecimento das iniciativas desenvolvidas pela SESAB e reforça o compromisso do estado com a qualificação do rastreamento, a organização da rede de atenção e a continuidade do cuidado. As estratégias também contribuem para o avanço das ações de prevenção e controle do câncer do colo do útero, em consonância com os esforços nacionais e internacionais para a eliminação da doença como problema de saúde pública."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/69fc89ffa8e6.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159657/sesab-tem-duas-experiencias-selecionadas-em-seminario-nacional-sobre-o",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Não informado.",
+   "afetados": "Gestores e equipes de atenção primária que fazem rastreamento.",
+   "riscos": "Nenhum identificado.",
+   "acoes": [
+    "Pedir à Sesab o manual do DNA-HPV quando for publicado."
+   ]
+  }
+ },
+ {
   "id": "dou-12645-gm",
   "fonte": "legis",
   "data": "2026-12-08",
