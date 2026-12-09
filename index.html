@@ -208,6 +208,13 @@ td.n{text-align:right}
 .rs{margin-top:14px}.rs summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--brand);min-height:36px;padding:8px 0}
 .rs p{margin:4px 0 0;color:var(--ink2);font-size:14.5px}
 @media(max-width:640px){.ola{padding:18px 16px}.ola h1{font-size:22px}}
+.av{display:grid;grid-template-columns:1fr auto;gap:8px 16px;align-items:center;background:#e7f0ef;border:1px solid #c9dedc;border-radius:var(--r);padding:16px 18px;margin-bottom:20px}
+.av b{font-size:15px}.av p{margin:2px 0 0;color:var(--ink2);font-size:14px}
+.av .av-out{grid-column:1/-1}.av-out:empty{display:none}
+.av-out p{margin:0 0 8px;font-size:14px}.av-out .err{color:var(--mun)}
+.cod{width:100%;font:13px/1.4 ui-monospace,Consolas,monospace;border:1px solid var(--line);border-radius:8px;padding:8px;background:#fff;resize:none;word-break:break-all}
+.bts{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+@media(max-width:640px){.av{grid-template-columns:1fr}}
 /* Impacto */
 .nv{font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;white-space:nowrap;border:1px solid}
 .nv.Alto{background:var(--munbg);color:var(--mun);border-color:#fecdca}
@@ -348,6 +355,7 @@ function hoje(){
     return `<li class="${ok?"ok":""}"><label><input type="checkbox" data-k="${key}" ${ok?"checked":""} onchange="localStorage.setItem(this.dataset.k,this.checked?'1':'');this.closest('li').classList.toggle('ok',this.checked)"><span>${esc(a.texto)}</span></label><span class="nv ${esc(a.nivel)}">${esc(a.nivel)}</span></li>`}).join("")}</ul>`:""}
   ${ult?.analise?`<details class="rs"><summary>Resumo completo do dia</summary><p>${esc(ult.analise)}</p></details>`:""}
   </section>
+  ${localStorage.getItem("avisoCodigo")?"":`<div class="av"><div><b>Receba o resumo das 10h no celular</b><p>Um aviso do CC Agente por dia, com o destaque e as tarefas.</p></div><button class="btn" type="button" data-aviso>Ativar avisos</button><div class="av-out" aria-live="polite"></div></div>`}
   <div class="kpis">
     <div class="kpi"><span>Novidades</span><b>${novas.length}</b></div>
     <div class="kpi m"><span>Citam municípios</span><b>${novas.filter(temMun).length}</b></div>
@@ -422,6 +430,14 @@ function fontes(){
   <div class="two"><label>Categoria<select id="fCat">${CATS.map(c=>`<option>${c}</option>`).join("")}</select></label>
   <label>O que acompanhar<input id="fFoco" placeholder="Ex.: portarias, editais, prazos"></label></div>
   <div class="err" id="fErr" role="alert"></div><div><button class="btn" type="submit">Enviar pedido de nova fonte</button></div></form>
+  <div class="frm" id="avBox"><h2>Avisos no celular</h2>
+  <p>Ative neste celular para receber todo dia, depois da coleta das 10h, o resumo do CC Agente.</p>
+  <div><button class="btn" type="button" data-aviso>${localStorage.getItem("avisoCodigo")?"Mostrar o código deste celular":"Ativar avisos neste celular"}</button></div>
+  <div class="av-out" aria-live="polite"></div></div>
+  <form class="frm" id="frmAv" novalidate><h2>Cadastrar celular que vai receber avisos</h2>
+  <p>Cole o código que chegou pelo WhatsApp. O cadastro é feito uma vez por celular.</p>
+  <label>Código de avisos<textarea id="avCod" rows="3" required placeholder="CCA1:..."></textarea></label>
+  <div class="err" id="avErr" role="alert"></div><div><button class="btn" type="submit">Cadastrar celular</button></div></form>
   <form class="frm" id="frmIg" novalidate><h2>Enviar post do Instagram</h2>
   <p>Cole o link de um post ou reel. Na coleta seguinte, o agente lê a legenda e a imagem e monta a ficha com o impacto.</p>
   <label>Link do post<input id="igUrl" type="url" required placeholder="https://www.instagram.com/p/..."></label>
@@ -512,6 +528,30 @@ function pdf(titulo,itens,extra){
   <div class="pr">ccassessoriasaudepublica@gmail.com • (75) 99991-4400 • @ccassessoria</div>`;
   setTimeout(()=>window.print(),150);
 }
+const VAPID="BMQM5D0XBL-cyVD5VtpHy73uv7e9y7BJacJCbQ5kEwVEQTXh2jkTBsNboYzkM2l0WutPFBkCVBd5PlWNYJamfNo";
+const b64u=t=>{t=t.replace(/-/g,"+").replace(/_/g,"/");const r=atob(t+"=".repeat((4-t.length%4)%4));return Uint8Array.from(r,c=>c.charCodeAt(0))};
+async function ativarAviso(out,bt){
+  const say=t=>out.innerHTML=`<p class="err">${t}</p>`;
+  if(!("serviceWorker"in navigator&&"PushManager"in window&&"Notification"in window)){say("Este navegador não recebe avisos. No iPhone, instale o CC Agente na tela inicial (Compartilhar, Adicionar à Tela de Início) e abra por lá.");return}
+  bt.disabled=true;
+  try{
+    const p=await Notification.requestPermission();
+    if(p!=="granted"){say("Os avisos foram bloqueados. Libere as notificações deste site nas configurações do navegador e tente de novo.");return}
+    const reg=await navigator.serviceWorker.ready;
+    const sub=await reg.pushManager.getSubscription()||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID)});
+    const code="CCA1:"+btoa(JSON.stringify(sub.toJSON())).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+    localStorage.setItem("avisoCodigo",code);
+    reg.showNotification("CC Agente",{body:"Avisos ligados. O resumo do dia chega aqui depois da coleta das 10h.",icon:"icon.png"});
+    mostraCodigo(out,code);
+  }catch(e){say("Não foi possível ativar os avisos agora. Tente de novo em instantes.")}
+  finally{bt.disabled=false}
+}
+function mostraCodigo(out,code){
+  out.innerHTML=`<p><b>Avisos ligados neste celular.</b> Falta um passo, feito uma vez só: mande este código para o Caio pelo WhatsApp.</p>
+  <textarea class="cod" readonly rows="3">${esc(code)}</textarea>
+  <div class="bts"><a class="btn" href="https://wa.me/?text=${encodeURIComponent("Código de avisos do CC Agente: "+code)}" target="_blank" rel="noopener">Enviar pelo WhatsApp</a><button class="btn o" type="button" data-copy>Copiar código</button></div>`;
+  out.querySelector("[data-copy]").onclick=async ev=>{try{await navigator.clipboard.writeText(code);ev.target.textContent="Copiado"}catch(_){const t=out.querySelector("textarea");t.select()}};
+}
 function rota(){
   const h=decodeURIComponent(location.hash.slice(1))||"hoje";let v=h,html;
   if(h.startsWith("f-")){html=ficha(h.slice(2));v=""}
@@ -528,6 +568,10 @@ function rota(){
   const fi=document.getElementById("frmIg");if(fi)fi.onsubmit=e=>{e.preventDefault();const u=document.getElementById("igUrl").value.trim();
     if(!/^https:\/\/(www\.)?instagram\.com\/(p|reel)\//.test(u.replace(/instagram\.com\/[^/]+\/(p|reel)\//,"instagram.com/$1/"))){document.getElementById("igErr").textContent="Cole um link de post ou reel do Instagram.";return}
     window.open(`https://github.com/${REPO}/issues/new?labels=instagram-post&title=${encodeURIComponent("Post do Instagram")}&body=${encodeURIComponent(u)}`,"_blank","noopener")};
+  app.querySelectorAll("[data-aviso]").forEach(bt=>bt.onclick=()=>{const out=bt.closest(".av,.frm").querySelector(".av-out");const c=localStorage.getItem("avisoCodigo");c?mostraCodigo(out,c):ativarAviso(out,bt)});
+  const fa=document.getElementById("frmAv");if(fa)fa.onsubmit=e=>{e.preventDefault();const c=document.getElementById("avCod").value.replace(/\s+/g,"");
+    if(!/^CCA1:[A-Za-z0-9_-]{60,}$/.test(c)){document.getElementById("avErr").textContent="Código inválido. Ele começa com CCA1: e é longo; copie inteiro.";return}
+    window.open(`https://github.com/${REPO}/issues/new?labels=push-inscricao&title=${encodeURIComponent("Celular para avisos")}&body=${encodeURIComponent(c)}`,"_blank","noopener")};
   const pf=document.getElementById("pdfF");if(pf)pf.onclick=()=>pdf("Ficha informativa",[F.find(x=>x.id===h.slice(2))]);
 }
 document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>location.hash=b.dataset.v);
