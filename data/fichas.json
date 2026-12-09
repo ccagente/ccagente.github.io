@@ -4747,5 +4747,323 @@
     "Compartilhar o webdoc com as coordenações da APS."
    ]
   }
+ },
+ {
+  "coletado": "2026-12-09",
+  "altera": "",
+  "prazo": "",
+  "anexos": [],
+  "municipios": [
+   "São Sebastião do Passé"
+  ],
+  "id": "sesab-bahia-ocupa-11a-posicao-no-pais-em-casos-de-mpox",
+  "fonte": "sesab",
+  "data": "2026-12-04",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "SESAB",
+  "titulo": "Bahia é a 11ª do país em casos de mpox em 2026; São Sebastião do Passé tem 2 casos",
+  "tema": "Vigilância",
+  "resumo": "A Sesab divulgou o cenário de mpox na Bahia: 28 casos confirmados em 2026, 12% a mais que em 2025. Salvador tem 16 casos. São Sebastião do Passé aparece com 2 casos confirmados.",
+  "pontos": [
+   "Bahia está em 11º lugar no país (dados do painel do Ministério da Saúde até 03/12/2026).",
+   "Salvador concentra 16 dos 28 casos confirmados.",
+   "Feira de Santana, São Sebastião do Passé e Vitória da Conquista têm 2 casos cada.",
+   "A Divep orienta notificar de imediato os casos suspeitos, investigar contatos e coletar amostras (Lacen-BA)."
+  ],
+  "impacto": "São Sebastião do Passé, município atendido, tem 2 casos confirmados: a vigilância local precisa notificar, investigar contatos e coletar amostras.",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Bahia ocupa a 11ª posição no país em casos de mpox em 2026"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Salvador concentra 16 dos 28 casos confirmados."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Bahia ocupa a 11ª posição no país em casos de mpox em 2026, segundo o painel de monitoramento do Ministério da Saúde. O ranking reúne casos confirmados e prováveis, com dados até 3 de dezembro. São Paulo, Rio de Janeiro e Ceará lideram a classificação nacional."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No levantamento estadual, Salvador concentra 16 dos 28 casos confirmados. Os dados constam na atualização do cenário epidemiológico divulgada pela Secretaria da Saúde do Estado (Sesab) nesta sexta-feira (4). As confirmações cresceram 12% na comparação com o ano passado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Fora da capital, Feira de Santana, São Sebastião do Passé e Vitória da Conquista têm dois casos cada. Euclides da Cunha, Mata de São João, Queimadas e São Francisco do Conde registram um caso cada. O balanço inclui ainda dois residentes de outros estados, um de São Paulo e outro do Rio de Janeiro, cujos casos foram notificados na Bahia."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Diretoria de Vigilância Epidemiológica do Estado (Divep) orienta os serviços de saúde a notificar imediatamente os casos suspeitos. A recomendação inclui a investigação dos contatos próximos e a coleta de amostras para diagnóstico, conforme as orientações do Laboratório Central de Saúde Pública da Bahia (Lacen-BA)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quem apresentar bolhas ou feridas na pele sem causa conhecida deve procurar uma unidade de saúde, mesmo sem febre. Até a avaliação, a orientação é evitar contato físico próximo, inclusive relações sexuais, e não compartilhar roupas, toalhas ou lençóis. Pessoas que tiveram contato próximo com alguém com suspeita ou confirmação de mpox também devem se dirigir a um serviço de saúde."
+   }
+  ],
+  "imagens": [
+   "data/img/d4c24f0a15fc.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159650/bahia-ocupa-11a-posicao-no-pais-em-casos-de-mpox-em-2026",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Sem efeito financeiro direto informado.",
+   "afetados": "Vigilância epidemiológica e atenção básica de São Sebastião do Passé; demais municípios atendidos sem casos citados.",
+   "riscos": "Casos sem notificação ou sem investigação de contatos podem gerar novos casos.",
+   "acoes": [
+    "Confirmar com a vigilância de São Sebastião do Passé a notificação, o isolamento e a busca de contatos dos 2 casos.",
+    "Reforçar com as equipes dos demais municípios atendidos a notificação imediata de casos suspeitos."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-09",
+  "altera": "",
+  "prazo": "",
+  "anexos": [],
+  "municipios": [],
+  "id": "sesab-casos-graves-de-covid-19-caem-59-na-bahia-em-2026",
+  "fonte": "sesab",
+  "data": "2026-12-09",
+  "tipo": "Notícia",
+  "orgao": "SESAB",
+  "numero": "",
+  "titulo": "Casos graves de Covid-19 caem 59% na Bahia; 335 mil doses começam a ser distribuídas hoje",
+  "tema": "Vigilância",
+  "resumo": "Os casos graves de Covid-19 na Bahia caíram 58,9% em 2026 e os óbitos, 79,5%. A Sesab recebeu 335.010 doses de vacina e a distribuição aos municípios começa em 09/12/2026.",
+  "pontos": [
+   "Casos graves (SRAG por Covid) caíram 58,9%; óbitos caíram 79,5% (até a 48ª semana epidemiológica).",
+   "SRAG total caiu 21,3% nos casos e 41,5% nos óbitos.",
+   "335.010 doses de vacina contra Covid-19 para grupos prioritários a partir de 12 anos.",
+   "Distribuição aos municípios começa em 09/12/2026.",
+   "A Bahia está fora do grupo de estados em nível de alerta ou risco para SRAG (InfoGripe/Fiocruz)."
+  ],
+  "impacto": "Os municípios atendidos vão receber doses de Covid-19 a partir de hoje, sem quantidade por município informada. Vale conferir o recebimento e vacinar os grupos prioritários.",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Casos graves de Covid-19 caem 59% na Bahia em 2026"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Bahia registra queda de 58,9% nos casos graves de Covid-19 no acumulado de 2026, na comparação com o mesmo período de 2025. Os óbitos pela doença recuaram 79,5%. Os dados constam do boletim da Secretaria da Saúde do Estado (Sesab), atualizado nesta segunda-feira (7), com as notificações de Síndrome Respiratória Aguda Grave (SRAG) até a 48ª semana epidemiológica."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para reforçar a vacinação, a Sesab recebeu do Ministério da Saúde 335.010 doses de vacinas contra a Covid-19, destinadas aos grupos prioritários a partir dos 12 anos de idade. A distribuição aos municípios começa nesta quarta-feira (9)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“O cenário de 2026 é muito diferente do que vivemos no ano passado. A Bahia tem menos casos graves e menos mortes por Covid-19”, afirma a secretária da Saúde do Estado, Roberta Santana."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O recuo acompanha o quadro geral das síndromes respiratórias graves. O total de casos de SRAG na Bahia diminuiu 21,3% e o de óbitos, 41,5%. A influenza também apresenta redução, de 32,5% nos casos graves e de 71,1% nas mortes. Outros vírus respiratórios respondem por 51,7% dos casos de SRAG registrados no ano, com destaque para rinovírus e vírus sincicial respiratório."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Vigilância e prevenção"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Bahia permanece fora do grupo de estados com incidência geral de SRAG em nível de alerta ou risco. A informação consta do boletim InfoGripe, da Fiocruz."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As maiores incidências por faixa etária estão entre bebês menores de um ano e pessoas com 80 anos ou mais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A vacina está disponível no SUS e protege contra formas graves, hospitalizações e mortes pelas variantes em circulação. “A vigilância acompanha os dados toda semana, em todas as regiões do estado. A vacina é a principal proteção contra as formas graves, e crianças, gestantes e idosos precisam estar com o esquema em dia”, diz Roberta Santana."
+   }
+  ],
+  "imagens": [
+   "data/img/cd270747b06b.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159659/casos-graves-de-covid-19-caem-59-na-bahia-em-2026",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem efeito financeiro direto.",
+   "afetados": "Salas de vacina e vigilância de todos os municípios baianos, inclusive os 10 atendidos.",
+   "riscos": "Perda de doses por demora na retirada ou na aplicação; baixa cobertura em crianças, gestantes e idosos.",
+   "acoes": [
+    "Perguntar à regional de saúde quando e quantas doses cada município atendido vai receber.",
+    "Orientar as secretarias a priorizar crianças, gestantes e idosos."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-09",
+  "altera": "",
+  "prazo": "",
+  "anexos": [],
+  "municipios": [],
+  "id": "ms-mais-medicos-rede-colaborativa-pesquisas-2026",
+  "fonte": "ms",
+  "data": "2026-12-08",
+  "tipo": "Notícia",
+  "orgao": "Ministério da Saúde",
+  "numero": "",
+  "titulo": "Pesquisa do Mais Médicos 2026: 86,7% dos gestores municipais estão satisfeitos",
+  "tema": "Atenção primária",
+  "resumo": "Reunião da Rede Colaborativa de Pesquisas do Mais Médicos apresentou a Pesquisa de Satisfação 2026. A satisfação dos médicos chegou a 74,8%, a maior da série, e a dos gestores municipais, a 86,7%.",
+  "pontos": [
+   "Satisfação dos médicos: 74,8% em 2026 (64,1% em 2024; 72,8% em 2025).",
+   "62,6% dos médicos recomendariam o programa.",
+   "Satisfação dos gestores municipais: 86,7%.",
+   "Edital de Experiências Exitosas: de 5 convites em 2024 para 122 submissões em 2026."
+  ],
+  "impacto": "Sem ação exigida. Indica estabilidade do Mais Médicos, que apoia a atenção primária dos municípios atendidos.",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Ministério da Saúde debate resultados de pesquisas e avanços do Programa Mais Médicos durante encontro da Rede Colaborativa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde realizou, em Brasília, a 4ª Reunião da Rede Colaborativa das Pesquisas sobre o Programa Mais Médicos, organizada pela SGTES/MS, com universidades e instituições de pesquisa parceiras."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Foram apresentadas as ações de 2026 para ampliar o uso de evidências na gestão do programa: consolidação da Rede Colaborativa, projeto TraduzSUS, livro dos 13 anos do Mais Médicos e crescimento do Edital de Experiências Exitosas (de cinco convites em 2024 para 122 submissões em 2026)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Pesquisa de Satisfação 2026, coordenada por Paloma Palmieri Alves (Fiocruz), registrou 74,8% de satisfação dos médicos, acima de 2024 (64,1%) e 2025 (72,8%). Entre os gestores municipais, a satisfação chegou a 86,7%. Os aspectos mais bem avaliados foram a contribuição do programa para as condições de saúde da população (87,5%), a formação dos profissionais (86,6%) e o desempenho dos médicos (82,2%)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Texto completo no link oficial."
+   }
+  ],
+  "imagens": [
+   "data/img/f43b1e3ec645.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-debate-resultados-de-pesquisas-e-avancos-do-programa-mais-medicos-durante-encontro-da-rede-colaborativa",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem efeito financeiro.",
+   "afetados": "Gestores e médicos do Mais Médicos.",
+   "riscos": "Nenhum identificado.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-09",
+  "altera": "",
+  "prazo": "",
+  "anexos": [],
+  "municipios": [],
+  "id": "ms-base-regional-forca-nacional-do-sus-fortaleza",
+  "fonte": "ms",
+  "data": "2026-12-08",
+  "tipo": "Notícia",
+  "orgao": "Ministério da Saúde",
+  "numero": "",
+  "titulo": "Força Nacional do SUS inaugura 8ª base regional, em Fortaleza",
+  "tema": "Gestão",
+  "resumo": "O Ministério inaugurou em Fortaleza (CE) a oitava base regional da Força Nacional do SUS. A base de Salvador já funciona; a de Recife será inaugurada nos próximos dias.",
+  "pontos": [
+   "Fortaleza atende Ceará, Piauí e Maranhão.",
+   "Já há bases em Porto Alegre, Rio, Salvador, Manaus, Porto Velho, Campo Grande e Belém.",
+   "2023 a 2026: 104 missões, 2,4 mil profissionais, 86,9 mil atendimentos."
+  ],
+  "impacto": "A base de Salvador pode apoiar a Bahia, incluindo os municípios atendidos, em desastres e emergências.",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Ministério da Saúde inaugura base regional da Força Nacional do SUS em Fortaleza (CE)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde inaugurou, em 08/12/2026, a base regional da Força Nacional do SUS em Fortaleza (CE), para reforçar a resposta a emergências em saúde pública no Ceará, Piauí e Maranhão, incluindo eventos climáticos extremos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É a oitava base regional do país. Já foram inauguradas Porto Alegre (RS), Rio de Janeiro (RJ), Salvador (BA), Manaus (AM), Porto Velho (RO), Campo Grande (MS) e Belém (PA). A nona, em Recife (PE), será inaugurada nos próximos dias."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre 2023 e 2026, a Força Nacional do SUS realizou 104 missões, 27 delas em desastres, mobilizando 2,4 mil profissionais e fazendo mais de 86,9 mil atendimentos em 25 estados."
+   }
+  ],
+  "imagens": [
+   "data/img/73a695f619c3.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-base-regional-da-forca-nacional-do-sus-em-fortaleza-ce",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem efeito financeiro.",
+   "afetados": "Estados do Nordeste; a Bahia conta com a base de Salvador.",
+   "riscos": "Nenhum identificado.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-09",
+  "altera": "",
+  "prazo": "",
+  "anexos": [
+   {
+    "nome": "Post no Instagram",
+    "url": "https://www.instagram.com/conasems/reel/DgYJkN3vd1-/"
+   }
+  ],
+  "municipios": [],
+  "id": "ig-DgYJkN3vd1-",
+  "fonte": "ig",
+  "data": "2026-11-30",
+  "tipo": "Vídeo",
+  "numero": "@conasems",
+  "orgao": "Instagram @conasems",
+  "titulo": "Conasems leva 300 autores da Mostra de Coordenação do Cuidado na APS ao Congresso em Fortaleza",
+  "tema": "Atenção primária",
+  "resumo": "O Conasems, com o Ministério da Saúde, vai levar os autores de 300 experiências da 1ª Mostra em Coordenação do Cuidado na APS ao XL Congresso Nacional de Secretarias Municipais de Saúde, em Fortaleza (CE).",
+  "pontos": [
+   "Cada autor recebe passagem, hospedagem, alimentação e inscrição no Congresso.",
+   "Detalhes no link da bio do @conasems.",
+   "Data do Congresso: não informada no post."
+  ],
+  "impacto": "Se algum município atendido teve experiência selecionada, o autor tem custos cobertos. Não há citação direta dos municípios atendidos.",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Legenda do post"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em parceria com o Ministério da Saúde, o Conasems vai levar os autores de 300 experiências da 1ª Mostra em Coordenação do Cuidado na APS para o XL Congresso Nacional de Secretarias Municipais de Saúde, em Fortaleza (CE)!"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Cada um dos autores receberá: passagem, hospedagem, alimentação e inscrição no Congresso."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É a oportunidade de compartilhar boas práticas, valorizar o trabalho realizado nos municípios e dar visibilidade a iniciativas que fazem a diferença no SUS!"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Confira tudo no link na nossa bio!"
+   }
+  ],
+  "imagens": [
+   "data/img/ig-DgYJkN3vd1-.jpg"
+  ],
+  "link": "https://www.instagram.com/conasems/reel/DgYJkN3vd1-/",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Passagem, hospedagem, alimentação e inscrição pagas pelo Conasems aos 300 autores.",
+   "afetados": "Autores das experiências selecionadas.",
+   "riscos": "Nenhum identificado.",
+   "acoes": [
+    "Perguntar aos municípios atendidos se algum teve experiência selecionada."
+   ]
+  }
  }
 ]

@@ -1,6 +1,40 @@
 [
  {
   "data": "2026-12-09",
+  "hora": "12:40",
+  "conferidas": 8,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "ok"
+  },
+  "analise": "Segunda coleta do dia, só com o que faltava. O destaque é a nota da Sesab sobre mpox: São Sebastião do Passé, município atendido, tem 2 casos confirmados entre os 28 da Bahia em 2026. A vigilância local deve notificar, investigar contatos e coletar amostras. A Sesab também começa hoje a distribuir 335.010 doses de vacina contra Covid-19 aos municípios; não há quantidade por município informada. A edição da Legislação Diária de 09/12 já estava toda registrada e a CIB-BA segue na resolução 318. As demais notícias novas do Ministério (Mais Médicos, Força Nacional do SUS em Fortaleza) são só para conhecimento. O post do Conasems sobre a Mostra de APS no Congresso em Fortaleza é de 30/11 e não cita os municípios atendidos. Nada com valor em dinheiro novo para os municípios atendidos.",
+  "acoes": [
+   {
+    "texto": "São Sebastião do Passé: confirmar notificação, isolamento e busca de contatos dos 2 casos de mpox.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Perguntar à regional quando e quantas doses de Covid-19 cada município atendido recebe a partir de 09/12.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Perguntar aos municípios se algum teve experiência selecionada na Mostra de APS do Conasems.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Portal Legislação Diária do CONASEMS carrega por API; usei a API pública do portal para conferir a lista.",
+   "Nenhuma fonte falhou."
+  ]
+ },
+ {
+  "data": "2026-12-09",
   "hora": "13:30",
   "conferidas": 8,
   "status": {
