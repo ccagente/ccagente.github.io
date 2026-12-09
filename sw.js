@@ -1,5 +1,5 @@
 // Rede primeiro, cache como reserva para abrir sem internet.
-const C='cc-agente-v3';
+const C='cc-agente-v4';
 self.addEventListener('install',e=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
 self.addEventListener('fetch',e=>{

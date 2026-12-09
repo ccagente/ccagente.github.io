@@ -410,7 +410,7 @@ function prazos(){
   return `<div class="ph"><div><h1>Prazos em aberto</h1><p>Do mais próximo ao mais distante.</p></div></div>
   <div class="list">${a.length?a.map(pzRow).join(""):'<p class="vazio">Nenhum prazo em aberto.</p>'}</div>`;
 }
-const REPO="caioramosarthur-dotcom/cc-agente";
+const REPO="ccagente/ccagente.github.io";
 function fontes(){
   const ult=EX[0];const st=ult&&ult.status||{};
   const lab=s=>s==="ok"?["ok","Lida, com novidade"]:s==="falhou"?["falhou","Falhou na última leitura"]:s?["sem","Lida, sem novidade"]:["sem","Ainda não lida"];
