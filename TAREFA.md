@@ -101,10 +101,6 @@ Mantenha só os últimos 60 registros.
 1. Valide os JSON (`python -c "import json;json.load(open('data/fichas.json',encoding='utf-8'))"`).
 2. `git add data && git commit -m "Coleta AAAA-MM-DD"` e `git push origin main`.
 3. Responda com: quantas fichas novas por fonte, o destaque do dia e as fontes que falharam.
-4. Sempre envie o aviso do dia para os celulares cadastrados no CC Agente, mesmo sem novidade:
-   `pip install pywebpush` e depois
-   `python scripts/avisar.py "CC Agente — DD/MM" "N novidades. Destaque: <1 frase>. Tarefas: <as 2 mais urgentes>."`
-   Sem novidade: texto "Nada novo nas fontes hoje." Se alguma fonte falhou, diga qual no texto.
-   O script lê os celulares nas issues abertas com label `push-inscricao`, usa a variável de ambiente `VAPID_PRIVATE_KEY`
-   e fecha sozinho as inscrições expiradas. Não feche as issues `push-inscricao` válidas: elas são o cadastro.
-   Diga na resposta final quantos avisos foram enviados.
+4. Sempre envie uma notificação ao celular (ferramenta PushNotification), mesmo sem novidade. Formato curto:
+   "CC Agente — DD/MM: N novidades. Destaque: <1 frase>. Tarefas: <as 2 mais urgentes>. https://ccagente.github.io/"
+   Sem novidade: "CC Agente — DD/MM: nada novo nas fontes hoje." Se alguma fonte falhou, diga qual.
