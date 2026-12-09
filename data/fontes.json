@@ -1,0 +1,82 @@
+[
+ {
+  "id": "legis",
+  "nome": "Legislação Diária (CONASEMS)",
+  "tipo": "site",
+  "url": "https://portal.conasems.org.br/legislacao-diaria",
+  "foco": "Portarias do Ministério da Saúde publicadas no DOU, com resumo de cada uma",
+  "ativo": true,
+  "categoria": "Federal"
+ },
+ {
+  "id": "ms",
+  "nome": "Ministério da Saúde",
+  "tipo": "site",
+  "url": "https://www.gov.br/saude/pt-br/",
+  "foco": "Notícias e informações do Ministério",
+  "ativo": true,
+  "categoria": "Federal"
+ },
+ {
+  "id": "fns",
+  "nome": "Fundo Nacional de Saúde",
+  "tipo": "site",
+  "url": "https://portalfns.saude.gov.br",
+  "foco": "Repasses, InvestSUS, emendas e informações financeiras",
+  "ativo": true,
+  "categoria": "Federal"
+ },
+ {
+  "id": "conasems",
+  "nome": "CONASEMS",
+  "tipo": "site",
+  "url": "https://portal.conasems.org.br/",
+  "foco": "Notícias e orientações diárias sobre o Ministério da Saúde e a saúde pública",
+  "ativo": true,
+  "categoria": "Entidades"
+ },
+ {
+  "id": "cosemsba",
+  "nome": "COSEMS-BA",
+  "tipo": "site",
+  "url": "https://cosemsba.org.br/",
+  "foco": "Notícias e informações dos municípios baianos",
+  "ativo": true,
+  "categoria": "Bahia"
+ },
+ {
+  "id": "sesab",
+  "nome": "SESAB",
+  "tipo": "site",
+  "url": "https://www.ba.gov.br/saude/",
+  "foco": "Notícias e informações da Secretaria da Saúde da Bahia",
+  "ativo": true,
+  "categoria": "Bahia"
+ },
+ {
+  "id": "cib",
+  "nome": "Resoluções CIB-BA",
+  "tipo": "site",
+  "url": "https://www.ba.gov.br/saude/cib/resolucoes-cib-por-ano/resolucoes-2026-cib",
+  "foco": "Resoluções da CIB Bahia, em sequência numérica",
+  "ativo": true,
+  "categoria": "Bahia",
+  "ultimo_numero": 318
+ },
+ {
+  "id": "ig",
+  "nome": "Instagram",
+  "tipo": "instagram",
+  "url": "https://www.instagram.com/",
+  "foco": "Posts de @fundonacionalsaude, @conasems, @jamesson_jota, @regulacaodeaaz e @taisconsultorasaude",
+  "ativo": true,
+  "categoria": "Instagram",
+  "perfis": [
+   "conasems",
+   "fundonacionalsaude",
+   "jamesson_jota",
+   "regulacaodeaaz",
+   "taisconsultorasaude"
+  ]
+ }
+]

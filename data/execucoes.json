@@ -1,0 +1,60 @@
+[
+ {
+  "data": "2026-12-09",
+  "hora": "13:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "ok",
+   "ig": "ok"
+  },
+  "analise": "O destaque do dia é a Portaria GM/MS nº 12.645: a 13ª parcela do complemento do Piso da Enfermagem chega aos 10 municípios atendidos, somando R$ 2.020.263,45. Serrinha recebe o maior valor (R$ 601.686,86) e Ilhéus teve desconto por saldo parado em conta. Pelo Instagram chegou um alerta sério: a Portaria GM/MS nº 12.655 pode descontar o Teto MAC de dezembro de quem tem saldo do Agora Tem Especialistas sem execução comprovada. Também saíram os resultados 2025 do PQA-VS (Portaria 12.452), com 180 dias para pedir retificação, e os ciclos de dezembro da Parcela Suplementar no InvestSUS. Pedem atenção ainda a Cartilha de Emendas 2027 e a nota jurídica do CONASEMS sobre ACS e ACE. Das outras 25 portarias do dia, nenhuma cita os municípios atendidos. A CIB-BA publicou as resoluções 313 a 318.",
+  "acoes": [
+   {
+    "texto": "Avisar os 10 municípios do valor da 13ª parcela do piso da enfermagem e garantir o repasse aos profissionais em dezembro.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Teto MAC: levantar saldo em conta de 01/12 e execução do Agora Tem Especialistas de cada município (Portaria 12.655).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus: regularizar o saldo do piso em conta, que gerou desconto de R$ 26.625,91.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Consultar o resultado 2025 do PQA-VS de cada município e pedir retificação se houver erro.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Cadastrar no InvestSUS as propostas de Parcela Suplementar no ciclo de dezembro.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ler a nota jurídica sobre a EC 140/2026 (ACS e ACE) e orientar RH e procuradorias.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Planejar com cada município os pedidos de emenda para 2027 usando a Cartilha do FNS.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Orientar a regulação municipal sobre o novo fluxo do Cican.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Inscrever experiências da APS na Rede ColaboraAPS até 23/12/2026.",
+    "nivel": "Médio"
+   }
+  ],
+  "avisos": [
+   "COSEMS-BA: sem publicação nova desde 25/11/2026.",
+   "Coleta de demonstração feita durante a montagem do sistema. A tarefa diária automática ainda não está ativa."
+  ]
+ }
+]
