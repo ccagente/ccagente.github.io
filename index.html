@@ -16,7 +16,7 @@
 :root{
   --bg:#f5f7f7;--panel:#fff;--ink:#101828;--ink2:#344054;--mut:#667085;--soft:#98a2b3;--line:#e4e7ec;
   --brand:#0f5c58;--brand2:#14746f;--brandbg:#e8f3f2;
-  --mun:#b42318;--munbg:#fef3f2;--pz:#b54708;--pzbg:#fffaeb;--ok:#067647;
+  --mun:#b42318;--munbg:#fef3f2;--pz:#b54708;--pzbg:#fffaeb;--ok:#067647;--g:#067647;--gbg:#ecfdf3;--y:#93370d;--ybg:#fef7c3;--yl:#eaaa08;--b:#175cd3;--bbg:#eff8ff;--bl:#2e90fa;--gl:#17b26a;
   --r:10px;--sh:0 1px 2px rgba(16,24,40,.05);
 }
 *{box-sizing:border-box;min-width:0}
@@ -71,7 +71,7 @@ main{max-width:1080px;margin:0 auto;padding:28px 32px 48px}
 .kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;box-shadow:var(--sh);display:block}
 .kpi span{display:block;font-size:13px;color:var(--mut);font-weight:500}
 .kpi b{display:block;font-size:28px;line-height:1.2;font-weight:700;margin-top:4px}
-.kpi.m b{color:var(--mun)}.kpi.p b{color:var(--pz)}
+.kpi.g b{color:var(--g)}.kpi.m b{color:var(--mun)}.kpi.p b{color:var(--pz)}
 a.kpi:hover{border-color:var(--soft)}
 @media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.kpi b{font-size:24px}}
 
@@ -208,11 +208,17 @@ td.n{text-align:right}
 .rs{margin-top:14px}.rs summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--brand);min-height:36px;padding:8px 0}
 .rs p{margin:4px 0 0;color:var(--ink2);font-size:14.5px}
 @media(max-width:640px){.ola{padding:18px 16px}.ola h1{font-size:22px}}
+.it.c-Alto{box-shadow:inset 4px 0 0 var(--gl)}.it.c-Médio{box-shadow:inset 4px 0 0 var(--yl)}.it.c-Baixo{box-shadow:inset 4px 0 0 var(--bl)}
+.fold.c-Alto{border-left:5px solid var(--gl)}.fold.c-Médio{border-left:5px solid var(--yl)}.fold.c-Baixo{border-left:5px solid var(--bl)}
+.sec.g{color:var(--g)}.sec.y{color:var(--y)}.sec.b{color:var(--b)}
+.leg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--ink2);margin:4px 0 8px}
+.leg span{display:inline-flex;align-items:center;gap:6px}.leg i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.leg i.Alto{background:var(--gl)}.leg i.Médio{background:var(--yl)}.leg i.Baixo{background:var(--bl)}
 /* Impacto */
 .nv{font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;white-space:nowrap;border:1px solid}
-.nv.Alto{background:var(--munbg);color:var(--mun);border-color:#fecdca}
-.nv.Médio{background:var(--pzbg);color:var(--pz);border-color:#fedf89}
-.nv.Baixo{background:var(--bg);color:var(--mut);border-color:var(--line)}
+.nv.Alto{background:var(--gbg);color:var(--g);border-color:#abefc6}
+.nv.Médio{background:var(--ybg);color:var(--y);border-color:#fedf89}
+.nv.Baixo{background:var(--bbg);color:var(--b);border-color:#b2ddff}
 .an{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:var(--r);padding:18px 20px;margin-bottom:8px;box-shadow:var(--sh)}
 .an h2{font-size:15px;font-weight:700;margin:0 0 6px}
 .an>p{margin:0 0 12px;color:var(--ink2)}
@@ -307,14 +313,16 @@ const plural=(n,a,b)=>n===1?`1 ${a}`:`${n} ${b}`;
 
 function item(f,q){
   const im=foto(f);
-  return `<a class="it${im?"":" ni"}" href="#f-${esc(f.id)}">
+  return `<a class="it${im?"":" ni"} c-${lv(f)}" href="#f-${esc(f.id)}">
   ${im?`<div class="th" style="background-image:url('${im}')"></div>`:""}
   <div><div class="meta"><span class="src">${esc(fonte(f.fonte).nome)}</span><span>${esc(f.tipo)}</span><span>${dt(f.data)}</span></div>
   <h3>${hlq(f.numero?f.numero+" — "+f.titulo:f.titulo,q)}</h3><p>${hlq(f.resumo,q)}</p>
   <div class="tags">${(f.municipios||[]).map(m=>`<span class="tag m">${esc(m)}</span>`).join("")}${aberto(f)?`<span class="tag p">Prazo ${dt(f.prazo)}</span>`:""}${nv(f)}<span class="tag">${esc(f.tema)}</span></div>
   </div></a>`;
 }
-const nv=f=>f.analise&&f.analise.nivel?`<span class="nv ${esc(f.analise.nivel)}">Impacto ${esc(f.analise.nivel.toLowerCase())}</span>`:"";
+const NVL={Alto:"Importante","Médio":"Notificação",Baixo:"Demais"};
+const lv=f=>f.analise&&NVL[f.analise.nivel]?f.analise.nivel:"Baixo";
+const nv=f=>`<span class="nv ${lv(f)}">${NVL[lv(f)]}</span>`;
 const NV={Alto:3,"Médio":2,Baixo:1};
 const lista=(a,q)=>`<div class="list">${a.map(f=>item(f,q)).join("")}</div>`;
 const filtraTema=a=>tema==="Todos"?a:tema==="Municípios"?a.filter(temMun):a.filter(f=>f.tema===tema);
@@ -345,7 +353,7 @@ function hoje(){
   ${novas.length?`<button class="btn o" id="pdfDia">Gerar PDF do dia</button>`:""}</div>
   ${pauta.length?`<ol class="pauta">${pauta.join("")}</ol>`:`<p class="ola-l">Nada novo nas fontes hoje. Pode seguir com a agenda.</p>`}
   ${tar.length?`<h2 class="tt">Suas tarefas de hoje <span>${tar.length}</span></h2><ul class="tf">${tar.map((a,k)=>{const key="feito-"+dia+"-"+k,ok=localStorage.getItem(key);
-    return `<li class="${ok?"ok":""}"><label><input type="checkbox" data-k="${key}" ${ok?"checked":""} onchange="localStorage.setItem(this.dataset.k,this.checked?'1':'');this.closest('li').classList.toggle('ok',this.checked)"><span>${esc(a.texto)}</span></label><span class="nv ${esc(a.nivel)}">${esc(a.nivel)}</span></li>`}).join("")}</ul>`:""}
+    return `<li class="${ok?"ok":""}"><label><input type="checkbox" data-k="${key}" ${ok?"checked":""} onchange="localStorage.setItem(this.dataset.k,this.checked?'1':'');this.closest('li').classList.toggle('ok',this.checked)"><span>${esc(a.texto)}</span></label><span class="nv ${esc(a.nivel)}">${esc(NVL[a.nivel]||a.nivel)}</span></li>`}).join("")}</ul>`:""}
   ${ult?.analise?`<details class="rs"><summary>Resumo completo do dia</summary><p>${esc(ult.analise)}</p></details>`:""}
   </section>
   <div class="kpis">
@@ -373,16 +381,20 @@ function pzRow(f){
 }
 const CATS=["Federal","Bahia","Entidades","Instagram","Outros"];
 const CATD={Federal:"Ministério da Saúde, órgãos e sistemas federais",Bahia:"Estado da Bahia e municípios baianos",Entidades:"Conselhos e entidades de gestores",Instagram:"Perfis acompanhados no Instagram",Outros:"Outras fontes"};
+const CNT=it=>({a:it.filter(x=>lv(x)==="Alto").length,m:it.filter(x=>lv(x)==="Médio").length,b:it.filter(x=>lv(x)==="Baixo").length});
+const legenda=`<div class="leg"><span><i class="Alto"></i>Importante</span><span><i class="Médio"></i>Notificação</span><span><i class="Baixo"></i>Demais</span></div>`;
 function pastas(){
   const at=FON.filter(f=>f.ativo).map(f=>({f,it:ord(F.filter(x=>x.fonte===f.id))}));
-  const card=({f,it})=>{const al=it.filter(x=>x.analise&&x.analise.nivel!=="Baixo").length,pz=it.filter(aberto).length;
-    return `<a class="fold${it.length?"":" z"}" href="#p-${esc(f.id)}">
+  const imp=ord(F.filter(x=>lv(x)==="Alto"));
+  const card=({f,it})=>{const c=CNT(it),pz=it.filter(aberto).length,cor=c.a?"Alto":c.m?"Médio":"Baixo";
+    return `<a class="fold c-${it.length?cor:"z"}${it.length?"":" z"}" href="#p-${esc(f.id)}">
     <div class="hd"><h3>${esc(f.nome)}</h3><span class="n">${it.length?plural(it.length,"ficha","fichas"):"vazia"}</span></div>
     <span class="f">${esc(f.foco)}</span>
-    ${it.length?`<div class="tags" style="margin-top:6px">${al?`<span class="nv Médio">${plural(al,"com impacto","com impacto")}</span>`:""}${pz?`<span class="tag p">${plural(pz,"prazo","prazos")}</span>`:""}</div>
+    ${it.length?`<div class="tags" style="margin-top:6px">${c.a?`<span class="nv Alto">${c.a} ${c.a>1?"importantes":"importante"}</span>`:""}${c.m?`<span class="nv Médio">${c.m} ${c.m>1?"notificações":"notificação"}</span>`:""}${c.b?`<span class="nv Baixo">${c.b} ${c.b>1?"demais":"demais"}</span>`:""}${pz?`<span class="tag p">${plural(pz,"prazo","prazos")}</span>`:""}</div>
     <span class="u"><small>Última · ${dt(it[0].data)}</small>${esc(it[0].titulo)}</span>`:""}</a>`};
-  return `<div class="ph"><div><h1>Pastas</h1><p>Fontes organizadas por esfera. Cada pasta tem relatório próprio e as publicações separadas por tipo.</p></div></div>`+
-  CATS.map(c=>{const g=at.filter(x=>(x.f.categoria||"Outros")===c).sort((a,b)=>b.it.length-a.it.length);if(!g.length)return"";
+  return `<div class="ph"><div><h1>Pastas</h1><p>Cada pasta tem a cor do que tem de mais importante dentro dela.</p></div></div>${legenda}
+  ${imp.length?`<div class="sec g">Importantes <span class="ct">${plural(imp.length,"ficha","fichas")} de todas as pastas</span></div>${lista(imp)}`:""}`+
+  CATS.map(c=>{const g=at.filter(x=>(x.f.categoria||"Outros")===c).sort((a,b)=>{const x=CNT(a.it),y=CNT(b.it);return y.a-x.a||y.m-x.m||b.it.length-a.it.length});if(!g.length)return"";
     const n=g.reduce((s,x)=>s+x.it.length,0);
     return `<div class="sec">${esc(c)} <span class="ct">${esc(CATD[c])} · ${plural(n,"ficha","fichas")}</span></div><div class="grid">${g.map(card).join("")}</div>`}).join("");
 }
@@ -399,11 +411,11 @@ function pasta(id){
   <div class="ph"><div><h1>${esc(f.nome)}</h1><p>${esc(f.categoria||"")} · ${esc(f.foco||"")}${st?` · última leitura: ${esc(st)}`:""}</p></div>
   <div style="display:flex;gap:8px;flex-wrap:wrap">${it.length?`<button class="btn o" id="pdfPasta">PDF da pasta</button>`:""}<a class="btn o" href="${url(f.url)}" target="_blank" rel="noopener">Abrir o site</a></div></div>
   <div class="kpis"><div class="kpi"><span>Fichas</span><b>${it.length}</b></div><div class="kpi"><span>Últimos 30 dias</span><b>${m30}</b></div>
-  <div class="kpi m"><span>Impacto alto ou médio</span><b>${al+md}</b></div><div class="kpi p"><span>Prazos em aberto</span><b>${pz.length}</b></div></div>
+  <div class="kpi g"><span>Importantes</span><b>${al}</b></div><div class="kpi p"><span>Prazos em aberto</span><b>${pz.length}</b></div></div>
   <div class="an"><h2>Relatório da pasta</h2><p>${resumo}</p>
   ${top.length?`<ul class="acs">${top.map(x=>`<li>${nv(x)}<a href="#f-${esc(x.id)}" style="text-decoration:underline;text-underline-offset:2px">${esc(x.titulo)}</a></li>`).join("")}</ul>`:""}
-  ${acoes.length?`<h2 style="margin-top:14px">Ações pendentes</h2><ul class="acs">${acoes.map(o=>`<li><span class="nv ${esc(o.x.analise.nivel)}">${esc(o.x.analise.nivel)}</span><span>${esc(o.a)}</span></li>`).join("")}</ul>`:""}</div>
-  ${tipos.map(t=>{const g=it.filter(x=>x.tipo===t);return `<div class="sec">${esc(t)} <span class="ct">${g.length}</span></div>${lista(g)}`}).join("")}`;
+  ${acoes.length?`<h2 style="margin-top:14px">Ações pendentes</h2><ul class="acs">${acoes.map(o=>`<li>${nv(o.x)}<span>${esc(o.a)}</span></li>`).join("")}</ul>`:""}</div>
+  ${legenda}${[["Alto","g","Importantes"],["Médio","y","Notificações"],["Baixo","b","Demais"]].map(([k,c,t])=>{const g=it.filter(x=>lv(x)===k);return g.length?`<div class="sec ${c}">${t} <span class="ct">${g.length}</span></div>${lista(g)}`:""}).join("")}`;
 }
 function prazos(){
   const a=F.filter(aberto).sort((x,y)=>x.prazo.localeCompare(y.prazo));
