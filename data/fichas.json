@@ -1,5 +1,3333 @@
 [
  {
+  "id": "fns-opp-saiba-a-fundo-live-10-12",
+  "fonte": "fns",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Fundo Nacional de Saúde",
+  "titulo": "FNS faz live sobre a Ordem de Pagamento de Parceria (OPP) nesta quinta (10/12)",
+  "tema": "Sistemas de informação",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Fundo Nacional de Saúde transmite hoje (10/12) o \"Saiba a Fundo Live\" sobre a Ordem de Pagamento de Parceria (OPP). A OPP muda a forma de pagar convênios, parcerias e Emendas Pix.",
+  "pontos": [
+   "Live na quinta-feira, 10/12/2026. Horário não informado na notícia.",
+   "Convidados: Dárcio Guedes Jr. e Paulo Duarte.",
+   "Tema ligado à entrada da OPP na região Sudeste em 14/12, já registrada na coleta de 09/12."
+  ],
+  "impacto": "Orientação para quem recebe emendas ou convênios. Nenhum valor para os municípios atendidos foi informado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Ordem de pagamento de parceria - OPP é tema do “Saiba a Fundo Live” desta quinta (10) - FNS"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Nesta quinta-feira (10/12), o Fundo Nacional de Saúde transmite mais um episódio do “Saiba a Fundo Live”, sobre “Ordem de pagamento de parceria – OPP”."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É a oportunidade para aprofundar os conhecimentos e entender melhor as novidades e possibilidades da plataforma para a gestão do financiamento do SUS. Participe deste espaço de orientação!"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "🎯 Ordem de pagamento de parceria – OPP"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Convidados: Dárcio Guedes Jr. e Paulo Duarte"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "🔗 Clique aqui para assistir"
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/e85b73158890.jpg"
+  ],
+  "link": "https://portalfns.saude.gov.br/ordem-de-pagamento-de-parceria-opp-e-tema-do-saiba-a-fundo-live-desta-quinta-10/",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem valor informado.",
+   "afetados": "Gestores e equipes de convênios e emendas.",
+   "riscos": "Conta bancária irregular ou usuário sem gov.br nível Ouro pode travar o pagamento.",
+   "acoes": [
+    "Acompanhar a live ou o vídeo depois.",
+    "Conferir a conta da parceria e o nível gov.br do responsável nos municípios com emendas ou convênios."
+   ]
+  }
+ },
+ {
+  "id": "ms-imposto-seletivo-prevenir-doencas-cronicas",
+  "fonte": "ms",
+  "data": "2026-12-09",
+  "coletado": "2026-12-10",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Ministério da Saúde defende Imposto Seletivo para prevenir doenças crônicas",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Ministério da Saúde defendeu o Imposto Seletivo como forma de prevenir doenças crônicas, em encontro da Opas em Brasília. O tributo passa a valer em 2027 sobre cigarro, bebidas alcoólicas e bebidas açucaradas.",
+  "pontos": [
+   "Tabagismo causa cerca de 477 mortes por dia e perdas de R$ 153,5 bilhões por ano (1,55% do PIB), segundo estudo do Inca.",
+   "Álcool custou R$ 18,8 bilhões ao SUS e à produtividade em 2019.",
+   "Bebidas adoçadas custam quase R$ 3 bilhões por ano ao SUS.",
+   "Metas até 2030: reduzir tabagismo em 40% e consumo de bebidas adoçadas em 30%."
+  ],
+  "impacto": "Sem ação exigida. Debate sobre tributação que pode afetar a política de prevenção de doenças crônicas na atenção primária.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Ministério da Saúde defende Imposto Seletivo como estratégia para prevenir doenças crônicas e salvar vidas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde defendeu, nesta quarta-feira (9), em Brasília (DF), o Imposto Seletivo como um dos instrumentos mais custo-efetivos de saúde pública para prevenir doenças crônicas e salvar vidas. Durante a abertura do Encontro Internacional “Imposto Seletivo para Salvar Vidas”, promovido pela Organização Pan-Americana da Saúde (Opas), o secretário-executivo do Ministério da Saúde, Adriano Massuda, destacou que o novo tributo, que passa a valer em 2027 com a Reforma Tributária, representa uma oportunidade de integrar as políticas econômica, fiscal e de saúde pública."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“A saúde precisa estar presente nas decisões econômicas, assim como as decisões econômicas precisam considerar seus impactos sobre a saúde da população”, afirmou Massuda."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Segundo o secretário-executivo, o enfrentamento das doenças crônicas não transmissíveis (DCNT), como doenças cardiovasculares, cânceres, diabetes e doenças respiratórias crônicas, exige ações que vão além do diagnóstico e do tratamento, com o fortalecimento da prevenção e a atuação sobre os fatores de risco associados ao adoecimento da população."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Custos para a sociedade superam a arrecadação"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Estudo coordenado pelo Instituto Nacional de Câncer (Inca) estima que o tabagismo provoca cerca de 477 mortes por dia no Brasil e gera perdas econômicas anuais de R$ 153,5 bilhões, o equivalente a 1,55% do Produto Interno Bruto (PIB). O cálculo considera despesas com assistência médica, perdas de produtividade e custos com cuidados informais. O tabagismo responde por mais de 16% dos óbitos por doenças crônicas não transmissíveis."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em 2022, a arrecadação federal com impostos sobre cigarros foi estimada em R$ 8 bilhões, valor que corresponde a apenas 5,2% das perdas econômicas atribuídas ao tabagismo. “O custo desses produtos para a sociedade é superior à arrecadação que geram. Por isso, a discussão tributária também precisa considerar os custos sociais e econômicos associados ao consumo e os benefícios potenciais das políticas de prevenção”, ressaltou Massuda."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O álcool, por sua vez, é fator de risco para mais de 230 doenças e agravos, além de estar associado a mortes no trânsito e situações de violência. Em 2019, os custos para o Sistema Único de Saúde (SUS) e as perdas de produtividade atribuídos ao consumo de álcool somaram R$ 18,8 bilhões."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Já as bebidas adoçadas estão associadas a mais de 2 milhões de casos de excesso de peso e a cerca de 12,7 mil mortes por ano no Brasil, com custos diretos ao SUS de quase R$ 3 bilhões anuais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dados do Vigitel 2024 mostram que 16,2% dos adultos das capitais brasileiras e do Distrito Federal consumiam refrigerantes ou sucos artificiais em cinco ou mais dias da semana. Apesar da redução em relação aos 30,9% registrados em 2007, o consumo ainda é expressivo e reforça a necessidade de avançar nas políticas de promoção da alimentação adequada e saudável."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Prevenção e metas até 2030"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Plano de Ações Estratégicas para o Enfrentamento das Doenças Crônicas e Agravos Não Transmissíveis do Ministério da Saúde estabelece, entre as metas até 2030, reduzir em 40% a prevalência do tabagismo, em 30% o consumo de bebidas adoçadas e em 10% o consumo episódico pesado de álcool, além de enfrentar a obesidade e reduzir a mortalidade prematura por doenças crônicas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ao influenciar os preços dos produtos, o Imposto Seletivo pode contribuir para o cumprimento dessas metas, desestimulando o consumo, especialmente entre os jovens. Segundo Massuda, a medida deve estar articulada a políticas de educação em saúde, regulação, vigilância, promoção da alimentação saudável e fortalecimento do SUS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O secretário-executivo também ressaltou a importância do monitoramento dos resultados do tributo e da avaliação de seus efeitos sobre os padrões de consumo. Como exemplo, destacou a experiência brasileira no controle do tabagismo, que demonstra os avanços alcançados por meio de políticas públicas baseadas em evidências científicas e mantidas ao longo do tempo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Precisamos levar essa experiência para outros fatores de risco e aproveitar a oportunidade que temos agora para construir uma política tributária que também contribua para prevenir doenças, reduzir desigualdades e proteger vidas”, concluiu."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O que é o Imposto Seletivo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Criado pela Emenda Constitucional nº 132/2023 e regulamentado pela Lei Complementar nº 214/2025, o Imposto Seletivo tem como objetivo desestimular o consumo de bens e serviços prejudiciais à saúde ou ao meio ambiente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A partir de 2027, o tributo incidirá sobre a produção, extração, comercialização ou importação de itens definidos em lei, entre eles produtos fumígenos, bebidas alcoólicas e bebidas açucaradas, além de veículos, embarcações, aeronaves, bens minerais, concursos de prognósticos e apostas."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/3471b464e7a1.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-defende-imposto-seletivo-como-estrategia-para-prevenir-doencas-cronicas-e-salvar-vidas",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse previsto na notícia. Não informado se parte da arrecadação irá para a saúde.",
+   "afetados": "Gestores de saúde e atenção primária, de forma indireta.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "ms-santarem-pa-acoes-emergenciais-forca-nacional",
+  "fonte": "ms",
+  "data": "2026-12-09",
+  "coletado": "2026-12-10",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Saúde libera R$ 1,08 milhão para emergência das queimadas em Santarém (PA)",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Ministério da Saúde liberou R$ 1,08 milhão para a resposta às queimadas em Santarém (PA) e enviou mais profissionais da Força Nacional do SUS. A nota traz também orientações a gestores sobre a fumaça.",
+  "pontos": [
+   "R$ 1,08 milhão em recursos emergenciais; 10 profissionais da FN-SUS já chegaram e 35 devem chegar.",
+   "Orientação aos gestores: monitorar atendimentos e internações por fumaça, garantir medicamentos e notificar intoxicações.",
+   "Ferramentas: Painel Vigiar, SISAM e informe semanal de incêndios."
+  ],
+  "impacto": "Sem efeito direto nos municípios atendidos. As orientações sobre fumaça valem para qualquer município em período de queimadas.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Saúde destina mais de R$ 1 milhão para ações emergenciais em Santarém (PA) e reforça equipes da Força Nacional do SUS"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde liberou R$ 1,08 milhão em recursos emergenciais para as ações de resposta à emergência em saúde provocada pelas queimadas em Santarém (PA). A pasta também ampliou o envio de profissionais da Força Nacional do Sistema Único de Saúde (FN-SUS) para reforçar a assistência à população. Nesta semana, 10 profissionais chegaram ao município, e outros 35 têm previsão de chegada até sexta-feira (11). O município decretou situação de emergência em razão dos impactos da exposição à fumaça de queimadas e incêndios florestais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Desde o início da resposta, equipes da FN-SUS atuam nos territórios indígenas dos rios Maró, Arupins e Tapajós, em parceria com o Distrito Sanitário Especial Indígena (DSEI) Guamá-Tocantins. A região abrange 28 aldeias, onde vivem cerca de 3 mil indígenas. Com a chegada de novos profissionais, a assistência também será ampliada, prioritariamente para os territórios onde estão localizadas comunidades quilombolas, ribeirinhas e de pescadores, considerando as necessidades assistenciais identificadas e as dificuldades de acesso aos serviços de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "\"O grupo está seguindo para a região com data de chegada definida, mas sem previsão de retorno. O objetivo é garantir o apoio necessário a toda a região oeste do Pará no restabelecimento da rede de atenção à saúde e na recuperação das condições de dignidade da população\", reforça o diretor da FN-SUS, Rodrigo Stabeli."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde também mobilizou profissionais do Vigidesastres para atuar em conjunto com o município nas ações de preparação, monitoramento, emissão de alertas, comunicação de risco e resposta à emergência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na última quinta-feira (3), foi inaugurada uma Unidade Básica de Saúde (UBS) no município, construída com investimento de R$ 1,9 milhão. A unidade segue os parâmetros do Plano Nacional de Adaptação do Setor Saúde às Mudanças Climáticas (AdaptaSUS) e conta com soluções que proporcionam maior conforto térmico a usuários e profissionais de saúde, mesmo diante de condições climáticas adversas. A estrutura já está em funcionamento."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Santarém também conta com o Centro de Informação em Saúde e Clima, que monitora eventos climáticos extremos e orienta os gestores locais na adoção de medidas de prevenção e adaptação. Entre as iniciativas estão a elaboração de mapas de calor extremo, a identificação de zonas de resfriamento e pontos de hidratação, além da implementação de protocolos e da qualificação de profissionais de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Outra medida de proteção adotada foi a doação de 130 mil máscaras pelo Ministério da Saúde, em parceria com a HU Brasil, para reduzir a exposição à fumaça. O uso de equipamentos de alta filtragem, como N95, PFF2 ou P100, é recomendado para diminuir a inalação de partículas presentes no ar. As máscaras devem estar corretamente ajustadas ao rosto, especialmente para garantir maior proteção a pessoas com doenças respiratórias, idosos, gestantes e crianças."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Recomendações à população e aos serviços de saúde"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde orienta a população e os serviços de saúde sobre os cuidados necessários para reduzir os riscos decorrentes da exposição à fumaça. As recomendações foram emitidas por nota técnica e consideram o Índice de Qualidade do Ar, estabelecido pelo Ministério do Meio Ambiente e Mudança do Clima, e estão reunidas na publicação Queimadas e incêndios florestais: alerta de risco sanitário e recomendações para a população, divulgada pela pasta em julho."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A fumaça contém material particulado fino (MP₂,₅), que pode agravar doenças respiratórias e cardiovasculares. A exposição também pode provocar irritação nos olhos e nas vias respiratórias, tosse, dificuldade para respirar, cansaço e dor de cabeça."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para a população, a orientação é acompanhar as informações oficiais sobre a qualidade do ar, reduzir a permanência em áreas afetadas pela fumaça, evitar atividades físicas ao ar livre durante períodos de maior poluição e manter a hidratação. Sempre que possível, é recomendado manter portas e janelas fechadas nos períodos de maior concentração de poluentes, sem comprometer a ventilação e o conforto térmico. Caso seja necessário sair, a recomendação é utilizar máscaras N95 ou PFF2, ajustadas corretamente ao rosto."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para os gestores e serviços de saúde, o Ministério recomenda monitorar atendimentos e internações relacionados à exposição à fumaça, garantir a disponibilidade de medicamentos e insumos, assegurar a continuidade dos tratamentos, investigar e notificar casos de intoxicação por inalação de fumaça e adotar medidas de proteção aos trabalhadores da saúde. Também é importante avaliar a necessidade de espaços temporários de proteção para pessoas cujas residências não ofereçam abrigo adequado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Monitoramento dos impactos à saúde"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde monitora semanalmente a qualidade do ar e os focos de calor por meio do Informe Monitoramento de Incêndios Florestais para Vigilância em Saúde, que reúne informações de todos os municípios brasileiros. Os dados subsidiam o planejamento de ações de vigilância, prevenção e redução dos riscos à saúde da população."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A pasta também disponibiliza ferramentas para acompanhar os impactos da poluição do ar sobre a saúde. O Painel Vigiar reúne dados históricos de qualidade do ar, enquanto o AlertAr Saúde Indígena, desenvolvido em parceria com a Fiocruz e a Secretaria de Saúde Indígena (Sesai), apoia a vigilância e a identificação antecipada de riscos relacionados à poluição atmosférica nos territórios indígenas."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/51e5da4397ba.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-destina-mais-de-r-1-milhao-para-acoes-emergenciais-em-santarem-pa-e-reforca-equipes-da-forca-nacional-do-sus",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "R$ 1,08 milhão para Santarém (PA). Nada para os municípios atendidos.",
+   "afetados": "Município de Santarém (PA); gestores em geral, pelas orientações.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "sesab-conquista-corta-orcamento-saude-estado-mantem-repasses",
+  "fonte": "sesab",
+  "data": "2026-12-09",
+  "coletado": "2026-12-10",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Sesab",
+  "titulo": "Sesab diz que Conquista cortou 13,3% do orçamento da saúde e que o Estado pagou R$ 413 mil do Mãe Bahia",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "A Sesab afirma que Vitória da Conquista reduziu em 13,3% o orçamento da saúde (de R$ 460,01 milhões para R$ 398,99 milhões) e que o Estado pagou mais de R$ 413 mil pelo Programa Mãe Bahia em 09/12. A nota também cita pendência de prestação de contas do município.",
+  "pontos": [
+   "Estado pagou mais de R$ 413 mil ao Fundo Municipal de Saúde de Conquista pelo Mãe Bahia em 09/12/2026.",
+   "Segundo a Sesab, o Lacen-BA não repassa novos valores sem prestação de contas dos já recebidos.",
+   "Reforma do Hospital Geral de Vitória da Conquista: obra de R$ 81 milhões.",
+   "Texto é nota do governo estadual em disputa com a prefeitura."
+  ],
+  "impacto": "Reforça que o Estado condiciona novos repasses à prestação de contas. Vale como alerta para os municípios atendidos que recebem incentivos estaduais, como o Mãe Bahia.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Prefeitura de Conquista corta orçamento da Saúde enquanto Estado mantém repasses e amplia investimentos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Prefeitura de Vitória da Conquista reduziu em 13,3% o orçamento inicial da Secretaria Municipal de Saúde para 2026. A dotação caiu de R$ 460,01 milhões, em 2025, para R$ 398,99 milhões neste ano, R$ 61 milhões a menos para a área. O corte da gestão Sheila Lemos ocorre enquanto o Governo do Estado mantém os repasses ao município e amplia os investimentos na rede que atende Conquista e a região."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Estado pagou nesta quarta-feira (9) mais de R$ 413 mil ao Fundo Municipal de Saúde, pelo Programa Mãe Bahia. O incentivo à assistência materno-infantil é pago de forma regular e consecutiva e apoia o atendimento do Hospital Municipal Esaú Matos. Os recursos qualificam o cuidado às gestantes e aos bebês da cidade."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A prefeita cobrou publicamente o Estado por recursos para o Esaú Matos e para o Laboratório Central Municipal. No caso do laboratório, a pendência é da própria Prefeitura, que deixou de apresentar a prestação de contas dos valores já recebidos, conforme a direção do Lacen-BA. Sem comprovar a aplicação do dinheiro público, o município não reúne as condições para novos repasses."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As duas unidades são administradas pela Fundação Pública de Saúde de Vitória da Conquista, entidade municipal. Salários e 13º dos trabalhadores são obrigação de quem os contrata. O incentivo estadual complementa o financiamento e não substitui o dever da Prefeitura de custear sua rede. No caso da oncologia do Hospital Samur, a gestão também negou uma obrigação prevista em contrato firmado pelo próprio município."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O apoio do Estado ao Esaú Matos inclui estrutura. Em junho de 2025, o hospital recebeu equipamentos para o Centro de Parto Natural e uma ambulância, entregas que somam mais de R$ 1,1 milhão. Na mesma agenda, o Hospital Afrânio Peixoto ganhou seus primeiros leitos de UTI adulto e um centro de diagnóstico por imagem."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No Hospital Geral de Vitória da Conquista, o governador Jerônimo Rodrigues assinou em junho deste ano a ordem de serviço da reforma e ampliação, obra de R$ 81 milhões. O projeto prevê novas emergências adulto e pediátrica, leitos de UTI e um centro cirúrgico com sala de hemodinâmica. A unidade oferece radioterapia desde novembro de 2025, em parceria com o Governo Federal. O serviço aproxima o tratamento do câncer das famílias de Conquista, Itapetinga e Brumado e reduz os deslocamentos para outros centros."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O governador ofereceu ainda apoio do Estado para a construção de um hospital municipal em Vitória da Conquista e a prefeita não respondeu."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/bf04491c1f2f.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159667/prefeitura-de-conquista-corta-orcamento-da-saude-enquanto-estado-mantem",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Mãe Bahia: R$ 413 mil pagos a Conquista em 09/12. Para os municípios atendidos, não informado.",
+   "afetados": "Municípios que recebem incentivos estaduais; prefeitura de Vitória da Conquista.",
+   "riscos": "Repasse estadual pode ficar parado se a prestação de contas estiver pendente. O texto é uma posição do governo estadual, não um dado neutro.",
+   "acoes": [
+    "Conferir se as prestações de contas de incentivos estaduais dos municípios atendidos estão em dia.",
+    "Verificar se os pagamentos do Mãe Bahia estão chegando aos Fundos Municipais."
+   ]
+  }
+ },
+ {
+  "id": "sesab-hemoba-sabadao-solidario-dezembro-2026",
+  "fonte": "sesab",
+  "data": "2026-12-09",
+  "coletado": "2026-12-10",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Sesab (Hemoba)",
+  "titulo": "Hemoba faz Sabadão Solidário em seis cidades do interior em dezembro",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "A Hemoba abre unidades de coleta aos sábados de 12 e 19 de dezembro em seis cidades do interior para reforçar os estoques de sangue.",
+  "pontos": [
+   "12/12: Senhor do Bonfim, Brumado e Itapetinga.",
+   "19/12: Barreiras, Jequié e Teixeira de Freitas.",
+   "Nenhum município atendido está na lista."
+  ],
+  "impacto": "Sem ação exigida. Nenhum município atendido participa.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Hemoba promove Sabadão Solidário em seis municípios do interior da Bahia em dezembro"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Fundação Hemoba realiza, durante o mês de dezembro, mais uma edição do Sabadão Solidário, com atendimento especial em seis unidades de coleta do interior da Bahia. A iniciativa tem como objetivo ampliar as oportunidades para quem deseja doar sangue, facilitar o acesso da população ao serviço e reforçar os estoques da hemorrede estadual, especialmente o período de fim de ano, quando as doações costumam diminuir em razão das viagens e das festas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As ações serão realizadas em Senhor do Bonfim, Brumado e Itapetinga, no dia 12 de dezembro, e em Barreiras, Jequié e Teixeira de Freitas, no dia 19 de dezembro. Os horários de atendimento variam conforme cada unidade. Em Senhor do Bonfim, a Unidade de Coleta e Transfusão (UCT) funcionará das 7h30 às 11h30. Em Brumado, o atendimento será das 7h às 12h, enquanto em Itapetinga os voluntários poderão comparecer das 7h30 às 12h30."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em 19 de dezembro, o Hemocentro Regional de Barreiras receberá os candidatos à doação das 8h às 12h. Em Jequié, a UCT funcionará das 8h às 11h30, mesmo horário de atendimento previsto para a unidade de Teixeira de Freitas. Além das unidades participantes do Sabadão Solidário, a Hemoba mantém atendimento regular aos sábados em Salvador, Feira de Santana, Santo Antônio de Jesus e Camaçari. O sangue coletado é fundamental para atender pacientes em tratamentos médicos, pessoas submetidas a cirurgias, vítimas de acidentes e outras situações que necessitam de transfusões."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Critérios para doação – Para doar sangue, é necessário estar descansado e em boas condições de saúde, pesar mais de 50 kg, ter entre 16 e 69 anos e comparecer a uma unidade Hemoba com um documento oficial com foto, válido em todo o território nacional. A primeira doação deve ser realizada até 60 anos. Já os doadores de repetição, com mais de 70 anos, podem continuar doando após avaliação médica. Jovens de 16 e 17 anos precisam estar acompanhados do responsável legal."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/472f3369504c.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159664/hemoba-promove-sabadao-solidario-em-seis-municipios-do-interior-da-bahia-em",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem efeito financeiro.",
+   "afetados": "População doadora das cidades citadas.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "sesab-hospital-cleriston-andrade-centro-avc-certificado",
+  "fonte": "sesab",
+  "data": "2026-12-09",
+  "coletado": "2026-12-10",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Sesab",
+  "titulo": "Hospital Clériston Andrade (Feira de Santana) recebe certificação internacional de Centro de AVC",
+  "tema": "Atenção primária",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Hospital Geral Clériston Andrade, em Feira de Santana, é o único hospital público da Bahia certificado como Centro Essencial de AVC pela World Stroke Organization, válido de 2026 a 2029.",
+  "pontos": [
+   "Mais de 1.100 pacientes com AVC atendidos em 2026.",
+   "Certificação cobre 2026 a 2029.",
+   "Previsão de linha de pesquisa clínica em 2027."
+  ],
+  "impacto": "Sem ação exigida. O hospital é referência regional para casos de AVC.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Hospital Clériston Andrade conquista certificação internacional e se torna único hospital público do interior da Bahia reconhecido como Centro de AVC"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Hospital Geral Clériston Andrade (HGCA), em Feira de Santana, tornou-se neste ano o único hospital público da Bahia certificado como Centro de Acidente Vascular Cerebral (AVC) pela World Stroke Organization (WSO) e pela Sociedade Ibero-Americana de Doenças Cerebrovasculares (SIECV). Concedido na categoria Centro Essencial de AVC, o reconhecimento abrange os anos de 2026 a 2029 e atesta que a unidade atende a padrões internacionais de qualidade na assistência a pacientes com AVC."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Segundo a coordenadora do Serviço de Neurologia do HGCA, Renata Nunes, a conquista coloca o HGCA entre os serviços reconhecidos internacionalmente pelo cumprimento de padrões de organização e qualidade no cuidado às vítimas da doença."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Somos referência no atendimento a pacientes com AVC no interior da Bahia, em 2026 atendemos mais de 1.100 pacientes relacionados à doença, considerando os casos isquêmicos e hemorrágicos. Com essa demanda expressiva adotamos protocolos assistenciais e o acompanhamento contínuo dos indicadores fundamentais para garantir agilidade nas decisões e segurança no tratamento.” disse destacando que a certificação reconhece um trabalho construído coletivamente por profissionais de diferentes áreas e reforça a responsabilidade de manter a qualidade da assistência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Para o hospital, é a confirmação externa, por uma entidade internacional e independente, de que o atendimento ao AVC no HGCA segue padrões internacionais de qualidade. Isso dá segurança à população e coloca um hospital público do interior em um grupo de serviços certificados. Para a equipe, é o reconhecimento de anos de trabalho de muita gente: emergência, neurologia, radiologia, enfermagem, fisioterapia, fonoaudiologia, nutrição, psicologia, serviço social, regulação e gestão. Ao mesmo tempo, é um compromisso. A certificação exige que a gente continue medindo os indicadores e melhorando o cuidado “, afirma."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O papel da gestão na qualificação da assistência"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para a diretora-geral do HGCA, Cristiana França, a certificação também evidencia a importância do trabalho institucional voltado ao fortalecimento da assistência especializada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Esse reconhecimento é resultado do trabalho comprometido com a qualidade da assistência que fazemos no Clériston Andrade. Receber uma certificação internacional como esta reforça a importância de fortalecer o atendimento do SUS e demonstra que hospitais públicos e do interior também podem alcançar padrões internacionais de qualidade.” destaca."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Reconhecimento internacional"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A World Stroke Organization é uma organização internacional dedicada à prevenção e ao enfrentamento do AVC. Entre suas iniciativas está o Roadmap de Qualidade dos Serviços de AVC, instrumento que estabelece recomendações para a organização e a qualificação dos centros especializados. Na América Latina, o programa de certificação é desenvolvido em parceria com a Sociedade Ibero-Americana de Doenças Cerebrovasculares."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para receber o reconhecimento, os hospitais passam por uma avaliação técnica que considera estrutura, protocolos, composição das equipes e indicadores assistenciais. Entre os requisitos da categoria Centro Essencial estão a capacidade de realizar diagnóstico rápido, acesso à neuroimagem em tempo adequado, tratamento com trombólise venosa, assistência em unidade de AVC com equipe multiprofissional e estratégias de prevenção de novos eventos."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/f56413ad2f00.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159663/hospital-cleriston-andrade-conquista-certificacao-internacional-e-se-torna",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem efeito financeiro informado.",
+   "afetados": "Pacientes de Feira de Santana e região.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12681-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.681",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Agora Tem Especialistas: ajuste no crédito financeiro da terapia renal substitutiva",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Altera a Portaria GM/MS nº 11.179, de 12 de maio de 2026, para aperfeiçoar os mecanismos de identificação, registro e processamento da produção vinculada ao Programa Agora Tem Especialistas, no âmbito do Componente Créditos Financeiros, modalidade Terapia Renal Substitutiva - TRS.",
+  "pontos": [
+   "Altera a Portaria GM/MS nº 11.179/2026.",
+   "Cria a habilitação 38.09 (Créditos Financeiros TRS) no CNES, de inserção centralizada.",
+   "Vale para estabelecimentos privados, com ou sem fins lucrativos, que aderirem ao componente."
+  ],
+  "impacto": "Muda como a produção de hemodiálise dos prestadores privados é registrada e paga. Sem valor novo para os municípios atendidos.",
+  "altera": "Portaria GM/MS nº 11.179, de 12 de maio de 2026",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.681, DE 9 DE DEZEMBRO DE 2026 Altera a Portaria GM/MS nº 11.179, de 12 de maio de 2026, para aperfeiçoar os mecanismos de identificação, registro e processamento da produção vinculada ao Programa Agora Tem Especialistas, no âmbito do Componente Créditos Financeiros, modalidade Terapia Renal Substitutiva - TRS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição Federal, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º A Portaria GM/MS nº 11.179, de 12 de maio de 2026, passa a vigorar com as seguintes alterações:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "\"Art. 4º Fica instituído, na Tabela de Procedimentos do Sistema Único de Saúde - SUS, o incremento financeiro denominado Créditos Financeiros na Terapia Renal Substitutiva - TRS, aplicável aos procedimentos constantes do Anexo II desta Portaria, quando realizados por estabelecimentos de saúde privados com ou sem fins lucrativos detentores da habilitação 38.09 - Agora Tem Especialistas - Componente Créditos Financeiros TRS, no âmbito do Programa Agora Tem Especialistas.\" (NR)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º O título do Anexo II da Portaria GM/MS nº 11.179, de 12 de maio de 2026, p assa a vigorar com a seguinte redação:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "\"ANEXO II PROCEDIMENTOS HABILITADOS NO CÓDIGO 38.09 COM INCREMENTO POR MEIO DO COMPONENTE CRÉDITOS FINANCEIROS\" (NR)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Fica incluída, na Tabela de Habilitações do Cadastro Nacional de Estabelecimentos de Saúde - CNES, a habilitação 38.09 - Agora Tem Especialistas Componente Créditos Financeiros TRS, de inserção centralizada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A habilitação de que trata o caput será destinada aos estab elecimentos de saúde privados com ou sem fins lucrativos que aderirem ao Componente Créditos Financeiros do Programa Agora Tem Especialistas, na modalidade Terapia Renal Substitutiva - TRS, para a oferta de procedimentos destinados ao tratamento dialítico de pessoas com nefropatias crônicas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º Os estabelecimentos de saúde que formalizarem a adesão ao Componente Créditos Financeiros do Programa Agora Tem Especialistas, na modalidade Terapia Renal Substitutiva - TRS, somente farão jus à habilitação 38.09 - Agora Tem Especialistas Componente Créditos Financeiros TRS e ao respectivo incremento financeiro mediante comprovação de regularidade fiscal, cadastral e documental exigida para p articipação no Componente Créditos Financeiros do Programa Agora Tem Especialistas, conforme disposto na Portaria GM/MS nº 7307, de 25 de junho de 2025 e Portaria Conjunta MS/MF nº 10, de 23 de junho de 2025."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§ 1º Para os fins de que trata o caput, os estabelecimentos deverão apresentar e manter válidos:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "I - a Certidão Conjunta Negativa de Débitos relativos aos Tributos Federais e à Dívida Ativa da União, expedida conjuntamente pela Secretaria Especial da Receita Federal do Brasil e pela Procuradoria-Geral da Fazenda Nacional, nos termos do art. 195, § 3º, da Constituição Federal e do art. 47 da Lei nº 8.212, de 24 de julho de 1991;"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "II - a comprovação de inexistência de registro no Cadastro Informativo de Créditos não Quitados do Setor Público Federal (Cadin), nos termos do art. 6º-A da Lei nº 10.522, de 19 de julho de 2002; e III - as demais certidões, declarações e documentos exigidos na regulament ação do Componente Créditos Financeiros do Programa Agora Tem Especialistas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§ 2º A regularidade de que trata este artigo deverá ser mantida durante todo o período de participação da entidade no Componente Créditos Financeiros, modalidade Terapia Renal Substitutiva - TRS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§ 3º Novos débitos ou pendências constituídos em face da entidade participa nte deverão ser regularizados em até noventa dias da data em que se tornarem exigíveis, sob pena de exclusão do Programa e adoção das demais medidas administrativas cabíveis."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º Os estabelecimentos de saúde com adesão ao Componente Créditos Fina nceiros do Programa Agora Tem Especialistas, modalidade TRS, formalizada até 31 de dezembro de 2026, farão jus ao incremento financeiro de Créditos Financeiros TRS relativamente aos atendimentos realizados a partir da competência m arço de 2026, desde que comprovada a manutenção das condições de habilitação, na data de 31 de dezembro de 2026, notadamente aquelas dispostas na Portaria GM/MS nº 7.307, de 25 de junho de 2025, e na Portaria Conjunta MS/MF nº 10, de 23 de junho de 2025."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 6º Os estabelecimentos de saúde relacionados no Anexo I a esta Portaria , que aderiram exclusivamente ao Componente Créditos Financeiros do Programa Agora Tem Especialistas na modalidade TRS, e possuem Termo de Adesão vigente, receberão a habilitação 38.09 - Agora Tem Especialistas Componente Créditos Financeiros TRS no CNES, em substituição à habilitação 38.05 - Agora Tem Especialistas Componente Créditos Financeiros."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 7º Os estabelecimentos de saúde relacionados no Anexo II a esta Portari a, que aderiram ao Componente Créditos Financeiros do Programa Agora Tem Es pecialistas na Modalidade TRS e já possuíam anteriormente Termos de Adesão no Componente Créditos Financeiros receberão no CNES, a habilitação 38.09 - Agora Tem Especialistas Componente Créditos Financeiros TRS, cumulativamente à habilitação 38.0 5 - Agora Tem Especialistas Componente Créditos Financeiros."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 8º A habilitação prevista nos arts. 6º e 7º desta Portaria não altera os contratos, instrumentos de contratação ou vínculos existentes entre os estabelecimentos de saúde e os gestores estaduais, municipais ou do Distrito Federal, e não implica nova habilitação assistencial ou alteração da capacidade instalada do estabelecimento, destinando- se exclusivamente à identificação dos estabelecimentos elegíveis ao Comp onente Créditos Financeiros, na modalidade TRS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 9º Ficam alterados, na Tabela de Procedimentos, Medicamentos, Órteses, Próteses e Materiais Especiais do Sistema Único de Saúde - SUS, os atributos dos procedimentos listados no Anexo III a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 10. Caberá à Coordenação-Geral de Gestão de Sistemas de Informações em Saúde do Departamento de Regulação Assistencial e Controle da Secretaria de Atenção Especializada à Saúde - CGSI/DRAC/SAES/MS adotar as providências necessárias para implementar as alterações definidas nesta Portaria no CNES, no Repositório de Terminologias do SUS - RTS, no Sistema de Gerenciamento da Tabela de Procedimentos, Medica mentos e OPM do SUS - SIGTAP e no Sistema de Informação Ambulatorial - SIA/SUS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 11. Esta Portaria entra em vigor na data de sua publicação, com efeitos o peracionais nos sistemas de informação a partir da competência março de 2026."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem repasse direto. Afeta o faturamento de serviços privados de terapia renal contratados pelo SUS.",
+   "afetados": "Gestores que contratam serviços de terapia renal substitutiva e os prestadores privados habilitados.",
+   "riscos": "Prestador sem a habilitação 38.09 não recebe o incremento; erro de registro pode glosar a produção.",
+   "acoes": [
+    "Verificar se há serviço de TRS contratado nos municípios atendidos e se ele já tem a habilitação 38.09."
+   ]
+  }
+ },
+ {
+  "id": "dou-12698-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.698",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Renova a qualificação da UPA 24h Cidade Baixa (Salvador) — R$ 3.000.000,00 por ano",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Nova Opção VI II - UPA 24H Cidade Baixa Santo Antônio) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Salvador, no Estado da Bahia.",
+  "pontos": [
+   "Renovação válida por 3 anos, a partir da 10ª parcela de 2026.",
+   "Mantém R$ 3.000.000,00 por ano no teto MAC de Salvador (BA)."
+  ],
+  "impacto": "Bahia, mas Salvador. Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.698, DE 9 DE DEZEMBRO DE 2026 Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Nova Opção VI II - UPA 24H Cidade Baixa Santo Antônio) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Salvador, no Estado da Bahia."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica renovada, a contar da 10ª parcela de 2026, a qualificação da Unidade de Pronto Atendimento (UPA 24h Nova, Opção VIII, UPA 24H Cidade Baixa San to Antônio), conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação, conforme a Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Fica mantido recurso financeiro do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 3.000.000,00 (três milhões de reais), incorporado ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Salvador, no Estado da Bahia."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º O recurso orçamentário, objeto desta Portaria, correrá por conta do orçamento do Ministério da Saúde, devendo onerar o Programa de Trabalho 10.302.5118.8585 - Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Plano Orçamentário 0000."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º Esta Portaria entra em vigor na data de sua publicação, com efeito financeiro a partir da 10ª parcela de 2026."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=137"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=137",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Mantém R$ 3.000.000,00 por ano no teto MAC de Salvador. Nada para os municípios atendidos.",
+   "afetados": "Município de Salvador.",
+   "riscos": "",
+   "acoes": [
+    "Só para conhecimento. Serve de modelo de renovação de UPA."
+   ]
+  }
+ },
+ {
+  "id": "dou-12710-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.710",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Conselhos Locais de Saúde: resultado provisório retificado do Edital 11/2026",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "2026-12-11",
+  "resumo": "Torna público o resultado retificado do processo seletivo referente ao Edital nº 11/2026-SE/MS, destinado à adesão de Estados, Municípios e Distrito Federal às ações de fortalecimento e incentivo dos Conselhos Locais de Saúde.",
+  "pontos": [
+   "Prazo de recurso: 10 a 11 de dezembro de 2026.",
+   "Resultado é provisório e pode mudar após os recursos.",
+   "Na Bahia, aparece a UBS Barra do Bernardo, em Dom Basílio (classificada em 2º lugar).",
+   "Nenhum município atendido aparece na parte do anexo lida no DOU (o anexo continua na página seguinte)."
+  ],
+  "impacto": "Prazo curto de recurso. Nenhum município atendido apareceu na parte lida; o restante do anexo está na página seguinte do DOU.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.710, DE 9 DE DEZEMBRO DE 2026 Torna público o resultado retificado do processo seletivo referente ao Edital nº 11/2026-SE/MS, destinado à adesão de Estados, Municípios e Distrito Federal às ações de fortalecimento e incentivo dos Conselhos Locais de Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe confere os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica retificado o resultado provisório do processo seletivo referente ao Edital nº 11/2026-SE/MS, destinado à adesão de Estados, Municípios e Distrito Federal às ações de fortalecimento e incentivo dos Conselhos Locais de Saúde, mediante a republicação integral do Anexo desta Portaria, que passa a contemplar a relação completa dos proponentes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Os interessados poderão interpor recurso contra o resultado provis ório no período de 10 de dezembro de 2026 a 11 de dezembro de 2026, observadas as condições e os procedimentos estabelecidos no Edital nº 11/2026-SE/MS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º O resultado divulgado por meio desta Portaria possui caráter provisório e poderá ser alterado em decorrência da análise dos recursos interpostos, nos termos do Edital nº 11/2026-SE/MS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO I PROPOSTAS HABILITADAS . .Nº . UF .Município / UBS . NUP .Nota .IVS 2010 .Classificação .Situação . .1 .CE .Jaguaretama .25000.159335/2026-10 .100 . 0,424 .1 .Classificada . .2 .BA .Dom Basílio UBS Barra do Bernardo . 25000.157849/2026-22 .100 .0,377 .2 .Classificada . .3 .PE .Recife UBS Distrito Sanitário I .25000.158469/2026-13 .100 . 0,319 3 .Classificada . .4 .PE . Recife UBS Distrito Sanitário II .25000.158549/2026-61 .100 .0,319 .Classificada . .5 .PE . Recife UBS Distrito Sanitário III .25000.158615/2026-01 .100 .0,319 .Classificada . .6 .PE .Recife UBS Distrito Sanitário IV .25000.158663/2026-91 .100 . 0,319 .Classificada . .7 .PE .Recife UBS Distrito Sanitário V .25000.158639/2026-51 .100 . 0,319 .Classificada . .8 .PE .Recife UBS Distrito Sanitário VIII .25000.158704/2026-49 .100 . 0,319 .Classificada . .9 .PE .Recife UBS Joaquim Costa .25000.159189/2026-14 .100 . 0,319 . .Classificada . .10 . MG .Contagem .25000.160734/2026-15 .100 .0,3 .4 .Classificada . .11 . RS .Bagé .25000.160363/2026-71 .100 . 0,265 .5 .Classificada . .12 . MG .Uberaba .25000.158556/2026-62 .100 .0,206 .6 .Classificada"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Não informado nesta portaria.",
+   "afetados": "Municípios que se inscreveram no Edital nº 11/2026-SE/MS.",
+   "riscos": "Quem estiver desabilitado perde o prazo de recurso (11/12).",
+   "acoes": [
+    "Conferir se algum município atendido se inscreveu no Edital 11/2026 e, se estiver desabilitado, recorrer até 11/12."
+   ]
+  }
+ },
+ {
+  "id": "dou-5500-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.500",
+  "orgao": "Ministério da Saúde",
+  "titulo": "CEBAS da Santa Casa de Cruz das Almas (BA): cancelamento reconsiderado, sub judice",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Reconsidera, sub judice, a decisão que cancelou o CEBAS da Santa Casa de Misericórdia de Cruz das Almas, com sede no Cruz das Almas (BA) e torna sem efeito a Portaria SAES/MS nº 1.733, de 16 de maio de 2024.",
+  "pontos": [
+   "Reconsidera, sub judice, o cancelamento do CEBAS da Santa Casa de Misericórdia de Cruz das Almas (BA).",
+   "Torna sem efeito a Portaria SAES/MS nº 1.733/2024.",
+   "Vale até decisão judicial na ação nº 1011818-81.2025.4.01.3300."
+  ],
+  "impacto": "Bahia, fora dos municípios atendidos. Mostra a decisão provisória sobre a Santa Casa.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.500, DE 8 DE DEZEMBRO DE 2026 Reconsidera, sub judice, a decisão que cancelou o CEBAS da Santa Casa de Misericórdia de Cruz das Almas, com sede no Cruz das Almas (BA) e torna sem efeito a Portaria SAES/MS nº 1.733, de 16 de maio de 2024."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica reconsiderada, sub judice, a decisão que cancelou o Certificado de Entidade Beneficente de Assistência Social (CEBAS) da Santa Casa de Miseri córdia de Cruz das Almas, CNPJ nº 14.006.472/0001-66, com sede em Cruz das Almas (BA), nos termos da Nota Técnica nº 29/2026-CGPROF/DCEBAS/SAES/MS, constante do Processo nº 25000.042322/2022-71, até ulterior decisão judicial nos autos da ação nº 1011818- 81.2025.4.01.3300."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Fica sem efeito a Portaria SAES/MS nº 1.733, de 16 de maio de 2024, publicada no Diário Oficial da União - DOU nº 95, de 17 de maio de 2024, seção 1, página 137."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem repasse. O CEBAS dá isenção de contribuições sociais à entidade.",
+   "afetados": "Santa Casa de Cruz das Almas.",
+   "riscos": "Decisão provisória: pode mudar com a sentença.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-11993-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 11.993",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Republicação: desabilitação de leitos de UTI adulto no DF (anexo com incorreções corrigido)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "ANEXO . . IBGE . UF . MUNICÍPIO . ES T A B E L EC I M E N T O . C N ES . G ES T ÃO . NUP/SEI . TOTAL LEITOS UTI ADULTO - TIPO II HABILITADOS - COD: 26.01 . Nº LEITOS UTI ADULTO - TIPO II A DESABILITAR COD: 26.01 . TOTAL LEITOS UTI ADULTO - TIPO II REMANESCENTES HABILITADOS COD: 26.01 . PORTARIA DE HABILITAÇÃO - GM/MS . VALOR DO CUSTEIO A SER DEDUZI...",
+  "pontos": [
+   "Valor total a deduzir: R$ 1.971.000,00 por ano."
+  ],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 11.993, DE 20 DE JULHO DE 2026 (*)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ANEXO . .IBGE . UF .MUNICÍPIO .ES T A B E L EC I M E N T O .C N ES .G ES T ÃO .NUP/SEI .TOTAL LEITOS UTI ADULTO - TIPO II HABILITADOS - COD:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "26.01 .Nº LEITOS UTI ADULTO - TIPO II A DESABILITAR COD:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "26.01 .TOTAL LEITOS UTI ADULTO - TIPO II REMANESCENTES HABILITADOS COD: 26.01 .PORTARIA DE HABILITAÇÃO - GM/MS . VALOR DO CUSTEIO A SER DEDUZIDO/ANO R$ . 530010 DF BRASÍLIA HOME Hospital Ortopédico e Medicina Especializada 6243495 ES T A D U A L 25000.178200/2025-64 40 10 30 .Nº 6.995, de 23/05/2025 (9 leitos)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". R$ 1.773.900,00 . . . . . . . . . . . .Nº 5.562, de 22//10/2024 (1 leito)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". R$ 197.100,00 . .VALOR TOTAL A DEDUZIR .R$ 1.971.000,00 (*) Republicado por ter saído, do DOU nº 136, de 22/7/2026, Seção 1, Pág. 116, com incorreções no original."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=129",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem efeito financeiro direto para os municípios atendidos.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12686-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.686",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Emendas: incremento temporário ao custeio da Atenção Especializada — 3 proposta(s), R$ 3.190.000,00",
+  "tema": "Emendas",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde.",
+  "pontos": [
+   "3 proposta(s), total de R$ 3.190.000,00."
+  ],
+  "impacto": "Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.686, DE 9 DE DEZEMBRO DE 2026 Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, em observância a Lei nº 15.346, de 14 de janeiro de 2026, Lei Complementar nº 141, de 13 de janeiro de 2012, Lei nº 8.080, de 19 de setembro de 1990, Portaria de Consolidação nº 6, de 28 de setembro de 2017, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Ficam autorizados os Estados, o Distrito Federal e os Municípios descritos no anexo desta Portaria a receberem recursos financeiros referentes ao incremento temporário para o custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Os recursos financeiros tratados nesta Portaria referem-se à aplicação das emendas parlamentares para incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º As propostas de que tratam esta portaria serão processadas no InvestSUS, disponível no portalfns.saude.gov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º O Fundo Nacional de Saúde adotará as medidas necessárias para as transferências de recursos financeiros estabelecidas nesta Portaria aos respectivos Fundos de Saúde, em parcela única, em conformidade com os processos de pagamento instruídos pela Secretaria Finalística, após atendidas as condições previstas para essa modalidade de transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º A prestação de contas sobre a aplicação dos recursos financeiros será realizada por meio do Relatório Anual de Gestão - RAG, aprovado pelo respectivo Conselho local de saúde, nos termos dos artigos 34 a 36 da Lei Complementar nº 141, de 14 de janeiro de 2012."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 6º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO ENTES FEDERADOS AUTORIZADOS A RECEBEREM RECURSOS FINANCEIROS FEDERAIS DE EMENDAS DESTINADOS AO INCREMENTO TEMPORÁRIO AO CUSTEIO DOS SERVIÇOS DE ATENÇÃO ESPECIALIZADA À SAÚDE . .UF .MUNICÍPIO .E N T I DA D E .Nº DA PROPOSTA .VALOR TOTAL DA PROPOSTA (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".CÓ D."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E M E N DA .VALOR POR EMENDA (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".FUNCIONAL P R O G R A M ÁT I C A .C N ES .VALOR (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". .DF . BRASILIA .FUNDO DE SAUDE DO DISTRITO FEDERAL .36000830819202600 .2.000.000,00 .41100006 .2.000.000,00 .1030251182E900001 . 6963447 .2.000.000,00 . .MS .AQ U I DAU A N A . FUNDO MUNICIPAL DE SAUDE DE AQ U I DAU A N A .36000830850202600 .700.000,00 . 42790021 .700.000,00 .1030251182E900054 . 2659646 .700.000,00 . .RJ .SAO JOAO DE MERITI .FUNDO MUNICIPAL DE SAUDE DE SAO JOAO DE MERITI .36000830838202600 .490.000,00 .44180003 .490.000,00 .1030251182E900033 . 2283972 .490.000,00 . .T OT A L .3 PROPOSTAS .3.190.000,00 . . . . ."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=136"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=136",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Recurso de emenda em parcela única, processado no InvestSUS. Prestação de contas pelo RAG.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12687-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.687",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Emendas: incremento temporário ao custeio da Atenção Especializada",
+  "tema": "Emendas",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde.",
+  "pontos": [],
+  "impacto": "Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.687, DE 9 DE DEZEMBRO DE 2026 Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, em observância a Lei nº 15.346, de 14 de janeiro de 2026, Lei Complementar nº 141, de 13 de janeiro de 2012, Lei nº 8.080, de 19 de setembro de 1990, Portaria de Consolidação nº 6, de 28 de setembro de 2017, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Ficam autorizados os Estados, o Distrito Federal e os Municípios descritos no anexo desta Portaria a receberem recursos financeiros referentes ao incremento temporário para o custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Os recursos financeiros tratados nesta Portaria referem-se à aplicação das emendas parlamentares para incremento temporário ao custeio dos s erviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º As propostas de que tratam esta portaria serão processadas no InvestSUS, disponível no portalfns.saude.gov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º O Fundo Nacional de Saúde adotará as medidas necessárias para as transferências de recursos financeiros estabelecidas nesta Portaria aos respectivos Fundos de Saúde, em parcela única, em conformidade com os processos de pagamento instruídos pela Secretaria Finalística, após atendidas as condições previstas para essa modalidade de transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º A prestação de contas sobre a aplicação dos recursos financeiros será realizada por meio do Relatório Anual de Gestão - RAG, aprovado pelo respectivo Conselho local de saúde, nos termos dos artigos 34 a 36 da Lei Complementar nº 141, de 14 de janeiro de 2012."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 6º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=136"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=136",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Recurso de emenda em parcela única, processado no InvestSUS. Prestação de contas pelo RAG.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12688-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.688",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Emendas: incremento temporário ao custeio da Atenção Especializada — 3 proposta(s), R$ 5.035.000,00",
+  "tema": "Emendas",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde.",
+  "pontos": [
+   "3 proposta(s), total de R$ 5.035.000,00."
+  ],
+  "impacto": "Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.688, DE 9 DE DEZEMBRO DE 2026 Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, em observância a Lei nº 15.346, de 14 de janeiro de 2026, Lei Complementar nº 141, de 13 de janeiro de 2012, Lei nº 8.080, de 19 de setembro de 1990, Portaria de Consolidação nº 6, de 28 de setembro de 2017, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Ficam autorizados os Estados, o Distrito Federal e os Municípios descritos no anexo desta Portaria a receberem recursos financeiros referentes ao incremento temporário para o custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Os recursos financeiros tratados nesta Portaria referem-se à aplicação das emendas parlamentares para incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º As propostas de que tratam esta portaria serão processadas no InvestSUS, disponível no portalfns.saude.gov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º O Fundo Nacional de Saúde adotará as medidas necessárias para as transferências de recursos financeiros estabelecidas nesta Portaria aos respectivos Fundos de Saúde, em parcela única, em conformidade com os processos de pagamento instruídos pela Secretaria Finalística, após atendidas as condições previstas para essa modalidade de transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º A prestação de contas sobre a aplicação dos recursos financeiros será realizada por meio do Relatório Anual de Gestão - RAG, aprovado pelo respectivo Conselho local de saúde, nos termos dos artigos 34 a 36 da Lei Complementar nº 141, de 14 de janeiro de 2012."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 6º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO ENTES FEDERADOS AUTORIZADOS A RECEBEREM RECURSOS FINANCEIROS FEDERAIS DE EMENDAS DESTINADOS AO INCREMENTO TEMPORÁRIO AO CUSTEIO DOS SERVIÇOS DE ATENÇÃO ESPECIALIZADA À SAÚDE . .UF . MUNICÍPIO .E N T I DA D E .Nº DA PROPOSTA .VALOR TOTAL DA PROPOSTA (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".CÓ D."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "E M E N DA .VALOR POR EMENDA (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".FUNCIONAL P R O G R A M ÁT I C A .C N ES .VALOR (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". .AM .RIO PRETO DA EVA .FUNDO MUNICIPAL DE SAUDE - FMS DO MUNICPIO DE RIO PRETO DA EVA .36000828138202600 .2.000.000,00 .60060002 .2.000.000,00 .1030251182E900001 . 6553990 .2.000.000,00 . .MA .PINHEIRO .FUNDO MUNICIPAL DE SAUDE DE PINHEIRO .36000829257202600 .2.835.000,00 .60060002 .2.835.000,00 .1030251182E900001 . 6541658 .2.835.000,00 . .RS .ES T E I O .FUNDO MUNICIPAL DE SAUDE DE ES T E I O .36000829696202600 .200.000,00 .60060002 .200.000,00 .1030251182E900001 . 2229900 .200.000,00 . .T OT A L .3 PROPOSTAS .5.035.000,00 . . . . ."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=137"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=137",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Recurso de emenda em parcela única, processado no InvestSUS. Prestação de contas pelo RAG.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12689-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.689",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Obras de construção de UBS (Novo PAC) — R$ 4.583.000,00",
+  "tema": "Investimento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Autoriza o Município ou Distrito Federal a receber recursos financeiros destinados à execução de obras de construção de Unidades Básicas de Saúde - UBS.",
+  "pontos": [
+   "2 propostas: Aratuba (CE) e Tiradentes (MG), total R$ 4.583.000,00."
+  ],
+  "impacto": "Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.689, DE 9 DE DEZEMBRO DE 2026 Autoriza o Município ou Distrito Federal a receber recursos financeiros de stinados à execução de obras de construção de Unidades Básicas de Saúde - UBS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, em observância a Lei nº 15.346, de 14 de janeiro de 2026, Lei Complementar nº 141, de 13 de janeiro de 2012, Lei nº 8.080, de 19 de setembro de 1990, Lei nº 11.578, de 26 de novembro de 2007, Decreto nº 11.632, de 11 de agosto de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Ficam autorizados os Municípios ou Distrito Federal descritos no anexo desta Portaria, a receberem recursos financeiros destinados à execuçã o de obras de construção de Unidades Básicas de Saúde - UBS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º As propostas de que tratam essa portaria serão processadas no Sistema de Monitoramento de Obras Fundo a Fundo (SISMOB), por meio do InvestSUS Gestão, disponível no portalfns.saude.gov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º O Fundo Nacional de Saúde adotará as medidas necessárias para as transferências de recursos financeiros estabelecidos nesta Portaria aos respectivos Fundos de Saúde, em parcela única, em conformidade com os processos de pagamento instruídos pelas Secretarias Finalísticas, após atendidas as condições previstas para essa modalidade de transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º O Município ou Distrito Federal habilitado deverá informar periodicamente a situação de execução da proposta habilitada no SISMOB, nos termos da Portaria de Consolidação nº GM/MS 06, de 03 de outubro de 2017, TITULO IX, DO FINACIAMENTO FUNDO A FUNDO PARA EXECUÇÃO DE OBRAS, Arts. 1104 a 1120."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º A prestação de contas sobre a aplicação dos recursos financeiros será realizada por meio do Relatório Anual de Gestão - RAG, aprovado pelo respec tivo Conselho local de saúde, nos termos dos artigos 34 a 36 da Lei Complementar nº 141, de 14 de janeiro de 2012."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 6º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO ENTES FEDERADOS AUTORIZADOS A RECEBEREM RECURSOS FINANCEIROS FEDERAIS DESTINADOS À EXECUÇÃO DE OBRAS FUNDO A FUNDO DE CONSTRUÇÃO DE UNIDADES BÁSICAS DE SAÚDE - UBS, DO PROGRAMA DE ACELERAÇÃO DO CRESCIMENTO (NOVO PAC)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". .UF .MUNICÍPIO . E N T I DA D E .Nº DA PROPOSTA .VALOR TOTAL DA PROPOSTA (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".PROGRAMA ORÇ AMENTÁRIO .FUNCIONAL PROGRAMÁTICA . .CE .A R AT U BA .FUNDO MUNICIPAL DE SAUDE DE A R AT U BA .02417466000126002 .1.899.000,00 .0003 .10301511985810001 . .MG .T I R A D E N T ES .FUNDO MUNICIPAL DE SAUDE DE T I R A D E N T ES .97528928000126001 .2.684.000,00 .0003 .10301511985810001 . .T OT A L .2 PROPOSTA(S) .4.583.000,00 . ."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=137"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=137",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Recurso de obra em parcela única, acompanhado no SISMOB. Prestação de contas pelo RAG.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12702-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.702",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Renova a qualificação da UPA 24h Promorar (Teresina, PI) — R$ 3.600.000,00 por ano",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Ampliada Opção VIII - UPA24H - Promorar) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Teresina, no Estado do Piauí.",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.702, DE 9 DE DEZEMBRO DE 2026 Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Ampliada Opção VIII - UPA24H - Promorar) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Teresina, no Estado do Piauí."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica renovada a qualificação da Unidade de Pronto Atendimento, (UPA 24h Ampliada, Opção VIII, Unidade de Pronto Atendimento 24 horas UPA Promorar), conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A qualificação será válida por 3 (três) anos, podendo ser renovada mediante novo processo de avaliação, conforme a Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Fica mantido recurso financeiro do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 3.600.000,00 (três milhões e seiscentos mil reais), incorporado ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Teresina, no Estado do Piauí."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º O recurso orçamentário, objeto desta Portaria, correrá por conta do orçamento do Ministério da Saúde, devendo onerar o Programa de Trabalho 10.302.5118.8585 - Atenção à Saúde da População para Procedimentos em Média e Alta Complexidad e - Plano Orçamentário 0000."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO . .UF .IBGE . MUNICÍPIO .C N ES .ES T A B E L EC I M E N T O.G ES T ÃO .PROCESSO NUP-SEI .Nº PROPOSTA SAIPS .AMAZÔNIA L EG A L .O P Ç ÃO .PORTARIA DE Q U A L I F I C AÇ ÃO .CÓDIGO E D ES C R I Ç ÃO DO INCENTIVO .VALOR A SER MANTIDO(ANUAL R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". .PI .221100 .T E R ES I N A . 2679663 .UNIDADE DE PRONTO ATENDIMENTO 24 HORAS UPA PROMORAR .MUNICIPAL . 25000.071974/2018- 36 .226787 . N ÃO .VIII .GM/MS Nº 3.024, DE 8 DE JANEIRO DE 2024 .82.06- UPA 24h AMPLIADA - OPÇÃO VIII .3.600.000,00"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Mantém o recurso anual de custeio no teto MAC do município citado.",
+   "afetados": "Município citado na portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12709-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.709",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Renova a qualificação de uma USA do SAMU 192 (Aparecida de Goiânia, GO)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Renova qualificação de Unidade de Suporte Avançado (USA), destinada ao Serviço de Atendimento Móvel de Urgência (SAMU 192), pertencente à Central de Regulação das Urgências (CRU) de Aparecida de Goiânia (Centro Sul) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do município de Aparecida de Goiânia, no estado de Goiás.",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.709, DE 9 DE DEZEMBRO DE 2026 Renova qualificação de Unidade de Suporte Avançado (USA), destinada ao Serviço de Atendimento Móvel de Urgência (SAMU 192), pertencente à Central de Regulação das Urgências (CRU) de Aparecida de Goiânia (Centro Sul) e mantém os recursos do Bloco de Manutençã o das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do município de Aparecida de Goiânia, no estado de Goiás."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica renovada, a contar da 8ª parcela de 2026, a qualificação da Unidade de Suporte Avançado (USA), destinada ao Serviço de Atendimento Móvel de U rgência (SAMU 192), pertencente à Central de Regulação das Urgências (CRU) de Aparecida de Goiânia (Centro Sul), conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A qualificação será válida por 3 (três) anos, podendo ser renovada mediante novo processo de avaliação, em conformidade com a Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Fica mantido recurso do Bloco de Manutenção das Ações e Serviços Públ icos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do município de Aparecida de Goiânia, no estado de Goiás, no montante anual de R$ 151.647,60 (cento e cinquenta e um mil seiscentos e quarenta e sete reais e sessenta centavos) conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º O recurso orçamentário, objeto desta Portaria, correrá por conta do Orçamento do Ministério da Saúde, devendo onerar o Programa de Trabalho: 10.302.5118.8585 - Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Plano Orçamentário 0001."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º Esta Portaria entra em vigor na data de sua publicação, com efeito financeiro a partir da 8ª parcela de 2026."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO . .UF . MUNICÍPIO .IBGE . D ES C R I Ç ÃO .C N ES .Nº PROPOSTA SAIPS .G ES T ÃO .AMAZÔNIA L EG A L .CÓDIGO E DESCRIÇÃO DO INCENTIVO .PORTARIA DE Q U A L I F I C AÇ ÃO .VALOR DO CUSTEIO (ANUAL R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".NUP-SEI . .GO .APARECIDA DE GOIÂNIA .520140 .USA .6973000 .227500 . MUNICIPAL .N ÃO .82.51 - CENTRAL DE R EG U L AÇ ÃO DA S URGÊNCIAS SAMU 192 Q U A L I F I C A DA .GM/MS Nº 2.033, DE 6 DE NOVEMBRO DE 2023 .151.647,60 .25000.065107/2017- 81"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=138",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Mantém o recurso anual de custeio no teto MAC do município citado.",
+   "afetados": "Município citado na portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12711-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.711",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Emendas: incremento temporário ao custeio da Atenção Especializada — 11 proposta(s), R$ 16.829.926,00",
+  "tema": "Emendas",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde.",
+  "pontos": [
+   "11 proposta(s), total de R$ 16.829.926,00."
+  ],
+  "impacto": "Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.711, DE 9 DE DEZEMBRO DE 2026 Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, em observância a Lei nº 15.346, de 14 de janeiro de 2026, Lei Complementar nº 141, de 13 de janeiro de 2012, Lei nº 8.080, de 19 de setembro de 1990, Portaria de Consolidação nº 6, de 28 de setembro de 2017, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Ficam autorizados os Estados, o Distrito Federal e os Municípios descritos no anexo desta Portaria a receberem recursos financeiros referentes ao incremento temporário para o custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Os recursos financeiros tratados nesta Portaria referem-se à aplicação das emendas parlamentares para incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º As propostas de que tratam esta portaria serão processadas no InvestSUS, disponível no portalfns.saude.gov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º O Fundo Nacional de Saúde adotará as medidas necessárias para as transferências de recursos financeiros estabelecidas nesta Portaria aos respectivos Fundos de Saúde, em parcela única, em conformidade com os processos de pagamento instruídos pela Secre taria Finalística, após atendidas as condições previstas para essa modalidade de transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º A prestação de contas sobre a aplicação dos recursos financeiros será realizada por meio do Relatório Anual de Gestão - RAG, aprovado pelo respectivo Conselho local de saúde, nos termos dos artigos 34 a 36 da Lei Complementar nº 141, de 14 de janeiro de 20 12."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 6º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO ENTES FEDERADOS AUTORIZADOS A RECEBEREM RECURSOS FINANCEIROS FEDERAIS DE EMENDAS DESTINADOS AO INCREMENTO TEMPORÁRIO AO CUSTEIO DOS SERVIÇOS DE ATENÇÃO ESPECIALIZADA À SAÚDE . .UF . MUNICÍPIO .E N T I DA D E .Nº DA PROPOSTA .VALOR TOTAL DA PROPOSTA (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".CÓD. EMENDA .VALOR POR EMENDA (R$) .FUNCIONAL PROGRAMÁTICA .C N ES .VALOR (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". .CE .ITAPIPOCA .FUNDO MUNICIPAL DE SAUDE DE ITAPIPOCA .36000830888202600 .2.767.550,00 .60060002 . 2.767.550,00 .1030251182E900001 .2426323 .2.767.550,00 . .MA .PRESIDENTE DUTRA .FUNDO MUNICIPAL DE S AU D E .36000825399202600 .1.500.000,00 .60060002 60060002 . 500.000,00 1.000.000,00 .1030251182E900001 .7178638 7178638 .500.000,00 1.000.000,00 . .PA . AC A R A .FUNDO MUNICIPAL DE S AU D E .36000827665202600 .2.000.000,00 .60060002 60060002 . 500.000,00 1.500.000,00 .1030251182E900001 1030251182E900001 .6541291 6541291 .500.000,00 1.500.000,00 . .PA . BELEM .FUNDO MUNICIPAL DE S AU D E .36000825981202600 .9.535.100,00 .60060002 . 9.535.100,00 .1030251182E900001 .5402875 .9.535.100,00 . .PR .C U R I T I BA .FUNDO ESTADUAL DE SAUDE DO PARANA - F U N S AU D E .36000811886202600 .200.000,00 .60060002 . 200.000,00 .1030251182E900001 .3802027 .200.000,00 . .PR .C U R I T I BA .FUNDO ESTADUAL DE SAUDE DO PARANA - F U N S AU D E .36000811904202600 .250.000,00 .60060002 . 250.000,00 .1030251182E900001 .3208931 .250.000,00 . .PR .C U R I T I BA .FUNDO ESTADUAL DE SAUDE DO PARANA - F U N S AU D E .36000812526202600 .58.424,00 .60060002 .58.424,00 .1030251182E900001 .3402320 .58.424,00 . .PR .C U R I T I BA .FUNDO ESTADUAL DE SAUDE DO PARANA - F U N S AU D E .36000812528202600 .183.372,00 .60060002 . 183.372,00 .1030251182E900001 .3804771 .183.372,00 . .PR .C U R I T I BA .FUNDO ESTADUAL DE SAUDE DO PARANA - F U N S AU D E .36000812529202600 .67.897,00 .60060002 .67.897,00 .1030251182E900001 .3897478 .67.897,00 . .PR .C U R I T I BA .FUNDO ESTADUAL DE SAUDE DO PARANA - F U N S AU D E . 36000813154202600 .200.000,00 .60060002 .200.000,00 .1030251182E900001 .3418650 .200.000,00 . .PR .C U R I T I BA .FUNDO ESTADUAL DE SAUDE DO PARANA - F U N S AU D E . 36000813156202600 .67.583,00 .60060002 .67.583,00 .1030251182E900001 .9539468 .67.583,00 . .T OT A L .11 PROPOSTAS .16.829.926,00 . . . . ."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=148"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=148",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Recurso de emenda em parcela única, processado no InvestSUS. Prestação de contas pelo RAG.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12712-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.712",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Emendas: incremento temporário ao custeio da Atenção Especializada",
+  "tema": "Emendas",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde.",
+  "pontos": [],
+  "impacto": "Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.712, DE 9 DE DEZEMBRO DE 2026 Autoriza o Estado, Município ou Distrito Federal a receber recursos referentes ao incremento temporário ao custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, em observância a Lei nº 15.346, de 14 de janeiro de 2026, Lei Complementar nº 141, de 13 de janeiro de 2012, Lei nº 8.080, de 19 de setembro de 1990, Portaria de Consolidação nº 6, de 28 de setembro de 2017, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Ficam autorizados os Estados, o Distrito Federal e os Municípios descritos no anexo desta Portaria a receberem recursos financeiros referentes ao incremento temporário para o custeio dos serviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Os recursos financeiros tratados nesta Portaria referem-se à aplicação das emendas parlamentares para incremento temporário ao custeio dos s erviços de Atenção Especializada à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º As propostas de que tratam esta portaria serão processadas no InvestSUS, disponível no portalfns.saude.gov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º O Fundo Nacional de Saúde adotará as medidas necessárias para as transferências de recursos financeiros estabelecidas nesta Portaria aos respectivos Fundos de Saúde, em parcela única, em conformidade com os processos de pagamento instruídos pela Secretaria Finalística, após atendidas as condições previstas para essa modalidade de transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º A prestação de contas sobre a aplicação dos recursos financeiros será realizada por meio do Relatório Anual de Gestão - RAG, aprovado pelo respectivo Conselho local de saúde, nos termos dos artigos 34 a 36 da Lei Complementar nº 141, de 14 de janeiro de 2012."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 6º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=148"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=148",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Recurso de emenda em parcela única, processado no InvestSUS. Prestação de contas pelo RAG.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12713-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.713",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Equipamentos e materiais permanentes — 1 proposta(s), R$ 259.967,00",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde.",
+  "pontos": [
+   "1 proposta(s), total de R$ 259.967,00."
+  ],
+  "impacto": "Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.713, DE 9 DE DEZEMBRO DE 2026 Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SA?DE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, em observância a Lei nº 15.346, de 14 de janeiro de 2026, Lei Complementar nº 141, de 13 de janeiro de 2012, Lei nº 8.080, de 19 de setembro de 1990, Portaria de Consolidação nº 6, de 28 de setembro de 2017, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Ficam autorizados os Estados, os Municípios ou Distrito Federal no anexo desta Portaria a receberem recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º As propostas de que tratam esta portaria serão processadas no InvestSUS, disponível no portalfns.saude.gov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º O Fundo Nacional de Saúde adotará as medidas necessárias para as transferências de recursos financeiros estabelecidos nesta Portaria aos resp ectivos Fundos de Saúde, em parcela única, em conformidade com os processos de pagamento instruídos pelas Secretarias Finalísticas, após atendidas as condições previstas para essa modalidade de transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º A prestação de contas sobre a aplicação dos recursos financeiros será realizada por meio do Relatório Anual de Gestão - RAG, aprovado pelo respectivo Conselho local de saúde, nos termos dos artigos 34 a 36 da Lei Complementar nº 141, de 14 de janeiro de 2012."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO Entes federados autorizados a receberem recursos financeiros federais destinados à aquisição de equipamentos e materiais permanentes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". .UF .MUNICÍPIO .E N T I DA D E .Nº DA PROPOSTA .CÓD. EMENDA .VALOR POR PARLAMENTAR (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".VALOR TOTAL DA PROPOSTA (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".FUNCIONAL P R O G R A M ÁT I C A . .SP . P A R AG U AC U P AU L I S T A .FUNDO MUNICIPAL DE SAUDE DA ES T A N C I A TURISTICA DE P A R AG U AC U P AU L I S T A .11909974000126013 .23560005 .259.967,00 .259.967,00 .10302511885350035 . .T OT A L .1 PROPOSTAS . .259.967,00 ."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=149"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=149",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Recurso de investimento em parcela única, processado no InvestSUS. Prestação de contas pelo RAG.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12714-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.714",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Equipamentos e materiais permanentes — 1 proposta(s), R$ 199.948,00",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde.",
+  "pontos": [
+   "1 proposta(s), total de R$ 199.948,00."
+  ],
+  "impacto": "Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.714, DE 9 DE DEZEMBRO DE 2026 Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SA?DE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, em observância a Lei nº 15.346, de 14 de janeiro de 2026, Lei Complementar nº 141, de 13 de janeiro de 2012, Lei nº 8.080, de 19 de setembro de 1990, Portaria de Consolidação nº 6, de 28 de setembro de 2017, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Ficam autorizados os Estados, os Municípios ou Distrito Federal no anexo desta Portaria a receberem recursos financeiros destinados à aquisiç ão de equipamentos e materiais permanentes para estabelecimentos de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º As propostas de que tratam esta portaria serão processadas no InvestSUS, disponível no portalfns.saude.gov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º O Fundo Nacional de Saúde adotará as medidas necessárias para as transferências de recursos financeiros estabelecidos nesta Portaria aos respectivos Fundos de Saúde, em parcela única, em conformidade com os processos de pagamento instruídos pelas Secretarias Finalísticas, após atendidas as condições previstas para essa modalidade de transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º A prestação de contas sobre a aplicação dos recursos financeiros será realizada por meio do Relatório Anual de Gestão - RAG, aprovado pelo respec tivo Conselho local de saúde, nos termos dos artigos 34 a 36 da Lei Complementar nº 141, de 14 de janeiro de 2012."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO Entes federados autorizados a receberem recursos financeiros federais destinados à aquisição de equipamentos e materiais permanentes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". .UF . MUNICÍPIO .E N T I DA D E .Nº DA PROPOSTA .CÓD. EMENDA .VALOR POR PARLAMENTAR (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".VALOR TOTAL DA PROPOSTA (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". FUNCIONAL P R O G R A M ÁT I C A . .TO . PRAIA NORTE .FUNDO MUNICIPAL DE SAUDE DE PRAIA NORTE - TO .11420797000126003 .30680004 .199.948,00 .199.948,00 .10302511885350017 . .T OT A L .1 PROPOSTAS . .199.948,00 ."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=150"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=150",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Recurso de investimento em parcela única, processado no InvestSUS. Prestação de contas pelo RAG.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12715-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.715",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Equipamentos e materiais permanentes — 1 proposta(s), R$ 274.977,00",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde.",
+  "pontos": [
+   "1 proposta(s), total de R$ 274.977,00."
+  ],
+  "impacto": "Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.715, DE 9 DE DEZEMBRO DE 2026 Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SA?DE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, em observância a Lei nº 15.346, de 14 de janeiro de 2026, Lei Complementar nº 141, de 13 de janeiro de 2012, Lei nº 8.080, de 19 de setembro de 1990, Portaria de Consolidação nº 6, de 28 de setembro de 2017, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Ficam autorizados os Estados, os Municípios ou Distrito Federal no anexo desta Portaria a receberem recursos financeiros destinados à aquisiç ão de equipamentos e materiais permanentes para estabelecimentos de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º As propostas de que tratam esta portaria serão processadas no InvestSUS, disponível no portalfns.saude.gov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º O Fundo Nacional de Saúde adotará as medidas necessárias para as transferências de recursos financeiros estabelecidos nesta Portaria aos respectivos Fundos de Saúde, em parcela única, em conformidade com os processos de pagamento instruídos pelas Secretarias Finalísticas, após atendidas as condições previstas para essa modalidade de transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º A prestação de contas sobre a aplicação dos recursos financeiros será realizada por meio do Relatório Anual de Gestão - RAG, aprovado pelo respec tivo Conselho local de saúde, nos termos dos artigos 34 a 36 da Lei Complementar nº 141, de 14 de janeiro de 2012."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO Entes federados autorizados a receberem recursos financeiros federais destinados à aquisição de equipamentos e materiais permanentes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". .UF . MUNICÍPIO .E N T I DA D E .Nº DA PROPOSTA .CÓD. EMENDA .VALOR POR PARLAMENTAR (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".VALOR TOTAL DA PROPOSTA (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". FUNCIONAL P R O G R A M ÁT I C A . .PA . JAC A R EAC A N G A .FUNDO MUNICIPAL DE SAUDE DE JAC A R EAC A N G A .11462638000126003 .50410003 .274.977,00 .274.977,00 .10302511885350001 . .T OT A L .1 PROPOSTAS . .274.977,00 ."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=150"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=150",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Recurso de investimento em parcela única, processado no InvestSUS. Prestação de contas pelo RAG.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-12716-gm",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.716",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Equipamentos e materiais permanentes — 1 proposta(s), R$ 135.730,00",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde.",
+  "pontos": [
+   "1 proposta(s), total de R$ 135.730,00."
+  ],
+  "impacto": "Nenhum município atendido no anexo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.716, DE 9 DE DEZEMBRO DE 2026 Autoriza o Estado, Município ou Distrito Federal a receber recursos financeiros destinados à aquisição de equipamentos e materiais permanentes para estabelecimentos de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SA?DE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, em observância a Lei nº 15.346, de 14 de janeiro de 2026, Lei Complementar nº 141, de 13 de janeiro de 2012, Lei nº 8.080, de 19 de setembro de 1990, Portaria de Consolidação nº 6, de 28 de setembro de 2017, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Ficam autorizados os Estados, os Municípios ou Distrito Federal no anexo desta Portaria a receberem recursos financeiros destinados à aquisiç ão de equipamentos e materiais permanentes para estabelecimentos de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º As propostas de que tratam esta portaria serão processadas no InvestSUS, disponível no portalfns.saude.gov.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º O Fundo Nacional de Saúde adotará as medidas necessárias para as transferências de recursos financeiros estabelecidos nesta Portaria aos respectivos Fundos de Saúde, em parcela única, em conformidade com os processos de pagamento instruídos pelas Secretarias Finalísticas, após atendidas as condições previstas para essa modalidade de transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º A prestação de contas sobre a aplicação dos recursos financeiros será realizada por meio do Relatório Anual de Gestão - RAG, aprovado pelo respec tivo Conselho local de saúde, nos termos dos artigos 34 a 36 da Lei Complementar nº 141, de 14 de janeiro de 2012."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 5º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "ALEXANDRE ROCHA SANTOS PADILHA ANEXO Entes federados autorizados a receberem recursos financeiros federais destinados à aquisição de equipamentos e materiais permanentes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". .UF . MUNICÍPIO .E N T I DA D E .Nº DA PROPOSTA .CÓD. EMENDA .VALOR POR PARLAMENTAR (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ".VALOR TOTAL DA PROPOSTA (R$)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". FUNCIONAL P R O G R A M ÁT I C A . .GO .CROMINIA .FUNDO MUNICIPAL DE SAUDE DE CROMINIA .11435485000126009 .71100005 .135.730,00 .135.730,00 .10302511885358003 . .T OT A L .1 PROPOSTAS . .135.730,00 ."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=150"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=150",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Recurso de investimento em parcela única, processado no InvestSUS. Prestação de contas pelo RAG.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5455-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.455",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS da Associação Hospital São José de Porto Lucena, com sede em Porto Lucena (RS)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS da Associação Hospital São José de Porto Lucena, com sede em Porto Lucena (RS).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.455, DE 30 DE NOVEMBRO DE 2026 Defere a Renovação do CEBAS da Associação Hospital São José de Porto Lucena, com sede em Porto Lucena (RS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Associação Hospital São José de Porto Lucena, CNPJ nº 94.746.567/0001-55, com sede em Porto Lucena (RS), em razão da comprovação da prestação anual de serviços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 891/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.181104/2024- 12."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2025 a 31 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5459-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.459",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS do Instituto do Fígado e Transplantado de Pernambuco - IFP, com sede em Recife (PE)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS do Instituto do Fígado e Transplantado de Pernambuco - IFP, com sede em Recife (PE).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.459, DE 30 DE NOVEMBRO DE 2026 Defere a Renovação do CEBAS do Instituto do Fígado e Transplantado de Pernambuco - IFP, com sede em Recife (PE)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), do Instituto do Fígado e Transplantado de Pernambuco - IFP, CNPJ nº 07.421.280/0001-50, com sede em Recife (PE), em razão da comprovação da prestação anual de serviços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 917/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.196717/2025-35."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2026 a 31 de dezembro de 2028."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5460-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.460",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Indefere a Renovação do CEBAS da Santa Casa de Monte Alegre de Minas, com sede em Monte Alegre de Minas (MG)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Indefere a Renovação do CEBAS da Santa Casa de Monte Alegre de Minas, com sede em Monte Alegre de Minas (MG).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.460, DE 30 DE NOVEMBRO DE 2026 Indefere a Renovação do CEBAS da Santa Casa de Monte Alegre de Minas, com sede em Monte Alegre de Minas (MG)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica indeferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Santa Casa de Monte Alegre de Minas, CNPJ nº 22.547.947/0001-50, com sede em Monte Alegre de Minas (MG), em razão da não comprovação dos requisitos da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 893/2026-CGCER/DCEBAS/SAES/MS, constante d o Processo nº 25000.181766/2024-92."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º A instituição requerente fica notificada para, caso queira, apresentar recurso administrativo no prazo de 30 (trinta) dias a contar da data da prese nte publicação, conforme legislação pertinente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 4º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5461-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.461",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Indefere a Concessão do CEBAS do Serviço de Obras Sociais de Lambari, com sede em Lambari (MG)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Indefere a Concessão do CEBAS do Serviço de Obras Sociais de Lambari, com sede em Lambari (MG).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.461, DE 30 DE NOVEMBRO DE 2026 Indefere a Concessão do CEBAS do Serviço de Obras Sociais de Lambari, com sede em Lambari (MG)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica indeferida a Concessão do Certificado de Entidade Beneficente de Assistência Social (CEBAS), do Serviço de Obras Sociais de Lambari, CNPJ nº 21.404.082/0001-00, com sede em Lambari (MG), em razão da não comprovação dos requisitos da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 890/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.181097/2023-78."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º A instituição requerente fica notificada para, caso queira, apresentar recurso administrativo no prazo de 30 (trinta) dias a contar da data da prese nte publicação, conforme legislação pertinente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5462-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.462",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Indefere a Concessão do CEBAS da Fundação Frei Caneca, com sede em Garanhuns (PE)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Indefere a Concessão do CEBAS da Fundação Frei Caneca, com sede em Garanhuns (PE).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.462, DE 30 DE NOVEMBRO DE 2026 Indefere a Concessão do CEBAS da Fundação Frei Caneca, com sede em Garanhuns (PE)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica indeferida a Concessão do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Fundação Frei Caneca, CNPJ nº 06.159.960/0001-85, com sede em Garanhuns (PE), em razão da não comprovação dos requisitos da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnic o nº 920/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.026667/2026-19."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º A instituição requerente fica notificada para, caso queira, apresentar recurso administrativo no prazo de 30 (trinta) dias a contar da data da presente publicação, conforme legislação pertinente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5463-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.463",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Indefere a Concessão do CEBAS do Instituto Semear, com sede em Águas Lindas de Goiás (GO)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Indefere a Concessão do CEBAS do Instituto Semear, com sede em Águas Lindas de Goiás (GO).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.463, DE 30 DE NOVEMBRO DE 2026 Indefere a Concessão do CEBAS do Instituto Semear, com sede em Águas Lindas de Goiás (GO)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica indeferida a Concessão do Certificado de Entidade Beneficente de Assistência Social (CEBAS), do Instituto Semeara, CNPJ nº 05.682.233/0001-35, com sede em Águas Lindas de Goiás (GO), em razão da não comprovação dos requisitos da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 909/2026- CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.025940/2026-80."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º A instituição requerente fica notificada para, caso queira, apresentar recurso administrativo no prazo de 30 (trinta) dias a contar da data da presente publicação, conforme legislação pertinente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5464-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.464",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Habilita, em Regime de Hospital Dia, o Hospital Beneficente Santa Terezinha (RS)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Habilita, em Regime de Hospital Dia, o Hospital Beneficente Santa Terezinha (RS).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.464, DE 1º DE DEZEMBRO DE 2026 Habilita, em Regime de Hospital Dia, o Hospital Beneficente Santa Terezinha (RS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve: resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica habilitado, no código 12.02 - Procedimentos cirúrgicos, diagn ósticos ou terapêuticos em Regime de Hospital Dia, o estabelecimento a seguir descrito."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": ". .UF .IBGE .MUNICÍPIO .C N ES .ES T A B E L EC I M E N T O .G ES T ÃO .Nº LEITOS .PROPOSTA SAIPS . .RS .430680 . ENCANTADO .2252228 .HOSPITAL BENEFICENTE SANTA TEREZINHA .MUNICIPAL .05 .229779 Art. 2º A habilitação concedida por esta Portaria não acarretará impacto financeiro ao estado e/ou município, conforme dispõe o art. 7º V, 1, do Anexo 1 do Anexo XXIV, da Portaria de Consolidação nº 2, de 28 de setembro de 2017."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem efeito financeiro direto para os municípios atendidos.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5466-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.466",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS da Santa Casa de Misericórdia de Pedralva, com sede em Pedralva (MG)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS da Santa Casa de Misericórdia de Pedralva, com sede em Pedralva (MG).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.466, DE 1º DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS da Santa Casa de Misericórdia de Pedralva, com sede em Pedralva (MG)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Santa Casa de Misericórdia de Pedralva, CNPJ nº 23.438.096/0001-70, com sede em Pedralva (MG), em razão da comprovação da p restação anual de serviços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulament os, nos termos da Parecer Técnico nº 914/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.165344/2026-31."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2027 a 31 de dezembro de 2029."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5467-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.467",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS da Fundação Espírita Allan Kardec, com sede em Franca (SP)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS da Fundação Espírita Allan Kardec, com sede em Franca (SP).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.467, DE 2 DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS da Fundação Espírita Allan Kardec, com sede em Franca (SP)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Fundação Espírita Allan Kardec, CNPJ nº 47.957.667/0001-40, com sede em Franca (SP), em razão da comprovação da prestação anual de serviç os ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 921/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.183090/2024-71."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2025 a 31 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5468-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.468",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS da Real e Benemérita Associação Portuguesa de Beneficência, com sede em São Paulo (SP)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS da Real e Benemérita Associação Portuguesa de Beneficência, com sede em São Paulo (SP).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.468, DE 2 DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS da Real e Benemérita Associação Portuguesa de Beneficência, com sede em São Paulo (SP)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Real e Benemérita Associação Portuguesa de Beneficência, CNPJ nº 61.599.908/0001-58, com sede em São Paulo (SP), pela realização de projetos de apoio ao desenvolvimento institucional do SUS, em conformidade com o art. 14 da Lei complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 918/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.180763/2024-31."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2025 a 31 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5469-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.469",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS da Associação Beneficente Hospital Santa Rita, com sede em Medina (MG)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS da Associação Beneficente Hospital Santa Rita, com sede em Medina (MG).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.469, DE 2 DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS da Associação Beneficente Hospital Santa Rita, com sede em Medina (MG)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Associação Beneficente Hospital Santa Rita , CNPJ nº 20.854.436/0001-55, com sede em Medina (MGJ), em razão da comprovação da pr estação anual de serviços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 922/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.169541/2024-68."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2025 a 31 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=151",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5470-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.470",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Indefere a Renovação do CEBAS da Associação Hospital Panambi, com sede em Panambi (RS)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Indefere a Renovação do CEBAS da Associação Hospital Panambi, com sede em Panambi (RS).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.470, DE 2 DE DEZEMBRO DE 2026 Indefere a Renovação do CEBAS da Associação Hospital Panambi, com sede em Panambi (RS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica indeferida a Renovação Concessão do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Associação Hospital Panambi, CNPJ nº 91.985.275/0001-87, com sede em Panambi (RS), em razão da não comprovação dos requisitos da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 923/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.183075/2024-23."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º A instituição requerente fica notificada para, caso queira, apresentar recurso administrativo no prazo de 30 (trinta) dias a contar da data da presente publicação, conforme legislação pertinente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5471-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.471",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS da Santa Casa de Misericórdia de Penedo, com sede em Penedo (AL)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS da Santa Casa de Misericórdia de Penedo, com sede em Penedo (AL).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.471, DE 2 DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS da Santa Casa de Misericórdia de Penedo, com sede em Penedo (AL)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Santa Casa de Misericórdia de Penedo, CNPJ nº 12.542.999/0001-80, com sede em Penedo (AL), em razão da comprovação da prestação anual de serviços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulament os, nos termos da Parecer Técnico nº 924/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.183101/2024-13."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 07 de dezembro de 2024 a 06 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5472-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.472",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Indefere a Renovação do CEBAS do Hospital Divinense Service, com sede em Divino (MG)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Indefere a Renovação do CEBAS do Hospital Divinense Service, com sede em Divino (MG).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.472, DE 2 DE DEZEMBRO DE 2026 Indefere a Renovação do CEBAS do Hospital Divinense Service, com sede em Divino (MG)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica indeferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), do Hospital Divinense Service, CNPJ nº 19.578.376/0001-06, com sede em Divino (MG), em razão da não comprovação dos requisitos da Lei Comple mentar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 919/2026- CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.063774/2026-10."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º A instituição requerente fica notificada para, caso queira, apresentar recurso administrativo no prazo de 30 (trinta) dias a contar da data da presente publicação, conforme legislação pertinente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5473-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.473",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Indefere a Renovação do CEBAS da Associação Hospitalar Armando Vidal, com sede em São Fidelis (RJ)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Indefere a Renovação do CEBAS da Associação Hospitalar Armando Vidal, com sede em São Fidelis (RJ).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.473, DE 2 DE DEZEMBRO DE 2026 Indefere a Renovação do CEBAS da Associação Hospitalar Armando Vidal, com sede em São Fidelis (RJ)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica indeferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Associação Hospitalar Armando Vidal, CNPJ nº 31.634.918/0001-16, com sede em São Fidelis (RJ), em razão da não comprovação dos requisitos da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 926/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.185244/2024-60."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º A instituição requerente fica notificada para, caso queira, apresentar recurso administrativo no prazo de 30 (trinta) dias a contar da data da prese nte publicação, conforme legislação pertinente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5475-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.475",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS da Associação Hospitalar Comunitária Regional de Saúde, com sede em Constantina (RS)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS da Associação Hospitalar Comunitária Regional de Saúde, com sede em Constantina (RS).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.475, DE 2 DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS da Associação Hospitalar Comunitária Regional de Saúde, com sede em Constantina (RS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Associação Hospitalar Comunitária Regional de Saúde, CNPJ nº 04.928.075/0001-98, com sede em Constantina (RS), em razão da comprovação da prestação anual de serviços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulament os, nos termos da Parecer Técnico nº 931/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.181200/2024-61."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2025 a 31 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5476-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.476",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Indefere a Renovação do CEBAS da Irmandade da Santa Casa de Misericórdia de Cafelândia, com sede em Cafelândia (SP)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Indefere a Renovação do CEBAS da Irmandade da Santa Casa de Misericórdia de Cafelândia, com sede em Cafelândia (SP).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.476, DE 2 DE DEZEMBRO DE 2026 Indefere a Renovação do CEBAS da Irmandade da Santa Casa de Misericórdia de Cafelândia, com sede em Cafelândia (SP)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica indeferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Irmandade da Santa Casa de Misericórdia de Cafelândia, CNPJ nº 45.923.687/0001-75, com sede em Cafelândia (SP), em razão da não comprovação dos requisitos da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 904/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.166891/ 2024-72."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5477-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.477",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS do Hospital Beneficente Sinimbu, com sede em Sinimbu (RS)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS do Hospital Beneficente Sinimbu, com sede em Sinimbu (RS).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.477, DE 2 DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS do Hospital Beneficente Sinimbu, com sede em Sinimbu (RS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), do Hospital Beneficente Sinimbu, CNPJ nº 95.433.744/0001-06, com sede em Sinimbu (RS), em razão da comprovação da prestação anual de servi ços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer T écnico nº 928/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.185291/ 2024-11."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2025 a 31 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5478-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.478",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Indefere a Renovação do CEBAS do Hospital de Caridade de Palmeira, com sede em Palmeira (PR)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Indefere a Renovação do CEBAS do Hospital de Caridade de Palmeira, com sede em Palmeira (PR).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.478, DE 3 DE DEZEMBRO DE 2026 Indefere a Renovação do CEBAS do Hospital de Caridade de Palmeira, com sede em Palmeira (PR)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica indeferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), do Hospital de Caridade de Palmeira, CNPJ nº 79.572.665/0001- 20, com sede em Palmeira (PR), em razão da não comprovação dos requisitos da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 886/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.179780/ 2024-26."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º A instituição requerente fica notificada para, caso queira, apresentar recurso administrativo no prazo de 30 (trinta) dias a contar da data da presente publicação, conforme legislação pertinente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5479-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.479",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS da Associação Hospitalar de Caridade Serro Azul, com sede em Cerro Largo (SC)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS da Associação Hospitalar de Caridade Serro Azul, com sede em Cerro Largo (SC).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.479, DE 3 DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS da Associação Hospitalar de Caridade Serro Azul, com sede em Cerro Largo (SC)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Associação Hospitalar de Caridade Serro Azul, CNPJ nº 08.636.725/0001-82, com sede em Cerro Largo (SC), em razão da comprovação d a prestação anual de serviços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 927/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.185319/2024-11."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2025 a 31 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5482-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.482",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS da Fundação Luverdense de Saúde, com sede em Lucas do Rio Verde (MT)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS da Fundação Luverdense de Saúde, com sede em Lucas do Rio Verde (MT).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.482, DE 3 DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS da Fundação Luverdense de Saúde, com sede em Lucas do Rio Verde (MT)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Fundação Luverdense de Saúde, CNPJ nº 03.178.170/0001- 59, com sede em Rio Verde (MT), em razão da comprovação da prestação anual de serviços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 934/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.187342/2024-31."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2025 a 31 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5484-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.484",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS da Associação Hospitalar Nossa Senhora dos Anjos, com sede em Itambacuri (MG)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS da Associação Hospitalar Nossa Senhora dos Anjos, com sede em Itambacuri (MG).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.484, DE 4 DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS da Associação Hospitalar Nossa Senhora dos Anjos, com sede em Itambacuri (MG)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Associação Hospitalar Nossa Senhora dos Anjos, CNPJ nº 26.202.168/0001-73, com sede em Itambacuri (MG), em razão da comprovação da prestação anual de serviços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 930/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.185774/2024-16."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 20 de dezembro de 2024 a 19 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES Art. 2º A instituição requerente fica notificada para, caso queira, aprese ntar recurso administrativo no prazo de 30 (trinta) dias a contar da data da presente publicação, conforme legislação pertinente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=152",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5485-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.485",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Redistribui a cota de novos doadores de medula óssea do Pará",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Redistribui a cota anual para cadastro de novos doadores voluntários de medula óssea (DVMO) do Estado do Pará.",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.485, DE 4 DE DEZEMBRO DE 2026 Redistribui a cota anual para cadastro de novos doadores voluntários de medula óssea (DVMO) do Estado do Pará."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica redistribuída a cota anual para cadastro de novos doadores volu ntários de medula óssea do Estado do Pará na forma do Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data da sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES ANEXO . .Resolução CIB/PA .Município/UF .Gestão .Laboratório . Número de Cadastros de DVMO/ano . Nº 197/2026 .Aparecida de Goiânia/GO .Municipal .Laboratório de Imunologia de Transplantes de Goiás - HLAGYN, CNES 3781453 .1.499 . . .São Paulo/SP .Municipal .Associação Fundo de Incentivo à pesquisa (LAB AFIP), CNES 2089025 .1.498"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem efeito financeiro direto para os municípios atendidos.",
+   "afetados": "Entes listados no anexo da portaria.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5486-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.486",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Defere a Renovação do CEBAS do Hospital Beneficente Santo Antônio, com sede em Orlândia (SP)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Defere a Renovação do CEBAS do Hospital Beneficente Santo Antônio, com sede em Orlândia (SP).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.486, DE 4 DE DEZEMBRO DE 2026 Defere a Renovação do CEBAS do Hospital Beneficente Santo Antônio, com sede em Orlândia (SP)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica deferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), do Hospital Beneficente Santo Antônio, CNPJ n º 53.311.999/0001-56, com sede em Orlândia (SP), em razão da comprovação da prestação anual de serviços ao SUS no percentual mínimo de 60% (sessenta por cento), em conformidade com o art. 9º da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 932/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.185799/2024-10."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Renovação tem validade pelo período de 1º de janeiro de 2025 a 31 de dezembro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-5494-saes",
+  "fonte": "legis",
+  "data": "2026-12-10",
+  "coletado": "2026-12-10",
+  "tipo": "Portaria",
+  "numero": "Portaria SAES/MS nº 5.494",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Indefere a Renovação do CEBAS da Santa Casa de Caridade e Maternidade de Ibitinga, com sede em Ibitinga (SP)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Indefere a Renovação do CEBAS da Santa Casa de Caridade e Maternidade de Ibitinga, com sede em Ibitinga (SP).",
+  "pontos": [],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SAES/MS Nº 5.494, DE 7 DE DEZEMBRO DE 2026 Indefere a Renovação do CEBAS da Santa Casa de Caridade e Maternidade de Ibitinga, com sede em Ibitinga (SP)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE ATENÇÃO ESPECIALIZADA À SAÚDE, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 1º Fica indeferida a Renovação do Certificado de Entidade Beneficente de Assistência Social (CEBAS), da Santa Casa de Caridade e Maternidade de Ibitinga CNPJ nº 49.270.671/0001-61, com sede em Ibitinga (SP), em razão da não comprovação dos requisitos da Lei Complementar nº 187/2021 e seus regulamentos, nos termos da Parecer Técnico nº 933/2026-CGCER/DCEBAS/SAES/MS, constante do Processo nº 25000.186182/2024-11 Art. 2º A instituição requerente fica notificada para, caso queira, apresentar recurso administrativo no prazo de 30 (trinta) dias a contar da data da presente publicação, conforme legislação pertinente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "MOZART JULIO TABOSA SALES"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Página no Diário Oficial da União",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153"
+   }
+  ],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse. O CEBAS é certificado que dá isenção de contribuições sociais à entidade.",
+   "afetados": "A entidade citada e o município sede.",
+   "riscos": "",
+   "acoes": [
+    "Apenas para conhecimento."
+   ]
+  }
+ },
+ {
   "id": "ig-DgigvyAM1Zu",
   "fonte": "ig",
   "data": "2026-12-04",

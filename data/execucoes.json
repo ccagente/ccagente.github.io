@@ -1,5 +1,48 @@
 [
  {
+  "data": "2026-12-10",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "A Legislação Diária de 10/12 trouxe 42 atos do DOU. Nenhum cita os municípios atendidos, e nenhum recurso novo para eles aparece nos anexos. O destaque é a Portaria GM/MS nº 12.710: resultado provisório retificado do Edital 11/2026 dos Conselhos Locais de Saúde, com prazo de recurso de 10 a 11/12. Na Bahia só apareceu a UBS Barra do Bernardo, em Dom Basílio, e o anexo continua na página seguinte do DOU, que não foi lida. Também há ajuste no crédito financeiro de terapia renal substitutiva (Agora Tem Especialistas, Portaria 12.681) e renovação da UPA Cidade Baixa, em Salvador (R$ 3.000.000,00 por ano). A portaria 5.500 reconsidera, sub judice, o cancelamento do CEBAS da Santa Casa de Cruz das Almas. O FNS faz hoje a live sobre a Ordem de Pagamento de Parceria (OPP). A Sesab publicou nota sobre repasses e prestação de contas em Vitória da Conquista (Mãe Bahia, R$ 413 mil). Podem ficar de lado as 28 portarias de CEBAS e de equipamentos e emendas de outros estados. CIB-BA segue na resolução 318 e o Conasems não teve notícia nova.",
+  "acoes": [
+   {
+    "texto": "Conferir hoje se algum município atendido se inscreveu no Edital 11/2026 (Conselhos Locais de Saúde) e, se estiver desabilitado, recorrer até 11/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ler a página seguinte do DOU (anexo da Portaria 12.710) e procurar os municípios atendidos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Conferir a conta da parceria e o gov.br nível Ouro dos responsáveis por emendas e convênios nos municípios atendidos, antes da OPP chegar ao Sudeste em 14/12; ver a live do FNS de hoje.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Verificar se há serviço de terapia renal contratado nos municípios atendidos com a habilitação 38.09.",
+    "nivel": "Baixo"
+   },
+   {
+    "texto": "Conferir se as prestações de contas de incentivos estaduais (como o Mãe Bahia) dos municípios atendidos estão em dia.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Nenhuma fonte falhou. A página da Legislação Diária do Conasems carrega por JavaScript; o conteúdo veio da API da própria página.",
+   "O anexo da Portaria 12.710 continua em página do DOU não lida.",
+   "Sem issues abertas com labels nova-fonte ou instagram-post."
+  ]
+ },
+ {
   "data": "2026-12-09",
   "hora": "12:38",
   "conferidas": 8,
