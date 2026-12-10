@@ -214,6 +214,17 @@ td.n{text-align:right}
 .leg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--ink2);margin:4px 0 8px}
 .leg span{display:inline-flex;align-items:center;gap:6px}.leg i{width:12px;height:12px;border-radius:3px;display:inline-block}
 .leg i.Alto{background:var(--gl)}.leg i.Médio{background:var(--yl)}.leg i.Baixo{background:var(--bl)}
+.pst{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--line);border-radius:var(--r);box-shadow:var(--sh);margin:0 0 12px}
+.pst.c-Alto{border-left-color:var(--gl)}.pst.c-Médio{border-left-color:var(--yl)}.pst.c-Baixo{border-left-color:var(--bl)}.pst.c-av{border-left-color:var(--soft)}
+.pst summary{list-style:none;cursor:pointer;padding:14px 16px;display:grid;gap:2px;min-height:44px}
+.pst summary::-webkit-details-marker{display:none}
+.pst .pt{display:flex;align-items:center;gap:10px}.pst .pt b{font-size:16px}
+.pst .pt::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg);transition:transform .2s}
+.pst[open] .pt::after{transform:rotate(-135deg)}
+.pst .pn{font-size:13px;font-weight:700;border-radius:999px;padding:1px 9px;background:var(--bg);color:var(--ink2)}
+.pst.c-Alto .pn{background:var(--gbg);color:var(--g)}.pst.c-Médio .pn{background:var(--ybg);color:var(--y)}.pst.c-Baixo .pn{background:var(--bbg);color:var(--b)}
+.pst .pd{font-size:13px;color:var(--mut)}
+.pst>.list,.pst>.avisos{border:0;border-top:1px solid var(--line);border-radius:0 0 var(--r) var(--r);box-shadow:none;margin:0}
 /* Impacto */
 .nv{font-size:12px;font-weight:600;border-radius:6px;padding:2px 8px;white-space:nowrap;border:1px solid}
 .nv.Alto{background:var(--gbg);color:var(--g);border-color:#abefc6}
@@ -365,13 +376,12 @@ function hoje(){
   <div class="sec">Tudo o que chegou</div>
   ${novas.length?`<div class="tabs" role="group" aria-label="Filtrar por tema">${temas.map(t=>`<button aria-pressed="${t===tema}" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>`:""}
   ${!vis.length?`<div class="list"><p class="vazio">${novas.length?"Nada neste filtro.":"Sem novidades relevantes hoje."}</p></div>`:""}
-  ${mun.length?`<div class="sec m">Cita municípios atendidos <span class="ct">${mun.length}</span></div>${lista(mun)}`:""}
-  ${FON.filter(fo=>resto.some(f=>f.fonte===fo.id)).map(fo=>{const g=resto.filter(f=>f.fonte===fo.id);
-    const imp=g.filter(f=>!f.analise||f.analise.nivel!=="Baixo"||g.length<=4),low=g.filter(f=>!imp.includes(f));
-    return `<div class="sec">${esc(fo.nome)} <span class="ct">${plural(g.length,"publicação","publicações")}</span></div>${imp.length?lista(imp):""}
-    ${low.length?`<details class="cpx"${imp.length?"":" open"}><summary>${plural(low.length,"outra publicação","outras publicações")} sem efeito para os municípios atendidos</summary>
-    <div class="list">${low.map(f=>`<a class="cp" href="#f-${esc(f.id)}"><span class="n">${esc(f.numero||f.tipo)}</span><span class="t">${esc(f.titulo)}</span></a>`).join("")}</div></details>`:""}`}).join("")}
-  ${ult&&ult.avisos&&ult.avisos.length?`<div class="sec">Avisos da coleta <span class="ct">${ult.avisos.length}</span></div><div class="avisos"><ul>${ult.avisos.map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div>`:""}`;
+  ${[["Alto","Importantes","Pedem ação ou mexem com recursos dos municípios"],["Médio","Notificações","Para acompanhar e repassar"],["Baixo","Demais","Para conhecimento, sem efeito direto"]].map(([k,t,d])=>{
+    const g=vis.filter(f=>lv(f)===k).sort((x,y)=>(temMun(y)-temMun(x))||(x.fonte||"").localeCompare(y.fonte||""));if(!g.length)return"";
+    const fs=[...new Set(g.map(f=>fonte(f.fonte).nome))];
+    return `<details class="pst c-${k}"><summary><span class="pt"><b>${t}</b><span class="pn">${g.length}</span></span><span class="pd">${esc(d)} · ${esc(fs.slice(0,3).join(", "))}${fs.length>3?` e mais ${fs.length-3}`:""}</span></summary>
+    ${k==="Baixo"?`<div class="list">${g.map(f=>`<a class="cp" href="#f-${esc(f.id)}"><span class="n">${esc(fonte(f.fonte).nome)}</span><span class="t">${esc(f.titulo)}</span></a>`).join("")}</div>`:lista(g)}</details>`}).join("")}
+  ${ult&&ult.avisos&&ult.avisos.length?`<details class="pst c-av"><summary><span class="pt"><b>Avisos da coleta</b><span class="pn">${ult.avisos.length}</span></span><span class="pd">Fontes que falharam ou mudaram</span></summary><div class="avisos"><ul>${ult.avisos.map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div></details>`:""}`;
 }
 function pzRow(f){
   const d=new Date(f.prazo+"T12:00");const n=dias(f.prazo);
