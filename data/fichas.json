@@ -1,5 +1,1194 @@
 [
  {
+  "id": "dou-12692-gm",
+  "fonte": "legis",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.692",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Suspende recursos do CEREST de Avaré (SP)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Suspende a transferência de recursos do Bloco de Manutenção (Atenção Especializada, MAC) ao município de Avaré (SP). O valor é de R$ 720.000,00 por ano e se refere à habilitação do CEREST.",
+  "pontos": [
+   "Suspensão de R$ 720.000,00 por ano (MAC).",
+   "Refere-se ao Centro de Referência em Saúde do Trabalhador (CEREST) de Avaré, CNES 3291901.",
+   "Vale a partir da publicação (11/12/2026)."
+  ],
+  "impacto": "Nenhum efeito para os municípios atendidos. Mostra que o MS suspende repasse de serviço habilitado que não funciona.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.692, DE 9 DE DEZEMBRO DE 2026 Estabelece a suspensão da transferência dos recursos incluídos no Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Avaré, no Estado de São Paulo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º Fica estabelecida a suspensão da transferência dos recursos incluí dos no Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC) do Município de Avaré, no Estado de São Paulo, no montante anual de R$ 720.000,00 (setecentos e vinte mil reais), conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo Único. A suspensão do recurso descrito no caput refere-se à habilitação do Centro de Referência em Saúde do Trabalhador - CEREST do Município de Avaré, no Estado de São Paulo."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º Os recursos orçamentários, objeto desta Portaria, deixa de onerar o Programa de Trabalho 10.302.5118.8585 - Atenção à Saúde da População para Procedimentos de Média e Alta Complexidade - Plano Orçamentário 0000."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação. ALEXANDRE ROCHA SANTOS PADILHA"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Anexo (principais dados, Bahia: nenhuma linha)"
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "UF",
+     "Município",
+     "Estabelecimento",
+     "Valor anual (R$)"
+    ],
+    "linhas": [
+     [
+      "SP",
+      "Avaré",
+      "CEREST",
+      "720.000,00"
+     ]
+    ]
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=173",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Corte de R$ 720.000,00 por ano em Avaré (SP). Sem efeito nos municípios atendidos.",
+   "afetados": "Nenhum município atendido. Ato trata de município de outro estado.",
+   "riscos": "Sem risco direto para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento. Nenhuma ação necessária."
+   ]
+  }
+ },
+ {
+  "id": "dou-12694-gm",
+  "fonte": "legis",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.694",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Suspende recursos do CER de Ipojuca (PE)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Suspende a transferência de R$ 2.268.000,00 por ano ao Centro Especializado em Reabilitação Eduardo José Costa (CER) de Ipojuca (PE).",
+  "pontos": [
+   "Suspensão de R$ 2.268.000,00 por ano (MAC).",
+   "Dura até a regularização das pendências e irregularidades na prestação dos serviços de reabilitação."
+  ],
+  "impacto": "Nenhum efeito direto para os municípios atendidos. Alerta de que CER com pendência pode ter repasse suspenso.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.694, DE 9 DE DEZEMBRO DE 2026 Suspende a transferência de recursos do Bloco de Manutenção das Ações e Serv iços Públicos de Saúde - Grupo de Atenção Especializada incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Município de Ipojuca, no Estado de Pernambuco."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º Fica estabelecida a suspensão da transferência de recursos ao Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 2.268.000,00 (dois milhões duzentos e sessenta e oito mil reais), incorporado ao limite financeiro de Média e Alta Complexidade - MAC do Município de Ipojuca, no Estado de Pernambuco."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§1º A suspensão de que trata o caput refere-se ao incentivo financeiro de custeio do Centro Especializado em Reabilitação (CER II), nas modalidades Física e Intelectual."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§2º A suspensão se refere a irregularidades na prestação dos serviços identificadas no monitoramento realizado pela Coordenação-Geral de Saúde da Pessoa com Deficiência (CGSPD/DAET/SAES/MS), conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º A suspensão ora formalizada perdurará até a regularização das pendências e das irregularidades na prestação dos serviços de reabilitação."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 3º O Fundo Nacional de Saúde adotará as medidas necessárias para a suspensão dos valores adicionais dos incentivos financeiros destinados ao custeio mensal, para o Fundo Municipal de Saúde correspondente."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 4º O recurso orçamentário objeto desta Portaria suspende a oneração do Programa de Trabalho 10.302.5118.8585 - Atenção à Saúde da População para Procedimentos de Média e Alta Complexidade - Plano Orçamentário 0000."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 5º Esta Portaria entra em vigor na data de sua publicação. ALEXANDRE ROCHA SANTOS PADILHA ANEXO"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Anexo (principais dados, Bahia: nenhuma linha)"
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "UF",
+     "Município",
+     "Estabelecimento",
+     "Valor anual (R$)"
+    ],
+    "linhas": [
+     [
+      "PE",
+      "Ipojuca",
+      "CER Eduardo José Costa (CNES 6444539)",
+      "2.268.000,00"
+     ]
+    ]
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=173",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Corte de R$ 2.268.000,00 por ano em Ipojuca (PE).",
+   "afetados": "Nenhum município atendido. Ato trata de município de outro estado.",
+   "riscos": "Sem risco direto. Vale como aviso: manter a produção e os registros de CER em dia.",
+   "acoes": [
+    "Só para conhecimento. Nenhuma ação necessária."
+   ]
+  }
+ },
+ {
+  "id": "dou-12695-gm",
+  "fonte": "legis",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.695",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Dedução de R$ 240.000,00 da OPO de Barra Mansa (RJ)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Deduz R$ 240.000,00 por ano do limite MAC de Barra Mansa (RJ), pela desabilitação da Organização de Procura de Órgãos (OPO) do município.",
+  "pontos": [
+   "Dedução de R$ 240.000,00 por ano (R$ 20.000,00 por mês).",
+   "Motivo: desabilitação da OPO de Barra Mansa (RJ)."
+  ],
+  "impacto": "Nenhum efeito para os municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.695, DE 9 DE DEZEMBRO DE 2026 Estabelece a dedução de recursos financeiros do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), destinados ao custeio da Etapa II da Organização de Procura de Órgãos e Tecidos (OPO) do Município de Barra Mansa, no Estado do Rio de Janeir o."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º Fica estabelecida a dedução, do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporado ao limite financeiro de Média e Alta Complexidade (MAC), de recurso destinado ao custeio da etapa II da Organização de Procura de Órgãos e Tecidos - OPO do Município de Barra Mansa, no Estado do Rio de Janeiro, no valor anual de R$ 240.000,00 (duzentos e quarenta mil reais)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A dedução de que trata o caput decorre da desabilitação da O rganização de Procura de Órgãos e Tecidos - OPO do Município de Barra Mansa, no Estado do Rio de Janeiro, para a etapa II."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º Os recursos orçamentários do Ministério da Saúde, objeto desta Portaria, deixam de onerar o Programa de Trabalho 10.302.5118.8585- Atenção à S aúde da População para Procedimentos de Média e Alta Complexidade - Plano Orçamentário 0000."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 3º Esta Portaria entra em vigor na data de sua publicação. ALEXANDRE ROCHA SANTOS PADILHA ANEXO"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Anexo (principais dados, Bahia: nenhuma linha)"
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "UF",
+     "Município",
+     "Porte da OPO",
+     "Valor mensal (R$)",
+     "Valor anual (R$)"
+    ],
+    "linhas": [
+     [
+      "RJ",
+      "Barra Mansa",
+      "II",
+      "20.000,00",
+      "240.000,00"
+     ]
+    ]
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=174",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Dedução de R$ 240.000,00 por ano em Barra Mansa (RJ).",
+   "afetados": "Nenhum município atendido. Ato trata de município de outro estado.",
+   "riscos": "Sem risco direto para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento. Nenhuma ação necessária."
+   ]
+  }
+ },
+ {
+  "id": "dou-12699-gm",
+  "fonte": "legis",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.699",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Suspende recursos do CER II de Porto Alegre (RS)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Suspende a transferência de R$ 2.268.000,00 por ano ao CEREPAL (Centro Especializado em Reabilitação) de Porto Alegre (RS).",
+  "pontos": [
+   "Suspensão de R$ 2.268.000,00 por ano (R$ 189.000,00 por mês).",
+   "Dura até a adequação das irregularidades na prestação dos serviços de reabilitação.",
+   "A Coordenação-Geral de Saúde da Pessoa com Deficiência (CGSPD/DAET/SAES/MS) fará o monitoramento."
+  ],
+  "impacto": "Nenhum efeito para os municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.699, DE 9 DE DEZEMBRO DE 2026 Suspende a transferência de recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do Município de Porto Alegre, no Estado do Rio Grande do Sul."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inci sos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º Fica estabelecida a suspensão da transferência de recursos ao Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incluído no Programa de Trabalho 10.302.5118.8585 - Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Plano Orçamentário 0000, do Município de Porto Alegre, no Estado do Rio Grande do Sul, conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§1º O recurso suspenso é referente ao incentivo financeiro de custeio do Cen tro Especializado em Reabilitação (CER II), nas modalidades Física e Intelectual, aderido à Rede de Cuidados à Pessoa com Deficiência, conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§2º A suspensão se refere a irregularidades na prestação do serviço de reabilitação, constatada no monitoramento realizado pela Coordenação-Geral de Saúde da Pessoa com Deficiência (CGSPD/DAET/SAES/MS)."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º A suspensão ora formalizada perdurará até a adequação das pendências e irregularidades na prestação dos serviços de reabilitação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A Coordenação-Geral de Saúde da Pessoa com Deficiência (CGSPD/DAET/SAES/MS) realizará o monitoramento do serviço e caso as irregularidades identificadas não sejam sanadas no prazo máximo de 90 (noventa) dias, o estabelecimento listado em Anexo a esta Portaria será desabilitado."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 3º O Fundo Nacional de Saúde adotará as medidas necessárias para a suspensão, dos valores adicionais dos incentivos financeiros destinados ao custeio mensal, para o Fundo Municipal de Saúde correspondente."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 4º Esta Portaria entra em vigor na data de sua publicação. ALEXANDRE ROCHA SANTOS PADILHA ANEXO"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Anexo (principais dados, Bahia: nenhuma linha)"
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "UF",
+     "Município",
+     "Estabelecimento",
+     "Valor anual (R$)"
+    ],
+    "linhas": [
+     [
+      "RS",
+      "Porto Alegre",
+      "CEREPAL (CNES 2262606)",
+      "2.268.000,00"
+     ]
+    ]
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=174",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Corte de R$ 2.268.000,00 por ano em Porto Alegre (RS).",
+   "afetados": "Nenhum município atendido. Ato trata de município de outro estado.",
+   "riscos": "Sem risco direto para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento. Nenhuma ação necessária."
+   ]
+  }
+ },
+ {
+  "id": "dou-12701-gm",
+  "fonte": "legis",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.701",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Renova a UPA 24h de Rio do Sul (SC)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Renova por três anos a qualificação da UPA 24h Nova Opção III de Rio do Sul (SC) e mantém R$ 840.000,00 por ano no limite MAC, a partir da 12ª parcela de 2026.",
+  "pontos": [
+   "Qualificação renovada por 3 anos, a partir da 12ª parcela de 2026.",
+   "Valor mantido: R$ 840.000,00 por ano."
+  ],
+  "impacto": "Nenhum efeito para os municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.701, DE 9 DE DEZEMBRO DE 2026 Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Nova Opção II I) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Rio do Sul, no Estado de Santa Catarina.Art. 1º Fica renovada, a contar da 12ª parcela de 2026, a qualificação da Unidade de Pronto Atendimento (UPA 24h Nova, Opção III, Unidade de Pronto Atendimento), conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A qualificação será válida por 3 (três) anos, podendo ser renovada mediante novo processo de avaliação, conforme a Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º Fica mantido recurso financeiro do Bloco de Manutenção das Ações e Se rviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 840.000,00 (oitocentos e quarenta mil reais), incorporado ao limite financeiro de Média e Alta Complexidade (MAC), do Município de Rio do Sul, no Estado de Santa Catarina."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 3º O recurso orçamentário, objeto desta Portaria, correrá por conta do orçamento do Ministério da Saúde, devendo onerar o Programa de Trabalho 10.302.5118.8585 - Atenção à Saúde da População para Procedimentos em Média e Alta Complexidad e - Plano Orçamentário 0000."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 4º Esta Portaria entra em vigor na data de sua publicação, com efeito financeiro a partir da 12ª (décima segunda) parcela de 2026. ALEXANDRE ROCHA SANTOS PADILHA ANEXO"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Anexo (principais dados, Bahia: nenhuma linha)"
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "UF",
+     "Município",
+     "Estabelecimento",
+     "Opção",
+     "Valor anual (R$)"
+    ],
+    "linhas": [
+     [
+      "SC",
+      "Rio do Sul",
+      "UPA 24h Nova - Opção III (CNES 9070567)",
+      "III",
+      "840.000,00"
+     ]
+    ]
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=174",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Mantém R$ 840.000,00 por ano em Rio do Sul (SC).",
+   "afetados": "Nenhum município atendido. Ato trata de município de outro estado.",
+   "riscos": "Sem risco direto para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento. Nenhuma ação necessária."
+   ]
+  }
+ },
+ {
+  "id": "dou-12706-gm",
+  "fonte": "legis",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.706",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Suspende recursos do CER IV de Picos (PI)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Suspende a transferência de R$ 5.160.000,00 por ano ao Centro de Reabilitação Santa Ana (CER IV) de Picos (PI).",
+  "pontos": [
+   "Suspensão de R$ 5.160.000,00 por ano (MAC).",
+   "Custeio mensal do CER citado no anexo: R$ 430.000,00.",
+   "O Fundo Nacional de Saúde suspende também os valores adicionais dos incentivos."
+  ],
+  "impacto": "Nenhum efeito para os municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.706, DE 9 DE DEZEMBRO DE 2026 Suspende a transferência de recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada incorporado ao limite financeiro de Média e Alta Complexidade (MAC) do município de Picos, no estado do Piauí."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º Fica estabelecida a suspensão da transferência de recursos ao Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 5.160.000,00 (cinco milhões cento e sessenta mil reais), incorporado ao limite financeiro de Média e Alta Complexidade - MAC município de Picos, no estado do Piauí."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§ 1º O recurso suspenso é referente ao incentivo financeiro de custeio do Centro Especializado em Reabilitação (CER IV), nas modalidades Auditiva, Física, Intelectual e Visual, aderido à Rede de Cuidados à Pessoa com Deficiência, conforme Anexo a esta Po rtaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§ 2º A suspensão se refere a irregularidades na prestação do serviço de reabilitação, constatada no monitoramento realizado pela Coordenação-Geral de Saúde da Pessoa com Deficiência (CGSPD/DAET/SAES/MS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§ 3º A suspensão ora formalizada perdurará até a adequação das pendências e irregularidades na prestação dos serviços de reabilitação."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º O Fundo Nacional de Saúde adotará as medidas necessárias para a suspensão, dos valores adicionais dos incentivos financeiros destinados ao custeio mensal, para o Fundo Municipal de Saúde correspondente."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 3º O recurso orçamentário objeto desta Portaria suspende a oneração do Programa de Trabalho 10.302.5118.8585 - Atenção à Saúde da População para Procedimentos de Média e Alta Complexidade - Plano Orçamentário 0000."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 4º Esta Portaria entra em vigor na data de sua publicação. ALEXANDRE ROCHA SANTOS PADILHA ANEXO"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Anexo (principais dados, Bahia: nenhuma linha)"
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "UF",
+     "Município",
+     "Estabelecimento",
+     "Valor anual (R$)"
+    ],
+    "linhas": [
+     [
+      "PI",
+      "Picos",
+      "Centro de Reabilitação Santa Ana (CNES 2443422)",
+      "5.160.000,00"
+     ]
+    ]
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=175",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Corte de R$ 5.160.000,00 por ano em Picos (PI).",
+   "afetados": "Nenhum município atendido. Ato trata de município de outro estado.",
+   "riscos": "Sem risco direto para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento. Nenhuma ação necessária."
+   ]
+  }
+ },
+ {
+  "id": "dou-12707-gm",
+  "fonte": "legis",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.707",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Renova o SAMU Avançado (USA) de Divinópolis (MG)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Renova por três anos a qualificação de uma Unidade de Suporte Avançado do SAMU 192 (CRU Divinópolis, Macro Oeste) e mantém R$ 151.647,60 por ano para Minas Gerais, a partir da 11ª parcela de 2026.",
+  "pontos": [
+   "Qualificação válida por 3 anos.",
+   "Valor mantido: R$ 151.647,60 por ano.",
+   "Efeito financeiro a partir da 11ª parcela de 2026."
+  ],
+  "impacto": "Nenhum efeito para os municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.707, DE 9 DE DEZEMBRO DE 2026 Renova qualificação de Unidade de Suporte Avançado (USA), destinada ao Serviço de Atendimento Móvel de Urgência (SAMU 192), pertencente à Central de Regulação das Urgências (CRU) de Divinópolis (Macro Oeste) e mantém os recursos do Bloco de Manutenção das Aç ões e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do estado de Minas Gerais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º Fica renovada, a contar da 11ª parcela de 2026, a qualificação da Unidade de Suporte Avançado (USA), destinada ao Serviço de Atendimento Móvel de Urgência (SAMU 192), pertencente à Central de Regulação das Urgências (CRU) de Divinópoli s (Macro Oeste), conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação, em conformidade com a Portaria de Consolidação GM/MS nº 6, de 28 de setembro de 2017."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º Fica mantido recurso do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do estado de Minas Gerais, no montante anual de R$ 151.647,60 (cento e cinquenta e um mil seiscentos e quarenta e sete reais e sessenta centavos) conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 3º O recurso orçamentário, objeto desta Portaria, correrá por conta do Orçamento do Ministério da Saúde, devendo onerar o Programa de Trabalho: 10.302.5118.8585 - Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Plano Orçamentário 0001."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 4º Esta Portaria entra em vigor na data de sua publicação, com efeito financeiro a partir da 11ª (décima primeira) parcela de 2026. ALEXANDRE ROCHA SANTOS PADILHA ANEXO"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Anexo (principais dados, Bahia: nenhuma linha)"
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "UF",
+     "Município",
+     "Descrição",
+     "Valor anual (R$)"
+    ],
+    "linhas": [
+     [
+      "MG",
+      "Pará de Minas",
+      "USA (CNES 2859394)",
+      "151.647,60"
+     ]
+    ]
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=175",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Mantém R$ 151.647,60 por ano em Minas Gerais.",
+   "afetados": "Nenhum município atendido. Ato trata de município de outro estado.",
+   "riscos": "Sem risco direto para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento. Nenhuma ação necessária."
+   ]
+  }
+ },
+ {
+  "id": "dou-12708-gm",
+  "fonte": "legis",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.708",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Renova a UPA 24h de Altamira (PA)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Renova por três anos a qualificação da UPA 24h Nova Opção V de Altamira (PA) e mantém R$ 1.950.000,00 por ano no limite MAC.",
+  "pontos": [
+   "Qualificação válida por 3 anos.",
+   "Valor mantido: R$ 1.950.000,00 por ano."
+  ],
+  "impacto": "Nenhum efeito para os municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.708, DE 9 DE DEZEMBRO DE 2026 Renova qualificação de Unidade de Pronto Atendimento (UPA 24h Nova Opção V - UPA 24h Altamira) e mantém os recursos do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, incorporados ao limite financeiro de Média e Alta Complexidade (MAC), do município de Altamira, no estado do Pará."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os inci sos I e II do parágrafo único do art. 87 da Constituição, resolve:"
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º Fica renovada a qualificação da Unidade de Pronto Atendimento, (UPA 24h Nova, Opção V, UPA 24h Altamira), conforme Anexo a esta Portaria."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Parágrafo único. A qualificação será válida por três anos, podendo ser renovada mediante novo processo de avaliação, conforme a Portaria de Consolidação GM/MS nº 3, de 28 de setembro de 2017."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º Fica mantido recurso financeiro do Bloco de Manutenção das Ações e Serviços Públicos de Saúde - Grupo de Atenção Especializada, no montante anual de R$ 1.950.000,00 (um milhão novecentos e cinquenta mil reais), incorporado ao limite financeiro de Média e Alta Complexidade (MAC), do município de Altamira, no estado do Pará."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 3º O recurso orçamentário, objeto desta Portaria, correrá por conta do orçamento do Ministério da Saúde, devendo onerar o Programa de Trabalho 10.302.5118.8585 - Atenção à Saúde da População para Procedimentos em Média e Alta Complexidade - Plano Orçamentário 0000."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 4º Esta Portaria entra em vigor na data de sua publicação. ALEXANDRE ROCHA SANTOS PADILHA ANEXO"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Anexo (principais dados, Bahia: nenhuma linha)"
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "UF",
+     "Município",
+     "Estabelecimento",
+     "Opção",
+     "Valor anual (R$)"
+    ],
+    "linhas": [
+     [
+      "PA",
+      "Altamira",
+      "UPA 24h Altamira (CNES 7898355)",
+      "V",
+      "1.950.000,00"
+     ]
+    ]
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=175",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Mantém R$ 1.950.000,00 por ano em Altamira (PA).",
+   "afetados": "Nenhum município atendido. Ato trata de município de outro estado.",
+   "riscos": "Sem risco direto para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento. Nenhuma ação necessária."
+   ]
+  }
+ },
+ {
+  "id": "dou-12721-gm",
+  "fonte": "legis",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Portaria",
+  "numero": "Portaria GM/MS nº 12.721",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Delega ao Secretário de Atenção Especializada a doação de bens dos hospitais federais descentralizados",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Delega ao titular da Secretaria de Atenção Especializada à Saúde (SAES) a competência para assinar Termos de Doação e Transferência de bens móveis dos hospitais federais com gestão descentralizada.",
+  "pontos": [
+   "Delegação não pode ser subdelegada.",
+   "Cada ato deve citar esta portaria.",
+   "Os termos precisam de processo regular e dos requisitos legais."
+  ],
+  "impacto": "Nenhum efeito direto. É regra interna do Ministério.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA GM/MS Nº 12.721, DE 10 DE DEZEMBRO DE 2026 Dispõe sobre a delegação de competência ao Secretário de Atenção Especializada à Saúde para a celebração de Termos de Doação e Transferência relativos aos bens móveis integrantes do acervo patrimonial dos hospitais federais cuja gestão tenha sido descentralizada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O MINISTRO DE ESTADO DA SAÚDE, no uso das atribuições que lhe conferem os incisos I e II do parágrafo único do art. 87 da Constituição Federal, considerando o disposto nos arts. 11, 12, 13 e 14 da Lei nº 9.784, de 29 de janeiro de 1999, resolve:"
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º Fica delegada competência ao titular da Secretaria de Atenção Especializada à Saúde do Ministério da Saúde para celebrar, em nome da União, Termos de Doação e Transferência relativos aos bens móveis integrantes do acervo patrimonial dos hospitais federais cuja gestão tenha sido descentralizada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§ 1º A delegação de que trata o caput abrange os bens destinados à continuidade das ações e dos serviços públicos de saúde prestados no âmbito do Sistema Único de Saúde (SUS), observadas as condições estabelecidas nos respectivos atos e instrumentos de descentralização da gestão."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§ 2º A delegação de que trata esta Portaria estende-se ao substituto legal do titular da Secretaria de Atenção Especializada à Saúde, nos casos de impedimentos ou afastamentos legais."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º A delegação de que trata o art. 1º abrange a competência para:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "I - decidir acerca da doação e transferência dos bens abrangidos pela presen te Portaria;"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "I - celebrar e assinar os Termos de Doação e Transferência e respectivos anexos;"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "II - celebrar e assinar termos aditivos aos instrumentos de doação e transferência; e"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "III - praticar os atos administrativos necessários à formalização, à execução e ao encerramento dos instrumentos de doação e transferência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§ 1º Os atos praticados por força da delegação de que trata esta Portaria deverão conter menção expressa a este ato."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "§ 2º É vedada a subdelegação das competências de que trata esta Portaria."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 3º A celebração dos instrumentos de que trata esta Portaria deverá ser precedida da regular instrução processual e da observância dos requisitos legais e regulamentares aplicáveis à transferência patrimonial dos bens públicos ."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 4º"
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=176",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor financeiro.",
+   "afetados": "Nenhum município atendido. Hospitais federais com gestão descentralizada (outros estados).",
+   "riscos": "Sem risco direto para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento. Nenhuma ação necessária."
+   ]
+  }
+ },
+ {
+  "id": "dou-206-svsa",
+  "fonte": "legis",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Portaria",
+  "numero": "Portaria SVSA/MS nº 206",
+  "orgao": "Ministério da Saúde (SVSA)",
+  "titulo": "Designa o Grupo de Trabalho de Políticas Informadas por Evidências na SVSA",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Designa titulares e suplentes do Grupo de Trabalho da Secretaria de Vigilância em Saúde e Ambiente que fortalece o uso de evidências nas políticas (PIE), criado pela Portaria SVSA/MS nº 198/2026.",
+  "pontos": [
+   "Dez áreas da SVSA indicaram titular e suplente.",
+   "Base: Portaria SVSA/MS nº 198, de 14/10/2026."
+  ],
+  "impacto": "Nenhum efeito para os municípios atendidos. Ato interno de designação.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA SVSA/MS Nº 206, DE 9 DE DEZEMBRO DE 2026"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O SECRETÁRIO DE VIGILÂNCIA EM SAÚDE E AMBIENTE, no uso das atribuições que lhe confere o art. 68 c/c art. 38, do Decreto nº 11.789, de 28 de novembro de 2023 e, considerando o disposto no § 2º do art. 3º da Portaria SVSA/MS Nº 198, de 14 de outubro de 2026, resolve:"
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º Ficam designados os membros titulares e suplentes que irão compor o Grupo de Trabalho no âmbito da Secretaria de Vigilância em Saúde e Ambiente (SVSA/MS), que visa fortalecer a institucionalização de Políticas Informadas por Evi dências - PIE, conforme dispõe a Portaria SVSA/MS Nº 198, de 14 de outubro de 2026:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "I - Departamento de Ações Estratégicas de Epidemiologia e Vigilância em Saúde e Ambiente (DAEVS/SVSA) Titular: Élida Lucia Carvalho Martins Suplente: Olivia Gonçalves Leão Coelho"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "II - Departamento de Doenças Transmissíveis (DEDT/SVSA) Titular: Kathiely Martins dos Santos Suplente: Sulamita Brandão Barbiratto"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "III - Departamento de Vigilância em Saúde Ambiental e Saúde do Trabalhador ( DV S AT / S V S A ) Titular: Darwin Renne Florencio Cardoso Suplente: Kamila Sabino Batista"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "IV - Departamento de Emergências em Saúde Pública (DEMSP/SVSA) Titular: Raquel Proença de Oliveira Suplente: Camila Cunha Maia Nogueira Nunes"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "V - Departamento de HIV/AIDS, Tuberculose, Hepatites Virais e Infecções Sexualmente Transmissíveis (DATHI/SVSA) Titular: Claudia Gonçalves Siqueira Suplente: Daniel Moreira Alves da Silva"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "VI - Departamento do Programa Nacional de Imunizações (DPNI/SVSA) Titular: Roberta Mendes Abreu Silva Suplente: Klicia Barbosa Bezerra Matioli"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "VII - Departamento de Análise Epidemiológica e Vigilância de Doenças Não Transmissíveis (DAENT/SVSA) Titular: Oscar Geovanny Enriquez Martinez Suplente: Marina Jorge de Miranda"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "VIII - Coordenação-Geral de Laboratórios de Saúde Pública (CGLAB/SVSA) Titular: Aline Carolina Aleixo Silva Suplente: Gabriel Gasparini Camargo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "IX - Instituto Evandro Chagas (IEC/SVSA) Titular: Olga dos Santos Pereira Neta Suplente: Kelvin Santos de Souza"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "X - Centro Nacional de Primatas (CENP) Titular: Leandro Nassar Coutinho Suplente: Beatriz Alves Carneiro"
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º Esta Portaria entra em vigor na data de sua publicação. FABIANO GERALDO PIMENTA JUNIOR"
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=11/12/2026&jornal=515&pagina=176",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor financeiro.",
+   "afetados": "Nenhum município atendido.",
+   "riscos": "Sem risco direto para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento. Nenhuma ação necessária."
+   ]
+  }
+ },
+ {
+  "id": "ms-sha-br-financiamento-sus-2024",
+  "fonte": "ms",
+  "data": "2026-12-10",
+  "coletado": "2026-12-11",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Gasto público com o SUS chegou a R$ 514,5 bilhões em 2024, alta real de 10,35%",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Relatório do Sistema de Contas em Saúde (SHA-BR) 2023-2024 mostra que o gasto com o SUS cresceu acima da inflação pelo segundo ano seguido. Em 2024 foram R$ 514,5 bilhões.",
+  "pontos": [
+   "Alta real de 10,35% em 2024, depois de 6,4% em 2023.",
+   "Despesa corrente com saúde no país: R$ 1,19 trilhão, 10,1% do PIB.",
+   "46% público, 27% planos privados e 27% gasto direto das famílias.",
+   "Medicamentos são 71% do gasto direto das famílias."
+  ],
+  "impacto": "Dado de contexto. Não cria repasse novo, mas serve de argumento para pedir recomposição do financiamento federal.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O financiamento público da saúde no Brasil registrou crescimento real pelo segundo ano consecutivo. Em 2024, os recursos aplicados no Sistema Único de Saúde (SUS) chegaram a R$ 514,5 bilhões, com crescimento de 10,35% acima da inflação, após uma alta real de 6,4% em 2023. Os dados integram o Relatório do Sistema de Contas em Saúde (SHA-BR) 2023-2024, lançado nesta quinta-feira (10), em Brasília (DF), pelo secretário-executivo do Ministério da Saúde, Adriano Massuda."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Durante o lançamento, Massuda destacou a recomposição do orçamento federal da saúde a partir de 2023 e a retomada do crescimento da participação da União no financiamento do SUS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Isso recompôs a participação do governo federal, que vinha sempre caindo. A gente começa a demonstrar um aumento da participação federal na composição do orçamento do SUS, combinando estados e municípios”, afirmou o secretário-executivo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Além de evidenciar a recuperação do financiamento público da saúde, o levantamento amplia a transparência sobre a origem e a aplicação dos recursos, contribuindo para o planejamento e o aprimoramento das políticas públicas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "De acordo com o relatório, as despesas correntes com saúde no Brasil somaram R$ 1,19 trilhão em 2024, o equivalente a 10,1% do Produto Interno Bruto (PIB)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Desse total, 46% vieram do setor público e de regimes governamentais (4,7% do PIB). Os planos privados responderam por 27%, e outros 27% saíram diretamente do bolso das famílias. Para o Ministério da Saúde, os números mostram que o principal desafio brasileiro está mais na composição do financiamento e na proteção financeira da população do que no volume total de recursos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "\"Esses números mostram que nosso desafio não está apenas no volume de recursos destinados à saúde, mas também na composição do financiamento e na proteção financeira da população\", destacou o secretário-executivo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O levantamento permite identificar prioridades para o fortalecimento do SUS, como a ampliação do acesso a medicamentos, das ações de prevenção e promoção da saúde e dos cuidados de longo prazo, especialmente diante do envelhecimento da população brasileira."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os medicamentos, por exemplo, representam 71% das despesas diretas das famílias com saúde. O dado reforça a importância de iniciativas como o Farmácia Popular e as políticas de assistência farmacêutica do SUS para ampliar o acesso aos tratamentos e reduzir o impacto dessas despesas no orçamento familiar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Esses números mostram que nosso desafio não está apenas no volume de recursos destinados à saúde, mas também na composição do financiamento e na proteção financeira da população”, destacou Massuda."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Transparência e planejamento do SUS Produzido pelo Departamento de Economia e Investimentos em Saúde (DESID), da Secretaria Executiva do Ministério da Saúde, o relatório segue metodologia internacional desenvolvida pela Organização para a Cooperação e Desenvolvimento Econômico (OCDE), pela Organização Mundial da Saúde (OMS) e pelo Eurostat, permitindo a comparação dos dados brasileiros com os de outros países."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A iniciativa consolida a produção periódica de informações sobre o financiamento da saúde no Brasil e fortalece a tomada de decisões com base em evidências, oferecendo subsídios para gestores das três esferas de governo, pesquisadores e sociedade civil."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O lançamento reuniu representantes do Instituto de Pesquisa Econômica Aplicada (Ipea), da Agência Nacional de Saúde Suplementar (ANS), do Instituto Brasileiro de Geografia e Estatística (IBGE), da OCDE, do Conselho Nacional de Secretários de Saúde (Conass), do Conselho Nacional de Secretarias Municipais de Saúde (Conasems) e da Organização Pan-Americana da Saúde (Opas)."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/fa29bd2ab5ec.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-aumenta-financiamento-do-sus-pelo-segundo-ano-consecutivo",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor novo para os municípios atendidos. Dado nacional de 2024.",
+   "afetados": "Gestores do SUS em geral.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Guardar os números para justificar pedidos de recurso e para relatórios aos municípios."
+   ]
+  }
+ },
+ {
+  "id": "ms-mpox-25-mil-doses-vacina",
+  "fonte": "ms",
+  "data": "2026-12-10",
+  "coletado": "2026-12-11",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Ministério recebe 25 mil doses da vacina contra mpox; uso será só em grupos de risco",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O MS recebeu 25 mil doses da vacina contra mpox, todo o volume disponível no mercado mundial para o Brasil. A vacinação segue a OMS: só grupos de maior risco, nos serviços de referência.",
+  "pontos": [
+   "Cada frasco rende até 5 aplicações (via intradérmica): potencial para mais de 60 mil pessoas, em 2 doses.",
+   "Prioridade: pessoas com HIV/aids com CD4 abaixo de 100; ampliação para CD4 abaixo de 200, usuários de PrEP e profissionais de laboratório.",
+   "Também vale para pessoas de 18 a 49 anos após exposição de risco.",
+   "Brasil teve 2.050 casos e 2 óbitos em 2026 (80% menos casos que em 2022)."
+  ],
+  "impacto": "Município não recebe lote agora. A vacina fica nos serviços de referência. Equipes de vigilância devem orientar os grupos elegíveis e os contatos de casos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde recebeu, nesta quinta-feira (10), 25 mil doses da vacina contra a mpox para reforçar o estoque estratégico do Sistema Único de Saúde (SUS). Representa todo o quantitativo disponível no mercado mundial para o Brasil. A Organização Mundial da Saúde (OMS) não recomenda a vacinação em massa e sim de grupos de maior risco, com prioridade para pessoas vivendo com HIV/aids com baixa contagem de CD4. A doença pode evoluir para situações graves em pacientes imunossuprimidos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A prevenção é a forma mais eficaz de controle da doença, com ações como higiene das mãos, evitar contato físico próximo com pessoas que apresentem lesões suspeitas e procurar atendimento diante de sintomas (lesões na pele, febre, dor de cabeça e dores no corpo, cansaço e ínguas). Para o público mais vulnerável, é fundamental manter o tratamento de saúde para preservar a imunidade e reduzir o risco de formas graves de mpox. A vacinação não substitui as medidas de prevenção."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Adquirido pelo Ministério da Saúde por meio do Fundo Rotatório da Organização Pan-Americana da Saúde (OPAS), o lote corresponde a todo o quantitativo disponibilizado pelo fabricante para compra no mercado mundial. Com a aplicação intradérmica, cada frasco permite até cinco aplicações, o que representa potencial para vacinar mais de 60 mil pessoas, considerando esquema vacinal de duas doses."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Até 30 de setembro deste ano, 82 países confirmaram 14.467 casos e 52 óbitos por mpox no mundo, de acordo com o relatório da OMS sobre as tendências globais de mpox para 2022-2026. No Brasil, este ano, foram registrados 2.050 casos de mpox, 80% menor que os 10.591 casos contabilizados em 2022, ano de pico da doença no país. Na época, foram registrados 14 óbitos e, neste ano, foram dois óbitos no Rio de Janeiro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os óbitos caíram 85,7%, passando de 14 para dois."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Seguindo a OMS e a Câmara Técnica de Assessoramento em Imunização, a vacina é recomendada para pessoas vivendo com HIV/aids com contagem de CD4 inferior a 100 células/mm³, com ampliação para outros públicos elegíveis: pessoas vivendo com HIV com CD4 inferior a 200 células/mm³, usuários de PrEP, profissionais de laboratório que manipulam amostras de mpox e pessoas de 18 a 49 anos após exposição de médio ou alto risco a casos suspeitos, prováveis ou confirmados. O esquema vacinal prevê duas doses, com intervalo de 28 dias."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As pessoas que integram os grupos recomendados devem acompanhar as orientações dos serviços de saúde de referência onde já recebem atendimento para verificar a elegibilidade, fazer o cadastro e agendar a vacinação. Quem teve contato de risco com casos de mpox deve procurar um serviço de saúde o mais breve possível para avaliação da indicação de vacinação pós-exposição."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "É importante evitar contato físico próximo com pessoas com suspeita ou confirmação da doença, higienizar as mãos, lavar roupas, toalhas e lençóis, além de limpar superfícies e objetos de uso frequente. Diante de sintomas como lesões na pele, febre, dor de cabeça, dores no corpo, cansaço e ínguas, a orientação é procurar atendimento de saúde."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/5ee8406f699a.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-recebe-25-mil-doses-da-vacina-contra-a-mpox-para-reforcar-estoque-do-sus",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem repasse financeiro. Vacina comprada pelo MS via Fundo Rotatório da OPAS.",
+   "afetados": "Serviços de referência para HIV/IST e vigilância epidemiológica municipal.",
+   "riscos": "Procura maior que a oferta: o lote é pequeno e só atende grupos prioritários.",
+   "acoes": [
+    "Alinhar com a vigilância e os serviços de HIV dos municípios atendidos quem é elegível e onde se vacina.",
+    "Acompanhar a regra de distribuição pelo Estado e pela Sesab."
+   ]
+  }
+ },
+ {
+  "id": "sesab-caps-iii-feira-santana-lopes-rodrigues",
+  "fonte": "sesab",
+  "data": "2026-12-10",
+  "coletado": "2026-12-11",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "SESAB",
+  "titulo": "Estado constrói Caps III em Feira de Santana e fecha o Hospital Lopes Rodrigues até 31/01/2027",
+  "tema": "Regionalização",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "A Sesab investe cerca de R$ 6 milhões no novo Caps III 24 horas de Feira de Santana (Prosus II) e encerra o Hospital Especializado Lopes Rodrigues até 31 de janeiro de 2027. Pacientes de outras cidades serão acompanhados na rede dos próprios municípios.",
+  "pontos": [
+   "Caps III de R$ 6 milhões, cedido ao município, funcionará 24 horas.",
+   "Lopes Rodrigues encerra até 31/01/2027, com avaliação individual dos pacientes.",
+   "Internação psiquiátrica passa a ser no Hospital Geral Clériston Andrade.",
+   "Pacientes de outros municípios voltam para a rede de saúde mental da cidade de origem.",
+   "227 dos 263 trabalhadores são do Estado e serão realocados."
+  ],
+  "impacto": "Municípios que têm pacientes internados no Lopes Rodrigues vão precisar de Caps, residência terapêutica e leitos em hospital geral para recebê-los.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Pacientes serão atendidos nos Caps do município, com internações psiquiátricas, caso necessário, no Hospital Geral Clériston Andrade"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Governo do Estado vai investir cerca de R$ 6 milhões na construção de um novo Centro de Atenção Psicossocial tipo III (Caps III) em Feira de Santana. A unidade funcionará 24 horas, inclusive nos fins de semana e feriados, e será cedida ao município. O investimento integra o Programa de Fortalecimento do Sistema Único de Saúde no Estado da Bahia (Prosus II) e fortalece a assistência em saúde mental, com prioridade para o cuidado na comunidade."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O novo Caps amplia uma rede que já está em funcionamento. Feira de Santana dispõe de cinco Centros de Atenção Psicossocial, um deles aberto 24 horas, e de oito residências terapêuticas. É com base nessa estrutura que a Secretaria da Saúde do Estado da Bahia (Sesab) e a Secretaria Municipal de Saúde trabalham em conjunto, há mais de um ano, na reorganização da assistência. O processo segue a Lei Federal nº 10.216/2001, marco da reforma psiquiátrica brasileira e da política antimanicomial. A legislação assegura os direitos das pessoas com transtornos mentais e prioriza o cuidado em serviços comunitários, com preservação dos vínculos familiares e sociais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O planejamento prevê o encerramento das atividades do Hospital Especializado Lopes Rodrigues, com transição até 31 de janeiro de 2027. Antes disso, as equipes assistenciais avaliarão cada paciente individualmente e definirão o serviço responsável pela continuidade do tratamento. Já os pacientes de outras cidades terão acompanhamento na rede de saúde dos respectivos municípios, mais próximos de suas famílias."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Hospital Geral Clériston Andrade (HGCA) passa a ser a referência para internação psiquiátrica, quando indicada, conforme as diretrizes do Ministério da Saúde para o cuidado em saúde mental em hospitais gerais. Hoje, cerca de 75% dos pacientes que procuram a emergência do Lopes Rodrigues não precisam de internação. Durante a transição, quem buscar a unidade continuará sendo acolhido e receberá orientação sobre o atendimento nas Unidades de Pronto Atendimento (UPAs). A rede contará ainda com leitos de saúde mental no hospital municipal de Feira de Santana, em construção."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dos 263 trabalhadores do Lopes Rodrigues, 227 têm vínculo direto com a gestão estadual e serão realocados, de acordo com as regras de cada categoria. Para os servidores efetivos, as alternativas incluem o HGCA, outras unidades estaduais de gestão direta ou a cessão ao município. A área de recursos humanos da Sesab acompanhará o processo e orientará os profissionais sobre as opções de destino."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Criado há 64 anos para receber pacientes transferidos de Salvador, o Hospital Especializado Lopes Rodrigues chegou a ser considerado o maior hospital psiquiátrico da Bahia, com mais de 800 moradores. Com o avanço da reforma psiquiátrica, a unidade passou a desempenhar um papel importante na reinserção social de pessoas que viveram décadas em regime de internação. Ao longo de mais de uma década, o trabalho desenvolvido no hospital possibilitou que centenas de pacientes retornassem para suas casas ou passassem a viver em residências terapêuticas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O novo Caps III dará continuidade a essa transformação. A unidade contará com equipe multiprofissional para acompanhar pessoas em sofrimento psíquico intenso, atender situações de crise e oferecer acolhimento noturno quando necessário. O cuidado incluirá atividades terapêuticas e apoio às famílias, com o objetivo de fortalecer a autonomia dos pacientes e preservar os vínculos familiares e comunitários."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/decc47128029.jpg"
+  ],
+  "link": "http://www.ba.gov.br/saude/noticias/2026-12/159668/estado-constroi-novo-caps-24-horas-em-feira-de-santana-e-transfere",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "R$ 6 milhões do Estado (Prosus II) em Feira de Santana. Sem repasse novo anunciado para outros municípios.",
+   "afetados": "Municípios baianos com pacientes no Lopes Rodrigues; secretarias de saúde e Caps.",
+   "riscos": "Município sem Caps ou leitos psiquiátricos em hospital geral pode ter dificuldade para receber pacientes de volta.",
+   "acoes": [
+    "Perguntar à Sesab e à CIB se algum paciente dos municípios atendidos está no Lopes Rodrigues.",
+    "Se houver, preparar com a gestão o plano de acolhimento antes de 31/01/2027."
+   ]
+  }
+ },
+ {
+  "id": "sesab-vacinacao-privada-suvisa-salvador",
+  "fonte": "sesab",
+  "data": "2026-12-11",
+  "coletado": "2026-12-11",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "SESAB",
+  "titulo": "Sesab reúne serviços privados de vacinação para alinhar normas, rede de frio e registro",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "A Suvisa, com a Secretaria Municipal de Salvador, reuniu clínicas e serviços privados de vacina da Região Metropolitana. O foco foi norma técnica, rede de frio, registro no SI-PNI e notificação de eventos adversos.",
+  "pontos": [
+   "Temas: normas, boas práticas, rede de frio e SI-PNI.",
+   "Registro correto das doses é base para a cobertura vacinal.",
+   "Fluxo da Rede de Imunobiológicos Especiais (RIE) e notificação de ESAVI."
+  ],
+  "impacto": "Não muda regra nem dinheiro. Lembra que clínicas privadas de vacina precisam registrar as doses e seguir as normas, e o município fiscaliza.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Encontro realizado pela SUVISA em parceria com o município de Salvador reuniu gestores e profissionais da Região Metropolitana para discutir normas técnicas, segurança vacinal, rede de frio e qualidade dos registros de imunização."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A segurança de uma vacina começa muito antes da aplicação. Envolve armazenamento adequado, cumprimento de normas sanitárias, profissionais qualificados, registros confiáveis e acompanhamento de possíveis eventos adversos. Com esse propósito, a Superintendência de Vigilância e Proteção da Saúde (Suvisa) por meio da Diretoria de Vigilância Epidemiológica (Divep), em parceria com o município de Salvador, promoveu, nesta quarta-feira (9), o I Encontro de Imunização com os Serviços Privados de Salvador e Região Metropolitana."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Realizado na sede da Suvisa, no bairro da Barra, em Salvador, o encontro reuniu gestores, representantes institucionais e profissionais que atuam em clínicas e serviços privados de vacinação. A iniciativa buscou ampliar o diálogo entre os setores público e privado, alinhar procedimentos às normas técnicas e sanitárias e compartilhar conhecimentos sobre os processos que garantem a qualidade e a segurança da imunização oferecida à população."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A programação foi aberta com uma mesa institucional que reuniu representantes da gestão estadual e municipal da saúde e de instituições ligadas à imunização. Estiveram presentes a diretora de Vigilância Epidemiológica (Divep), Vânia Rebouças Vanden Broucke; Akemi Erdens, a coordenadora estadual de Imunizações; Doiane Lemos, coordenadora de Imunização da Secretaria Municipal da Saúde de Salvador; Nilda Lúcia Nunes Ivo, representante estadual da Sociedade Brasileira de Imunizações (SBIm-BA)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dando continuidade às atividades, Stephany Valverde, residente em Vigilância em Saúde pela Escola de Saúde Pública da Bahia (Espba/Suvisa), conduziu um pré-teste com os participantes para identificar os conhecimentos prévios sobre o tema. A iniciativa contribuiu para orientar as discussões e aprofundar os conteúdos técnicos trabalhados ao longo do encontro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A palestra de abertura foi uma apresentação sobre conceitos básicos de imunização, conduzida por Akemi Erdens, coordenadora de Imunizações e Vigilância Epidemiológica das Doenças Imunopreveníveis (Civedi/Divep). Durante a exposição, ela destacou a importância da atualização permanente dos profissionais e da compreensão dos fundamentos que orientam as práticas de vacinação. “A imunização é uma das estratégias mais importantes de prevenção de doenças. Por isso, é fundamental que todos os serviços envolvidos estejam alinhados às diretrizes do Programa Nacional de Imunizações, garantindo que a população tenha acesso a vacinas com qualidade e segurança”, ressaltou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em seguida, as enfermeiras Ione Carvalho Pimentel de Oliveira e Ana Ely Marques, responsáveis pela supervisão e pelo monitoramento dos serviços privados de imunização da Secretaria Municipal da Saúde de Salvador, abordaram as bases legais e as normas que regulamentam o funcionamento dessas unidades. As profissionais chamaram atenção para a responsabilidade dos estabelecimentos no cumprimento das exigências sanitárias e na organização dos processos de trabalho. “Conhecer e cumprir as normas sanitárias é indispensável para assegurar o funcionamento adequado dos serviços e oferecer à população uma vacinação realizada dentro dos padrões exigidos”, destacaram."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A apresentação seguinte foi realizada por Doiane Lemos, Coordenadora de Imunizações de Salvador, abordando as Boas Práticas de Imunização, enfatizando a importância do processo de trabalho sistemático e os certos da imunização na sala de vacina, para garantir um serviço de qualidade e com segurança."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ao longo das apresentações, os debates se concentraram em aspectos operacionais e técnicos da imunização. Ladjane Barbosa Armede e Beatrice Moreira Costa, da Central Estadual de Armazenamento e Distribuição de Imunobiológicos (Ceadi/Divep), apresentaram orientações sobre a gestão da rede de frio, com atenção às condições de conservação, ao controle de temperatura e aos cuidados necessários para preservar a eficácia dos imunobiológicos. “Manter a qualidade das vacinas exige atenção permanente às condições de armazenamento e transporte. Qualquer falha na conservação pode comprometer a eficácia dos imunobiológicos e, consequentemente, a proteção oferecida à população”, explicaram."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A programação também contemplou o Sistema de Informação do Programa Nacional de Imunizações (SI-PNI). A sanitarista Talita Urpia, discutiram a utilização da ferramenta e a importância do registro correto e oportuno das doses aplicadas para o acompanhamento das coberturas vacinais e o planejamento das ações de saúde. “O registro adequado das doses é tão importante quanto a própria aplicação da vacina. É por meio dessas informações que conseguimos acompanhar as coberturas, identificar possíveis inconsistências e produzir dados que orientam as decisões da gestão”, destacaram."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Outro tema abordado foi o acesso aos imunobiológicos especiais. Aida Pereira, do GT Rede de Imunobiológicos Especiais (RIE/Divep), apresentou o funcionamento da Rede de Referência de Imunobiológicos Especiais (RIE), explicando os fluxos de encaminhamento e a disponibilização de vacinas destinadas a pessoas com condições clínicas específicas. “A Rede de Imunobiológicos Especiais garante que pessoas com necessidades clínicas específicas tenham acesso às vacinas indicadas para sua condição. Conhecer os fluxos de encaminhamento é essencial para que os profissionais identifiquem essas necessidades e orientem corretamente os usuários”, explicou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O encerramento das exposições ficou a cargo de Amélia Pithon e Samara Uzêda, integrantes do Grupo de Trabalho de Eventos Supostamente Atribuíveis à Vacinação ou Imunização (Esavi) da Civedi/Divep. As profissionais trataram dos procedimentos de identificação, notificação e investigação desses eventos, etapa essencial para o monitoramento da segurança das vacinas e a adoção das medidas necessárias. “A notificação dos eventos supostamente atribuíveis à vacinação ou imunização é uma responsabilidade importante dos serviços de saúde. Esse acompanhamento permite investigar ocorrências, qualificar as informações e contribuir para a segurança de todo o processo de imunização”, ressaltaram."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A programação foi concluída com um debate aberto entre representantes dos serviços privados e equipes da Vigilância em Saúde. A troca de experiências permitiu discutir desafios da rotina, esclarecer dúvidas e aproximar os diferentes atores envolvidos na imunização."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/e92d2359b944.jpg"
+  ],
+  "link": "http://www.ba.gov.br/saude/noticias/2026-12/159672/sesab-aproxima-servicos-privados-de-vacinacao-da-vigilancia-em-saude-para",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem efeito financeiro.",
+   "afetados": "Vigilância sanitária e imunização dos municípios.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
   "id": "fns-opp-saiba-a-fundo-live-10-12",
   "fonte": "fns",
   "data": "2026-12-10",

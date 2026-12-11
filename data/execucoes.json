@@ -1,5 +1,44 @@
 [
  {
+  "data": "2026-12-11",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "A Legislação Diária de 11/12 trouxe 11 atos do Ministério da Saúde (páginas 173 a 176 do DOU). Nenhum cita os municípios atendidos e nenhuma linha da Bahia aparece nos anexos. São suspensões de repasse de CER e CEREST em Avaré (SP), Ipojuca (PE), Porto Alegre (RS) e Picos (PI), renovações de UPA e SAMU em outros estados e atos internos. O destaque é a notícia da Sesab: o Estado fecha o Hospital Lopes Rodrigues, de Feira de Santana, até 31/01/2027 e devolve os pacientes de outras cidades à rede dos seus municípios. Vale checar se há paciente dos municípios atendidos lá. O Ministério da Saúde recebeu 25 mil doses da vacina de mpox, só para grupos de risco, e divulgou que o gasto público com o SUS chegou a R$ 514,5 bilhões em 2024. FNS e Conasems não tiveram nada novo, e a CIB-BA segue na resolução 318. Pode ficar de lado a série de portarias de outros estados.",
+  "acoes": [
+   {
+    "texto": "Perguntar à Sesab ou à CIB se há pacientes dos municípios atendidos internados no Hospital Lopes Rodrigues (Feira de Santana) e preparar o acolhimento na rede de saúde mental local antes de 31/01/2027.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Alinhar com a vigilância dos municípios atendidos quem pode receber a vacina de mpox e onde (grupos de risco, serviços de referência).",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Seguir acompanhando o prazo de recurso do Edital 11/2026 dos Conselhos Locais de Saúde (portaria 12.710), que terminava em 11/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Guardar os dados do SHA-BR (R$ 514,5 bilhões em 2024) para relatórios e pedidos de recurso.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Instagram: nenhuma issue com label instagram-post aberta.",
+   "Nenhuma issue com label nova-fonte aberta.",
+   "Conasems e COSEMS-BA: só havia notícias já registradas ou antigas."
+  ]
+ },
+ {
   "data": "2026-12-10",
   "hora": "10:30",
   "conferidas": 8,
