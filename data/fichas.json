@@ -1,5 +1,595 @@
 [
  {
+  "id": "ms-covid-19-alerta-aumento-casos-fim-de-ano-2026",
+  "fonte": "ms",
+  "data": "2026-12-11",
+  "coletado": "2026-12-12",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Covid-19: Ministério mantém alerta para aumento de casos e reforça vacinação",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Casos graves (SRAG) por Covid-19 crescem há seis semanas no país, segundo o InfoGripe/Fiocruz. A alta começa a chegar a estados do Nordeste, como a Bahia. O Ministério diz que não há risco de nova pandemia e pede vacinação de crianças, gestantes e idosos.",
+  "pontos": [
+   "Internações até novembro estão 81% abaixo de 2023.",
+   "A alta se concentra no centro-sul e começa a avançar na Bahia, Pernambuco e Sergipe.",
+   "Em novembro, o Ministério atendeu pedidos de 4,5 milhões de doses (2,7 milhões extras); em dezembro, previstas 2,69 milhões extras.",
+   "Teste rápido de Covid deve ser usado em todo paciente com síndrome gripal na atenção básica; o antiviral deve começar em até 5 dias."
+  ],
+  "impacto": "Municípios atendidos devem reforçar vacinação e teste rápido nas UBS antes das festas de fim de ano. As doses vão do Estado aos municípios.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Dados do Ministério da Saúde, divulgados pelo InfoGripe, da Fiocruz, nesta quinta-feira (10), indicam que os casos de Síndrome Respiratória Aguda Grave (SRAG) por Covid-19 mantêm sinal de crescimento no país nas últimas seis semanas. O alerta é para o reforço das ações de vigilância, das medidas de prevenção e vacinação dos grupos recomendados, que são aqueles mais vulneráveis a casos graves. Os dados não apontam para um alto risco relacionado à doença: o número de internações registradas até novembro deste ano é 81% menor que o registrado no mesmo período em 2023. As vacinas oferecidas pelo SUS protegem contra as novas variantes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O ministro da Saúde, Alexandre Padilha, reforça que os dados nacionais e internacionais não indicam início de cenário similar a uma nova pandemia. \"Não estamos vivendo um cenário similar a uma nova pandemia. Até agora, nenhum dado, seja do Brasil ou do mundo, aponta que uma nova variante possa causar aquelas ondas que nós tivemos durante a pandemia. Mas isso não é motivo para baixar a guarda\", afirmou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Apesar da alta recente, que coloca alguns estados em nível de alerta, o cenário nacional permanece abaixo do registrado em anos anteriores, mesmo no período pós-pandêmico. Os casos graves e os óbitos por Covid-19 apresentam queda desde 2023. Entre 2023 e 2026, os casos de Síndrome Respiratória Aguda Grave (SRAG) pela doença diminuíram 81%, passando de 22.776 para 4.178, enquanto os óbitos tiveram redução de 88%, de 4.086 a 494. Os percentuais consideram os registros acumulados até a primeira quinzena de novembro de cada ano."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No entanto, o crescimento atual requer atenção redobrada em relação a medidas de prevenção e vacinação dos grupos recomendados para reduzir a transmissão, especialmente por conta das festas de fim de ano. Cuidados como o uso de máscara por pessoas com sintomas de infecção respiratória e a busca por atendimento para receber o tratamento e orientações adequadas ajudam a desacelerar o avanço da doença e reduzir o risco de internações."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde mantém os estados e o Distrito Federal abastecidos com tratamento moderno contra a doença e vacinas para os públicos recomendados pela Organização Mundial de Saúde (OMS). Em novembro, a pasta atendeu integralmente aos pedidos feitos pelos estados de cerca de 4,5 milhões de doses, sendo 2,7 milhões extras, além do envio regular. Para dezembro, estão previstas mais 2,69 milhões de doses extras. As vacinas são enviadas às secretarias estaduais de saúde, responsáveis pela distribuição aos municípios. Até agora, neste ano, 9,2 milhões de doses foram aplicadas no país. Também está disponível no SUS, para pacientes de alto risco, ainda durante a fase leve da doença, o antiviral nirmatrelvir/ritonavir."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Regiões de maior alta de casos de Covid-19"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "De acordo com o InfoGripe, a alta de casos de SRAG por covid-19 se concentra na região central e mais ao sul do país (Goiás, Mato Grosso, Mato Grosso do Sul, Distrito Federal, Minas Gerais, São Paulo, Rio de Janeiro, Espírito Santo, Paraná, Santa Catarina e Rio Grande do Sul) e começa a avançar em estados do Nordeste, como Bahia, Pernambuco e Sergipe. Em Minas Gerais e Mato Grosso do Sul, a alta ocorre principalmente entre idosos. Em função da manutenção do crescimento, alguns estados entraram recentemente no nível de alerta para os casos de SRAG – Distrito Federal, Rio de Janeiro, Espírito Santo e Minas Gerais. O Infogripe, elaborado pela Fiocruz com dados do Ministério da Saúde, utiliza cinco níveis para classificar a atividade semanal - baixo risco, segurança, alerta, risco e alto risco."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esse comportamento segue um padrão observado nos últimos três anos, com maior circulação do vírus no início e no fim do ano. Em 2026, esse movimento começou um pouco mais tarde, não houve uma onda significativa no primeiro semestre e baixa atividade se manteve até o fim do ano."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os dados mostram ainda que a incidência de casos graves de Covid-19 é maior entre crianças menores de dois anos, enquanto a mortalidade é mais elevada entre os idosos. Por isso, o Ministério da Saúde reforça a importância da vigilância, das medidas de prevenção e da vacinação dos grupos recomendados: crianças, gestantes e idosos, que são os mais vulneráveis às formas graves da doença."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Nas últimas quatro semanas epidemiológicas, o coronavírus respondeu por 35,7% dos casos de SRAG e por 58% dos óbitos. No acumulado de 2026, essas proporções são de 5,1% e 15,9%, respectivamente, o que evidencia o aumento recente da participação da Covid-19 entre os casos graves."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Vacina do SUS protege contra as novas linhagens do vírus"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em 2026, foram identificadas 148 linhagens do coronavírus em amostras analisadas no Brasil. A maior parte dos sequenciamentos (76%) corresponde à família XFG e suas descendentes. Outra linhagem que vem ganhando espaço é a PJ.2.1, identificada em apenas 5% das amostras, mas avançando principalmente a partir do Sudeste, onde já é predominante no Rio de Janeiro. Apesar da Organização Mundial da Saúde (OMS) ter classificado recentemente como variante em monitoramento (VUM, na sigla em inglês), o risco dessa linhagem ainda é mantido como baixo, e não há evidências de que ela provoque formas mais graves da doença."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As vacinas disponíveis no SUS continuam oferecendo proteção contra as linhagens em circulação, especialmente contra casos graves e hospitalizações. O antiviral nirmatrelvir/ritonavir, disponível no SUS para pacientes de alto risco ainda durante a fase leve da doença (casos de síndrome gripal por covid-19), também tem se mostrado eficaz para reduzir o risco de agravamento para essas variantes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Vacina protege contra formas graves"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Desde 2024, a vacina contra a Covid-19 faz parte do Calendário Nacional de Vacinação para crianças, gestantes e idosos, públicos mais vulneráveis a casos graves, hospitalizações e óbitos. A vacinação desses grupos segue as recomendações da Organização Mundial da Saúde (OMS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Veja quem pode receber e como funciona a vacinação:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quem faz parte do público prioritário e ainda não tomou a vacina ou está com o esquema desatualizado deve procurar uma Unidade Básica de Saúde (UBS) ou um posto de vacinação do SUS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde recomenda lavar as mãos com frequência, manter os ambientes ventilados e cobrir o nariz e a boca ao tossir ou espirrar. Pessoas com sintomas gripais ou Covid-19 devem usar máscara. Ao apresentar sintomas, idosos e pessoas imunocomprometidas devem procurar atendimento de saúde logo no início, pois o antiviral oferecido pelo SUS deve ser iniciado nos primeiros cinco dias. Além disso, o Ministério da Saúde reforça a importância do uso do teste rápido de covid-19 para todos os pacientes de síndrome gripal atendidos na rede de atenção básica em saúde, uma vez que o resultado positivo é parte essencial dos critérios de elegibilidade para acesso ao tratamento nos pacientes de alto risco, conforme protocolo vigente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Guia de Vigilância Integrada da Covid-19, influenza e outros vírus respiratórios orienta as ações de vigilância, o manejo clínico e o cuidado com a população."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/0addd28864dc.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-mantem-alerta-para-aumento-de-casos-da-doenca-reforca-a-prevencao-e-a-vacinacao-dos-grupos-recomendados",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem repasse novo. O Ministério envia doses extras às secretarias estaduais, que distribuem aos municípios.",
+   "afetados": "Gestores e UBS de todos os municípios atendidos; crianças, gestantes e idosos.",
+   "riscos": "Aumento de casos graves no fim do ano; vacinas paradas na ponta; falta de teste rápido na atenção básica.",
+   "acoes": [
+    "Conferir estoque de vacina Covid e de teste rápido nas UBS.",
+    "Pedir à regional de saúde doses extras, se faltar.",
+    "Orientar idosos e gestantes a se vacinar antes das festas."
+   ]
+  }
+ },
+ {
+  "id": "ms-mais-medicos-especialistas-seminario-primeiro-ano",
+  "fonte": "ms",
+  "data": "2026-12-10",
+  "coletado": "2026-12-12",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Seminário avalia primeiro ano do Mais Médicos Especialistas: 2.036 médicos em 425 municípios",
+  "tema": "Gestão de pessoas",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O projeto superou a meta de 2 mil especialistas em 2026. O Ministério diz que agora quer consolidar e fixar os profissionais, não expandir.",
+  "pontos": [
+   "2.036 médicos em 425 municípios (eram 577 em dezembro de 2025).",
+   "24 cursos de aprimoramento, com 53 instituições formadoras.",
+   "Ministério comprou 100 combos de cirurgia por vídeo e 100 de oftalmologia."
+  ],
+  "impacto": "Nenhum município atendido citado. Serve de referência para pedir especialistas e equipamentos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde realizou, nesta quinta-feira (10), em São Paulo, o Seminário de Resultados do Projeto Mais Médicos Especialistas (PMM-E) – 1º ano. O encontro reuniu cerca de 200 participantes, entre gestores, médicos especialistas, instituições mentoras e representantes do Ministério da Saúde, para avaliar os avanços e desafios do projeto e discutir prioridades para melhorar sua coordenação, gestão e formação dos profissionais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com a participação do secretário de Gestão do Trabalho e da Educação na Saúde, Felipe Proenço, e da equipe de gestão do PMM-E, a programação contou com painéis temáticos e interativos, conferência e apresentação da Mostra de Experiências Exitosas. A iniciativa reuniu 30 práticas de 14 estados, nas áreas de saúde da mulher, diagnóstico especializado, oncologia, anestesiologia e cirurgia."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Um dos destaques foi a experiência do Centro de Diagnóstico e Imagem Professor Alberto Cardoso (CEDIM/UNICISAL), unidade da Universidade Estadual de Ciências da Saúde de Alagoas, que oferece atendimento 100% gratuito pelo Sistema Único de Saúde (SUS) e é referência no estado em prevenção e diagnóstico precoce do câncer de mama."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com três especialistas do PMM-E, dois radiologistas e uma cirurgiã geral com atuação em mastologia, o serviço ampliou em até duas vezes a capacidade de realização de exames e procedimentos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Resultados e ampliação do acesso"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em 2026, o PMM-E superou a meta prevista para o ano e chegou a 2.036 médicos especialistas em atividade, distribuídos em 425 municípios. Em dezembro de 2025, eram 577 médicos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O projeto também ampliou a oferta de procedimentos em regiões com menor acesso à atenção especializada e implantou serviços que antes não existiam. Em Lagarto (SE), por exemplo, a oferta de ecocardiografias passou de zero para 85. Em Caicó (RN), foram implantadas 73 ultrassonografias mamárias, enquanto, em Caxias (MA), a anestesiologia passou de zero para cerca de 67 procedimentos mensais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Durante o seminário, o secretário da SGTES, Felipe Proenço destacou os desafios de implementação do projeto e falou dos objetivos iniciais superados. \"Foi um desafio implantar um programa novo num país com a dimensão que o Brasil tem, que até pouco tempo era o único país com mais de 100 milhões de habitantes com sistema universal de saúde. O PMM-E é uma política pública voltada prioritariamente para reduzir o tempo de espera, ao mesmo tempo que possibilita uma formação de quem já tem uma experiência muito importante’’, afirmou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ao avaliar a próxima etapa, Proenço ressaltou a importância de consolidar os serviços e fixar os profissionais nos territórios. \"Depois de ter quadruplicado a meta inicial do programa, agora é o momento também de consolidar o que está precisando no serviço. O Ministério da Saúde fez a compra de 100 combos de cirurgia com torre, com a possibilidade de fazer a cirurgia por vídeo, 100 combos de oftalmologia, que é uma especialidade que ainda não está contemplada no Mais Médicos Especialistas, mas que a gente tem estudado. Chegamos a 2.036 e agora a gente não está falando mais em expandir; mas em consolidar e fixar os profissionais que responderam a esse desafio\", finalizou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Formação e experiências nos territórios"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os profissionais do PMM-E têm acesso a 24 cursos de aprimoramento, conduzidos por 53 instituições formadoras. Em 2026, foram ofertados oito novos cursos, entre eles Psiquiatria em Centro de Atenção Psicossocial (CAPS), Cardiologia, Cirurgia Robótica, Cirurgia Mamária, Joelho, Quadril e Medicina Intensiva."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As formações com maior número de participantes são Anestesiologia Perioperatória e Sedação Segura (511 médicos), Cirurgia Geral Minimamente Invasiva (213), Colposcopia (209), Ultrassonografia Mamária (175) e Videolaringoscopia (164). Juntas, essas formações concentram 62% dos médicos do projeto."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para a médica Tassia Maria, que atua em Itapecuru-Mirim (MA), participar do projeto tem sido gratificante. Ela destaca a implantação de serviços que antes não existiam no município, como o de biópsia e a estruturação da cadeia de prevenção secundária."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "\"Fazer parte do projeto tem permitido levar atendimento especializado para um interior bem distante. Antes, não havia mamógrafo. Hoje, temos ultrassom, mamógrafo e um serviço de biópsia. O PMM-E forneceu o profissional e estimulou os gestores a garantir os insumos e a estrutura necessários para os atendimentos\", reforçou."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/795ad49f3b73.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-realiza-seminario-para-avaliar-primeiro-ano-do-projeto-mais-medicos-especialistas",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Não informado.",
+   "afetados": "Gestores que queiram receber especialistas pelo projeto.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Acompanhar nova fase de adesão, se houver."
+   ]
+  }
+ },
+ {
+  "id": "ms-mais-medicos-especialistas-anestesiologia-workshop",
+  "fonte": "ms",
+  "data": "2026-12-10",
+  "coletado": "2026-12-12",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Mais Médicos Especialistas amplia qualificação em anestesiologia",
+  "tema": "Gestão de pessoas",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Workshop em Brasília mostrou que 511 anestesiologistas já participam do aprimoramento, em 170 municípios. O Nordeste concentra 64,4% deles.",
+  "pontos": [
+   "Participantes passaram de 93 (dez/2025) para 511 (nov/2026).",
+   "Cerca de 60% dos anestesiologistas do país estão em capitais e regiões metropolitanas.",
+   "28 instituições formadoras, entre elas a SBA (260 médicos) e a rede HU-Brasil (176)."
+  ],
+  "impacto": "Nenhum município atendido citado. Mostra falta de anestesista como gargalo de cirurgia no interior.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A ampliação da capacidade cirúrgica, de exames e tratamento da dor do Sistema Único de Saúde (SUS) e a qualificação de médicos anestesiologistas foram os principais temas do workshop Mais Médicos Especialistas: Aprimoramento em Anestesiologia Perioperatória e Sedação Segura, realizado nesta terça-feira (8), em Brasília. Promovido pelo Ministério da Saúde, por meio da Secretaria de Gestão do Trabalho e da Educação na Saúde (SGTES), o encontro reuniu gestores, especialistas e representantes de instituições de saúde para apresentar resultados do Projeto Mais Médicos Especialistas (PMM-E) e discutir estratégias para fortalecer a assistência especializada no país."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Integrante do programa Agora Tem Especialistas, o projeto alcançou, em seu primeiro ano, 2.036 médicos especialistas atuando em 425 municípios brasileiros, superando a meta de 2 mil profissionais prevista para 2026. Desse total, 511 participam do aprimoramento em anestesiologia perioperatória e sedação segura, o equivalente a 25,1% dos participantes. A especialidade reúne o maior número de médicos entre os 24 cursos ofertados."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na anestesiologia, o número de participantes passou de 93, em dezembro de 2025, para 511, em novembro de 2026, um crescimento de aproximadamente 5,5 vezes. Atualmente, esses profissionais estão distribuídos em 170 municípios de 23 unidades da Federação, com maior concentração no Nordeste, que reúne 64,4% dos participantes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Durante a abertura, o diretor do Departamento de Gestão e Provimento Profissional para o SUS (DEGEPS/SGTES), Wellington Carvalho, destacou a importância de garantir o acesso da população à atenção especializada e de aperfeiçoar continuamente a formação profissional."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "\"O cidadão brasileiro tem que ter direito à atenção especializada\", afirmou. Ao comentar os resultados alcançados, o diretor ressaltou: \"Estamos felizes pela meta batida e estamos em constante aperfeiçoamento, para oferecer um aprimoramento cada vez melhor\"."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A anestesiologia desempenha papel fundamental na ampliação da capacidade cirúrgica, de exames e alívio da dor no SUS, uma vez que a disponibilidade de profissionais qualificados é essencial para a realização segura de procedimentos cirúrgicos, diagnósticos e terapêuticos que necessitam de anestesia ou sedação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Apesar de ser a quinta especialidade médica com maior número de profissionais no Brasil, sua distribuição territorial ainda é desigual. Cerca de 60% dos anestesiologistas estão concentrados nas grandes capitais e regiões metropolitanas, enquanto estados do Norte e Nordeste apresentam menor disponibilidade desses especialistas em relação à população."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para enfrentar esse cenário, o Mais Médicos Especialistas combina formação em serviço, mentorias, atividades teóricas e imersões hospitalares. A proposta é aprimorar competências clínicas, fortalecer a segurança do paciente e qualificar a assistência de acordo com as necessidades dos territórios."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Desafios e perspectivas da anestesiologia no SUS"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A distribuição dos profissionais e os desafios para ampliar a assistência especializada foram abordados durante a mesa-redonda Anestesiologia no SUS: experiências, desafios e caminhos para o aprimoramento em serviço, o assessor de Gabinete da SGTES, Marcos Pedrosa, apresentou dados do Cadastro Nacional de Especialistas que apontam quase 23,5 mil anestesiologistas em atividade no Brasil, dos quais 88% atuam no SUS. \"É uma especialidade que de fato veste a camisa do SUS\", destacou. Pedrosa também defendeu a ampliação das residências médicas e a incorporação de novas tecnologias para fortalecer a assistência especializada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Evidências e avanços do aprimoramento em serviço"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os resultados do projeto foram detalhados no painel Mais Médicos Especialistas: Evidências da Anestesiologia no PMM-E, que abordou a integração entre formação, provimento e fixação de profissionais como estratégia para ampliar o acesso à atenção especializada e reduzir o tempo de espera por procedimentos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A coordenadora-geral de Formação e Inovação para o Provimento Profissional da SGTES, Thais Maranhão, destacou que a escolha da anestesiologia como área prioritária responde à necessidade de enfrentar desafios assistenciais complexos, por meio de uma rede colaborativa de instituições formadoras e entidades médicas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Atualmente, o aprimoramento na especialidade conta com 28 instituições formadoras. Entre elas, a Sociedade Brasileira de Anestesiologia (SBA), responsável pela formação de 260 médicos, e a rede HU-Brasil, que acompanha 176 participantes em 20 hospitais universitários."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Outro avanço apresentado foi a utilização do logbook, ferramenta que permite acompanhar as atividades práticas dos médicos e monitorar a produção assistencial de forma mais ágil."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Thais ressaltou que a formação deve ir além do desenvolvimento de habilidades técnicas, incorporando competências clínicas, éticas e de gestão. A proposta é qualificar não apenas a atuação dos especialistas, mas também a organização dos serviços e os fluxos assistenciais, considerando as necessidades da população."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O workshop também promoveu oficinas para aprimorar a metodologia educacional, compartilhar experiências e alinhar estratégias entre gestores, instituições formadoras e especialistas, contribuindo para o fortalecimento do Mais Médicos Especialistas e a qualificação da assistência no SUS."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/a67366b011e2.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mais-medicos-especialistas-amplia-qualificacao-em-anestesiologia-para-fortalecer-a-capacidade-cirurgica-e-apoio-diagnostico-do-sus",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Não informado.",
+   "afetados": "Municípios com fila cirúrgica e sem anestesista.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "fns-sem-duvidas-fns-opp-14-12-2026",
+  "fonte": "fns",
+  "data": "2026-12-11",
+  "coletado": "2026-12-12",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Fundo Nacional de Saúde",
+  "titulo": "“Sem Dúvidas FNS” de 14/12 tira dúvidas sobre a Ordem de Pagamento de Parceria (OPP)",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "2026-12-14",
+  "resumo": "O FNS faz live na segunda, 14/12, às 15h, sobre a nova Ordem de Pagamento de Parceria (OPP), tema do último “Saiba a Fundo Live”.",
+  "pontos": [
+   "Data: 14/12/2026, às 15h.",
+   "Tema: Ordem de Pagamento de Parceria (OPP)."
+  ],
+  "impacto": "Quem cuida de parcerias, convênios e emendas nos municípios atendidos pode tirar dúvidas ao vivo.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Na próxima segunda-feira (14/12), o Fundo Nacional de Saúde transmite o “Sem Dúvidas FNS” sobre Ordem de Pagamento de Parceria – OPP, tema do último “Saiba a Fundo Live”."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "📅 14 de dezembro, às 15h 🎯 Ordem de Pagamento de Parceria – OPP 🔗 Clique aqui para assistir."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/19b142a09f59.jpg"
+  ],
+  "link": "https://portalfns.saude.gov.br/ordem-de-pagamento-de-parceria-opp-e-tema-do-sem-duvidas-fns-da-proxima-segunda-14/",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem valor informado. A OPP é a nova forma de pagar parcerias e convênios.",
+   "afetados": "Setores de convênios e emendas dos municípios atendidos.",
+   "riscos": "Perder a live e errar o novo procedimento de pagamento.",
+   "acoes": [
+    "Anotar a live de 14/12 às 15h.",
+    "Ler o guia do Conasems sobre a OPP (já fichado em 04/12)."
+   ]
+  }
+ },
+ {
+  "id": "conasems-banco-nacional-de-avaliadores-edital-01-2026",
+  "fonte": "conasems",
+  "data": "2026-12-11",
+  "coletado": "2026-12-12",
+  "tipo": "Notícia",
+  "numero": "Edital de Chamamento Público nº 01/2026",
+  "orgao": "CONASEMS",
+  "titulo": "Conasems abre cadastro para o Banco Nacional de Avaliadores",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Edital de Chamamento Público nº 01/2026 cria um banco permanente de avaliadores voluntários para mostras, congressos e seleções do Conasems.",
+  "pontos": [
+   "Inscrição gratuita, por formulário eletrônico, em fluxo contínuo.",
+   "Exige nível superior e experiência compatível.",
+   "Atuação voluntária e não remunerada; há certificado."
+  ],
+  "impacto": "Nenhum efeito para os municípios atendidos. Pode interessar à equipe técnica.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Conselho Nacional de Secretarias Municipais de Saúde (Conasems) lançou o Edital de Chamamento Público nº 01/2026, que institui o Banco Nacional de Avaliadores do Conasems. A iniciativa tem como objetivo reunir profissionais de diferentes áreas, regiões e instituições do país para colaborar, voluntariamente, com processos de avaliação, seleção e reconhecimento de experiências, projetos, trabalhos técnicos e outras iniciativas relacionadas ao fortalecimento do Sistema Único de Saúde (SUS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Banco terá caráter nacional, multidisciplinar e permanente, podendo ser utilizado em diferentes iniciativas promovidas, coordenadas ou apoiadas pelo Conasems, inclusive em parceria com outras instituições."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre as atividades que poderão contar com a participação dos avaliadores estão a Mostra Nacional Brasil, aqui tem SUS, mostras temáticas de experiências em gestão e atenção à saúde, congressos, seminários e outros eventos técnico-científicos, além de processos de seleção e avaliação de trabalhos e projetos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Podem integrar o Banco profissionais com formação de nível superior e experiência profissional, acadêmica, técnica ou de gestão compatível com pelo menos uma das áreas contempladas pelo edital."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O chamamento é aberto a trabalhadores e profissionais da saúde, técnicos e assessores ligados à gestão do SUS, docentes, pesquisadores, especialistas, consultores e outros profissionais com trajetória relacionada às finalidades da iniciativa. A experiência profissional e a atuação prática no SUS também serão consideradas na análise dos perfis."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O edital contempla diversas áreas temáticas, como gestão, planejamento e financiamento em saúde; governança e regionalização; Atenção Primária à Saúde (APS); redes de atenção; vigilância em saúde; assistência farmacêutica; saúde mental; educação permanente; comunicação em saúde; inovação e saúde digital; participação social; equidade; e avaliação de tecnologias em saúde, entre outras."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Como funciona o cadastramento?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As inscrições são gratuitas e realizadas exclusivamente por meio de formulário eletrônico disponibilizado pelo Conasems. O cadastramento ocorre em fluxo contínuo, permanecendo disponível durante a vigência do edital."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No formulário, os interessados deverão informar dados pessoais e profissionais, formação acadêmica, trajetória profissional, vínculo institucional, áreas de competência e endereço eletrônico do Currículo Lattes, entre outras informações solicitadas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Após o cadastramento, os perfis serão analisados pelo Conasems, considerando os requisitos estabelecidos no edital e a compatibilidade da formação e da experiência com as áreas indicadas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A habilitação permitirá que o profissional integre o Banco e seja considerado em futuras convocações. A participação em cada atividade dependerá de seleção específica, disponibilidade e aceite expresso do profissional. A recusa de uma convocação não implica exclusão do cadastro."
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://portal.conasems.org.br/noticias/1542_conheca-o-novo-banco-nacional-de-avaliadores-que-vai-fortalecer-a-avaliacao-de-experiencias-no-sus",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem custo e sem pagamento.",
+   "afetados": "Profissionais de saúde e consultores com nível superior.",
+   "riscos": "Nenhum.",
+   "acoes": [
+    "Avaliar se vale cadastrar a equipe."
+   ]
+  }
+ },
+ {
+  "id": "sesab-bahia-cenario-covid-controlado-vitoria-da-conquista",
+  "fonte": "sesab",
+  "data": "2026-12-11",
+  "coletado": "2026-12-12",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "SESAB",
+  "titulo": "Bahia mantém cenário controlado de Covid-19, apesar de alta em Vitória da Conquista",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Casos graves de Covid caíram 58,9% e os óbitos 79,5% em 2026, frente a 2025. A Sesab vê alta de casos leves em Vitória da Conquista como isolada.",
+  "pontos": [
+   "Dados até a 48ª semana epidemiológica, atualizados em 07/12.",
+   "SRAG total caiu 21,3% e óbitos 41,5%.",
+   "A Bahia está fora dos estados em alerta ou risco no InfoGripe.",
+   "Vacinação segue como principal defesa para idosos, gestantes, crianças e imunocomprometidos."
+  ],
+  "impacto": "Nenhum município atendido citado. O Ministério já vê a alta chegando à Bahia: manter a vigilância local.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O aumento de casos confirmados de casos de Síndromes Gripais por Covid-19 registrado recentemente em Vitória da Conquista, no sudoeste baiano, chama a atenção para a importância da vigilância epidemiológica e do acompanhamento permanente dos vírus respiratórios. Apesar da elevação de casos leves no município, os indicadores estaduais apontam um cenário controlado: a Bahia apresentou redução expressiva dos casos graves e dos óbitos por Covid-19 ao longo de 2026, sem configurar, até o momento, uma situação epidemiológica de alerta para a doença no estado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dados da Secretaria da Saúde do Estado da Bahia (Sesab), atualizados em 7 de dezembro, com notificações de Síndrome Respiratória Aguda Grave (SRAG) até a 48ª Semana Epidemiológica, demonstram uma redução de 58,9% nos casos graves de Covid-19 em comparação com o mesmo período de 2025. O número de óbitos também apresentou queda significativa, de 79,5%. Apesar do aumento de casos de SRAG nas últimas semanas, o cenário continua favorável quando comparado com as mesmas semanas de 2025."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os resultados refletem a importância das ações contínuas de Vigilância em Saúde, que envolvem monitoramento epidemiológico, análise de indicadores, investigação de possíveis alterações no comportamento das doenças, articulação entre estado e municípios e orientação dos serviços de saúde para respostas oportunas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O registro de aumento de casos de síndromes gripais confirmados de Covid-19 em Vitória da Conquista, representa a maior circulação do vírus, no entanto, houve redução dos casos graves quando comparado ao ano de 2025. Embora mereça atenção e acompanhamento das autoridades sanitárias locais, esse crescimento isolado não deve ser interpretado como uma tendência de agravamento dos casos no município, nem no restante do estado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A avaliação do cenário epidemiológico considera diferentes indicadores, como número de casos, hospitalizações, óbitos, circulação viral e distribuição territorial das notificações. É justamente esse acompanhamento integrado que permite identificar situações que exigem maior atenção e diferenciar oscilações localizadas de mudanças efetivas no perfil epidemiológico estadual."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Bahia também permanece fora do grupo de estados com incidência geral de SRAG classificada em níveis de alerta ou risco, conforme o monitoramento do InfoGripe, da Fundação Oswaldo Cruz (Fiocruz)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A redução dos indicadores não se restringe aos casos graves de Covid-19 (SRAG). O balanço epidemiológico estadual aponta diminuição de 21,3% no total de casos de Síndrome Respiratória Aguda Grave ocasionados por COVID, Influenza e outros vírus respiratórios e de 41,5% nos óbitos, considerando o mesmo período de comparação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A influenza também apresentou queda: foram registrados 32,5% menos casos graves e 71,1% menos mortes. Entre os agentes responsáveis pelas ocorrências de SRAG em 2026, outros vírus respiratórios correspondem a 51,7% dos registros, com destaque para o rinovírus e o vírus sincicial respiratório."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Esses dados demonstram a importância de uma vigilância que não se limita ao acompanhamento de uma única doença, mas observa o comportamento dos diferentes agentes respiratórios e seus impactos sobre a população, especialmente entre os grupos mais vulneráveis."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A vacinação continua sendo uma das principais estratégias para prevenir complicações, hospitalizações e mortes, especialmente entre idosos, gestantes, crianças, pessoas imunocomprometidas e indivíduos com comorbidades, conforme as recomendações do Programa Nacional de Imunizações."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O cenário epidemiológico de 2026 demonstra avanços importantes no controle das formas graves da Covid-19 na Bahia. Isso não significa ausência de circulação viral ou dispensa de cuidados, mas indica que os indicadores estaduais, neste momento, não apontam para uma situação de agravamento da doença e contextos diferentes entre os municípios."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O trabalho da Vigilância em Saúde permanece essencial para acompanhar a dinâmica dos vírus, identificar alterações, produzir informações qualificadas e subsidiar decisões das gestões municipais e estadual. A integração entre vigilância epidemiológica, laboratórios, assistência e imunização permite que as informações se transformem em ações de prevenção e proteção da população."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/a37f8b8cbe43.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159673/bahia-mantem-cenario-epidemiologico-controlado-para-covid-19-com-reducao-de",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem efeito financeiro.",
+   "afetados": "Vigilância e UBS dos municípios atendidos.",
+   "riscos": "Alta de casos no fim de ano.",
+   "acoes": [
+    "Acompanhar notificações de síndrome gripal.",
+    "Reforçar vacinação."
+   ]
+  }
+ },
+ {
+  "id": "sesab-visita-tecnica-camacari-mais-medicos",
+  "fonte": "sesab",
+  "data": "2026-12-11",
+  "coletado": "2026-12-12",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "SESAB",
+  "titulo": "Sesab visita Camaçari para acompanhar o Programa Mais Médicos",
+  "tema": "Gestão de pessoas",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Em 10/12, a diretoria do Mais Médicos na Bahia visitou a gestão de Camaçari para alinhar a execução do programa.",
+  "pontos": [
+   "Visita da diretoria do PMM-BA, ligada à SUPERH.",
+   "Objetivo: acompanhar e melhorar a execução.",
+   "A Sesab diz que fará acompanhamento próximo dos municípios baianos."
+  ],
+  "impacto": "Nenhum município atendido citado. Indica que a Sesab pode cobrar a execução do programa nos municípios.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A Secretaria da Saúde do Estado da Bahia (Sesab), por meio da diretoria do Programa Mais Médicos (PMM-BA), vinculada à Superintendência de Recursos Humanos da Saúde (SUPERH), realizou nesta quinta-feira (10), uma visita técnica ao município de Camaçari, com o objetivo de dialogar com a gestão municipal de saúde e alinhar estratégias para o acompanhamento e o aprimoramento da execução do programa no território."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A agenda contou com a participação do diretor do Programa Mais Médicos, Adalton Binas, e da técnica Juliana Araújo, que se reuniram com representantes da gestão municipal para discutir o desenvolvimento das ações, identificar necessidades e desafios locais e alinhar estratégias voltadas ao aprimoramento de sua execução."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O encontro também possibilitou a troca de experiências e o alinhamento institucional, reforçando a importância do acompanhamento próximo dos municípios para qualificar a implementação do programa e contribuir para o fortalecimento da Atenção Primária à Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para a superintendente de Recursos Humanos da Saúde, Janaína Peralta, a aproximação com as gestões municipais é fundamental para assegurar o acompanhamento das políticas de gestão do trabalho e fortalecer a capacidade de resposta do SUS às necessidades da população."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“O diálogo permanente com os municípios permite compreender as necessidades dos territórios, acompanhar a execução das políticas públicas e construir, de forma articulada, estratégias que contribuam para o fortalecimento da assistência à saúde na Bahia”, destaca."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O diretor do Programa Mais Médicos na Bahia, Adalton Binas, também ressaltou a importância da visita técnica para o acompanhamento das ações do programa. “Esses momentos de diálogo com a gestão municipal são fundamentais para acompanhar de perto a execução do Mais Médicos, compreender os desafios locais e alinhar estratégias que fortaleçam a atuação dos profissionais e a organização da Atenção Primária à Saúde”, afirma."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A visita integra as ações de acompanhamento técnico da Sesab junto aos municípios baianos, com foco no fortalecimento da parceria institucional e na qualificação da implementação do Programa Mais Médicos. Por meio dessa atuação articulada, busca-se contribuir para a ampliação do acesso aos serviços de saúde e para o fortalecimento da Atenção Primária à Saúde no SUS Bahia."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/a4f6d81f45dc.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159675/sesab-realiza-visita-tecnica-camacari-para-acompanhar-acoes-do-programa",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Não informado.",
+   "afetados": "Gestões municipais com médicos do programa.",
+   "riscos": "Nenhum.",
+   "acoes": [
+    "Manter dados dos médicos do programa em dia."
+   ]
+  }
+ },
+ {
   "id": "dou-12692-gm",
   "fonte": "legis",
   "data": "2026-12-11",

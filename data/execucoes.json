@@ -1,5 +1,40 @@
 [
  {
+  "data": "2026-12-12",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "Sábado sem edição nova da Legislação Diária: a última é a de 11/12, já coletada. Nenhum ato, notícia ou resolução cita os municípios atendidos. O destaque é o alerta do Ministério da Saúde para a alta de casos graves de Covid-19, que já começa a chegar à Bahia. O Ministério enviou 4,5 milhões de doses em novembro e prevê mais 2,69 milhões extras em dezembro. A Sesab diz que a Bahia segue controlada, com casos graves 58,9% menores que em 2025, mas há alta de casos leves em Vitória da Conquista. O FNS fará uma live sobre a Ordem de Pagamento de Parceria (OPP) na segunda, 14/12, às 15h. A CIB-BA segue na resolução nº 318. O resto (Mais Médicos Especialistas, edital do Conasems) é só para conhecimento.",
+  "acoes": [
+   {
+    "texto": "Conferir estoque de vacina Covid e de teste rápido nas UBS dos municípios atendidos antes das festas de fim de ano.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Anotar a live Sem Dúvidas FNS sobre a OPP, segunda 14/12 às 15h, e avisar os setores de convênios e emendas.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Seguir acompanhando as próximas resoluções da CIB-BA (após a nº 318).",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Instagram: nenhuma issue com label instagram-post aberta.",
+   "Nenhuma issue nova-fonte aberta.",
+   "COSEMS-BA sem notícia nova (páginas antigas na home)."
+  ]
+ },
+ {
   "data": "2026-12-11",
   "hora": "10:30",
   "conferidas": 8,
