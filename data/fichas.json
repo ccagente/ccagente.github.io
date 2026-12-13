@@ -10448,5 +10448,67 @@
     "Perguntar aos municípios atendidos se algum teve experiência selecionada."
    ]
   }
+ },
+ {
+  "id": "ms-base-regional-forca-nacional-do-sus-recife",
+  "fonte": "ms",
+  "data": "2026-12-12",
+  "coletado": "2026-12-13",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Força Nacional do SUS inaugura base regional em Recife (PE)",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "altera": "",
+  "anexos": [],
+  "resumo": "O Ministério da Saúde inaugurou em 12/12/2026 a base regional da Força Nacional do SUS em Recife. É a nona base do país e atende também Paraíba e Rio Grande do Norte.",
+  "pontos": [
+   "Investimento de R$ 31,5 milhões do Ministério na implantação das bases.",
+   "Nove bases em funcionamento, entre elas Salvador (BA).",
+   "Meta: mobilizar equipes e ampliar a resposta a desastres em até 72 horas.",
+   "Desde 2011, mais de 170 missões e cerca de 3 mil voluntários."
+  ],
+  "impacto": "A base de Salvador já pode apoiar a Bahia, incluindo os municípios atendidos, em desastres e emergências. Sem repasse direto a eles.",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Ministério da Saúde inaugura base da Força Nacional do SUS em Recife para agilizar resposta a emergências em saúde"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para reforçar a resposta do SUS às consequências do aumento de eventos climáticos extremos no Nordeste, Recife (PE) passa a contar com uma base regional da Força Nacional do SUS (FN-SUS). A unidade foi inaugurada neste sábado (12) pelo ministro da Saúde, Alexandre Padilha, e integra o conjunto de nove bases em funcionamento no país. A implantação das unidades contou com investimento de R$ 31,5 milhões do Ministério da Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "\"Essa base aumenta em 20 vezes a capacidade de resposta imediata da Força Nacional do SUS. Cada vez mais, trabalhamos com planejamento prévio ao evento climático. Essa descentralização das bases é para que a gente chegue mais rápido, com mais qualidade e mais preparados\", afirmou o ministro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A base de Pernambuco também vai atender Paraíba e Rio Grande do Norte. Integrada ao Centro de Operações da capital, a equipe atuará com o SAMU 192 e a vigilância em saúde. Com a descentralização, será possível mobilizar equipes e expandir a resposta a desastres e outras emergências em até 72 horas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As nove bases ficam em Porto Alegre (RS), Rio de Janeiro (RJ), Salvador (BA), Manaus (AM), Porto Velho (RO), Fortaleza (CE), Belém (PA), Campo Grande (MS) e Recife (PE). Desde 2011, a FN-SUS fez mais de 170 missões, beneficiou mais de 10 milhões de pessoas, mobilizou cerca de 3 mil voluntários e qualificou 20 mil profissionais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Recife recebeu 22 ambulâncias do SAMU 192 pelo Novo PAC Saúde (R$ 8,3 milhões). Dezesseis unidades de saúde da cidade receberam R$ 105,7 milhões para urgência e emergência. Entre 2023 e 2026, foram R$ 139,7 milhões para obras, equipamentos e serviços na capital, incluindo um hospital regional (R$ 84,4 milhões), uma policlínica (R$ 27,2 milhões previstos) e um CAPS (R$ 2,3 milhões)."
+   }
+  ],
+  "imagens": [
+   "data/img/8527976b0170.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-inaugura-base-da-forca-nacional-do-sus-em-recife-para-agilizar-resposta-a-emergencias-em-saude",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem repasse aos municípios atendidos. Investimento federal de R$ 31,5 milhões nas bases.",
+   "afetados": "Gestão estadual e municipal em emergências; a base de Salvador cobre a Bahia.",
+   "riscos": "Nenhum direto. Pedido de apoio depende de acionamento pelo estado.",
+   "acoes": [
+    "Conhecer o fluxo de pedido de apoio da Força Nacional do SUS via Sesab, para uso em desastres."
+   ]
+  }
  }
 ]

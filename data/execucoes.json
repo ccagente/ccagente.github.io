@@ -1,5 +1,35 @@
 [
  {
+  "data": "2026-12-13",
+  "hora": "10:05",
+  "conferidas": 8,
+  "status": {
+   "legis": "falhou",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "falhou",
+   "cosemsba": "sem novidade",
+   "sesab": "sem novidade",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "Domingo calmo. Única ficha nova: inauguração da base da Força Nacional do SUS em Recife, em 12/12, com investimento de R$ 31,5 milhões nas nove bases. A base de Salvador atende a Bahia, mas não há repasse nem prazo para os municípios atendidos. A CIB-BA segue na Resolução nº 318. A Legislação Diária do CONASEMS não pôde ser lida (API fora do alcance); domingo não costuma ter edição normal do DOU. COSEMS-BA não publica desde 25/11. Nenhum município atendido citado hoje. Pode ficar de lado: notícias de inauguração em outros estados.",
+  "acoes": [
+   {
+    "texto": "Conferir a Legislação Diária de segunda (14/12), que cobre o DOU de sexta a segunda.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Live \"Sem Dúvidas FNS\" sobre Ordem de Pagamento de Parceria na segunda (14/12), se houver convênio ou emenda em execução.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Legislação Diária (CONASEMS): site carrega por API institucional.api.conasems.app, inacessível pelo proxy (502). Conferir manualmente.",
+   "Conasems notícias usa a mesma API (página sem conteúdo no HTML): não foi possível ler."
+  ]
+ },
+ {
   "data": "2026-12-12",
   "hora": "10:30",
   "conferidas": 8,
