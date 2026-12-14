@@ -1,5 +1,39 @@
 [
  {
+  "data": "2026-12-14",
+  "hora": "10:15",
+  "conferidas": 8,
+  "status": {
+   "legis": "falhou",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "falhou",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "Segunda-feira sem destaque para os municípios atendidos. Três fichas novas, todas de nível Baixo: condenação inédita de empresa pela Lei Anticorrupção (multa de quase R$ 8,4 milhões), projeto do Proadi-SUS de R$ 6,7 milhões para o sistema prisional (2027 a 2029) e balanço das áreas de controle da Sesab. Nenhum município atendido foi citado. A CIB-BA segue na Resolução nº 318. O FNS não trouxe nada novo; a live \"Sem Dúvidas FNS\" sobre Ordem de Pagamento de Parceria é hoje. O COSEMS-BA não publica novidade. A Legislação Diária do CONASEMS não pôde ser lida de novo, então portarias do DOU de sexta a segunda ficam sem conferência.",
+  "acoes": [
+   {
+    "texto": "Conferir manualmente a Legislação Diária do CONASEMS e o DOU (portarias de financiamento e habilitação com a Bahia).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Acompanhar a live Sem Dúvidas FNS sobre Ordem de Pagamento de Parceria, hoje, se houver convênio ou emenda em execução.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Conferir se fornecedores de TI dos municípios atendidos estão regulares.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Legislação Diária e notícias do CONASEMS: API institucional.api.conasems.app inacessível pelo proxy (sem resposta). Conferir manualmente.",
+   "Nenhuma issue aberta com label nova-fonte ou instagram-post."
+  ]
+ },
+ {
   "data": "2026-12-13",
   "hora": "10:05",
   "conferidas": 8,

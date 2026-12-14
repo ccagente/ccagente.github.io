@@ -10510,5 +10510,180 @@
     "Conhecer o fluxo de pedido de apoio da Força Nacional do SUS via Sesab, para uso em desastres."
    ]
   }
+ },
+ {
+  "coletado": "2026-12-14",
+  "numero": "",
+  "altera": "",
+  "prazo": "",
+  "anexos": [],
+  "imagens": [],
+  "municipios": [],
+  "pontos": [
+   "Decisão publicada no DOU em 07/12/2026, após Processo Administrativo de Responsabilização (PAR) da Corregedoria.",
+   "Multa de quase R$ 8,4 milhões e impedimento de licitar e contratar com a União por 3 anos.",
+   "A empresa também terá de publicar a decisão.",
+   "Corregedoria capacitou mais de 400 auditores do Denasus em setembro."
+  ],
+  "id": "ms-ministerio-da-saude-condena-empresa-lei-anticorrupcao",
+  "fonte": "ms",
+  "data": "2026-12-11",
+  "tipo": "Notícia",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Ministério da Saúde condena empresa por ato lesivo previsto na Lei Anticorrupção",
+  "tema": "Gestão",
+  "resumo": "Pela primeira vez, o Ministério da Saúde condenou uma empresa com base na Lei nº 12.846/2013. A InforTech Informática Ltda. fraudou licitações e contratos. A multa é de quase R$ 8,4 milhões.",
+  "impacto": "Nenhum município atendido é citado. Serve de alerta sobre controle de licitações e contratos.",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Ministério da Saúde condena empresa por prática de ato lesivo previsto na Lei Anticorrupção"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Pela primeira vez em sua história, o Ministério da Saúde condenou uma empresa pela prática de atos lesivos à Administração Pública previstos na Lei nº 12.846/2013, a Lei Anticorrupção. Foram aplicadas sanções à empresa InforTech Informática Ltda. após o Processo Administrativo de Responsabilização (PAR) conduzido pela Corregedoria do Ministério da Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A decisão, publicada no Diário Oficial da União em 7 de dezembro de 2026, reconheceu fraudes em procedimentos licitatórios e contratuais. As penalidades incluem multa de quase R$ 8,4 milhões, publicação extraordinária da decisão pela empresa e impedimento de licitar e contratar com a União por três anos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Corregedoria (CORREG/MS) coordena a responsabilização de pessoas jurídicas, conforme o art. 5º do Decreto nº 11.798/2023 e o art. 66 do Regimento Interno do Ministério da Saúde. O PAR é regulamentado pelo Decreto nº 11.129/2022."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em setembro, a Corregedoria e a CGU capacitaram mais de 400 auditores do Denasus sobre os atos lesivos previstos na lei."
+   }
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-condena-empresa-por-pratica-de-ato-lesivo-previsto-na-lei-anticorrupcao",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Multa de quase R$ 8,4 milhões paga pela empresa à União. Sem repasse aos municípios.",
+   "afetados": "Empresas fornecedoras do SUS e gestores que contratam tecnologia da informação.",
+   "riscos": "Fraude em licitação gera multa e proibição de contratar. Gestor que contrata sem cuidado pode ser questionado pelos órgãos de controle.",
+   "acoes": [
+    "Conferir se fornecedores de TI dos municípios atendidos estão regulares.",
+    "Guardar para conhecimento."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-14",
+  "numero": "",
+  "altera": "",
+  "prazo": "",
+  "anexos": [],
+  "imagens": [],
+  "municipios": [],
+  "pontos": [
+   "Foco em tuberculose, hepatites virais, HIV, aids, sífilis e hanseníase.",
+   "Execução pela Beneficência Portuguesa com SVSA, SAPS e Senappen.",
+   "Monitoramento na entrada, na custódia e na saída; egresso volta à Atenção Básica.",
+   "Tuberculose é 24 vezes mais frequente no cárcere; cerca de 830 mil pessoas privadas de liberdade no país."
+  ],
+  "id": "ms-brasil-saudavel-redes-de-cuidado-sistema-prisional",
+  "fonte": "ms",
+  "data": "2026-12-10",
+  "tipo": "Notícia",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Brasil Saudável aprova projeto de R$ 6,7 milhões para diagnóstico e cuidado no sistema prisional",
+  "tema": "Vigilância",
+  "resumo": "O Proadi-SUS aprovou o projeto \"Brasil Saudável: Redes de Cuidado\", com R$ 6,7 milhões entre janeiro de 2027 e dezembro de 2029. Usa raio-X portátil com inteligência artificial e telemedicina em unidades prisionais.",
+  "impacto": "Sem município atendido citado. Egressos do sistema prisional serão encaminhados à Atenção Básica municipal.",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Brasil Saudável aprova projeto de R$ 6,7 milhões para ampliar diagnóstico e cuidado no sistema prisional"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Programa Brasil Saudável aprovou o projeto \"Brasil Saudável: Redes de Cuidado\", voltado à vigilância, prevenção e cuidado integral da população privada de liberdade. A proposta foi decidida na 9ª Reunião Ordinária do Comitê Gestor do Proadi-SUS, com investimento de R$ 6,7 milhões entre janeiro de 2027 e dezembro de 2029."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O foco é tuberculose, hepatites virais, HIV, aids, sífilis e hanseníase. A execução é da Beneficência Portuguesa, com a SVSA/MS, a SAPS e a Secretaria Nacional de Políticas Penais (Senappen)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com cerca de 830 mil pessoas privadas de liberdade e 70% das unidades acima da capacidade, a incidência de tuberculose chega a ser 24 vezes maior que na população geral (14% dos casos novos do país). A hepatite C tem prevalência de 10 a 20 vezes maior."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O projeto usa raio-X digital portátil com inteligência artificial e teleinterconsultas com especialistas, o que evita escoltas. O monitoramento ocorre na entrada, na custódia e na saída, com contrarreferência à Atenção Básica do SUS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A governança reúne MS, MJSP, MDS, Conass e Conasems, alinhada à PNAISP."
+   }
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/brasil-saudavel-aprova-projeto-de-r-6-7-milhoes-para-ampliar-diagnostico-e-cuidado-no-sistema-prisional",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "R$ 6,7 milhões do Proadi-SUS (2027 a 2029). Sem repasse direto aos municípios.",
+   "afetados": "Unidades prisionais priorizadas, equipes de saúde prisional e Atenção Básica que recebe egressos.",
+   "riscos": "Egresso sem vínculo com a Atenção Básica abandona o tratamento.",
+   "acoes": [
+    "Verificar se há unidade prisional priorizada em município atendido.",
+    "Guardar para conhecimento."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-14",
+  "numero": "",
+  "altera": "",
+  "prazo": "",
+  "anexos": [],
+  "imagens": [],
+  "municipios": [],
+  "pontos": [
+   "Auditoria do SUS/BA encerrou 92 auditorias e iniciou 53 (janeiro a novembro).",
+   "Corregedoria fez 86 inspeções educativas, meta era 24.",
+   "Controle Interno fez 20 inspeções, meta 15.",
+   "Plano de Integridade 2027-2028 previsto para janeiro de 2027."
+  ],
+  "id": "sesab-sesab-amplia-acoes-preventivas-controle",
+  "fonte": "sesab",
+  "data": "2026-12-10",
+  "tipo": "Notícia",
+  "orgao": "SESAB",
+  "titulo": "Sesab amplia ações preventivas nas áreas de controle",
+  "tema": "Gestão",
+  "resumo": "No Dia Internacional contra a Corrupção (09/12), a Sesab apresentou resultados de auditoria, corregedoria, controle interno, ouvidoria e integridade em 2026.",
+  "impacto": "Sem município atendido citado. A Auditoria do SUS/BA pode fiscalizar recursos aplicados pelos municípios.",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Sesab amplia ações preventivas nas áreas de controle"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Nesta quarta-feira (9), Dia Internacional contra a Corrupção, a Sesab apresentou resultados das áreas de controle, integridade e escuta do cidadão."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Auditoria do SUS/BA encerrou 92 atividades entre janeiro e novembro de 2026 e iniciou outras 53. Analisou 139 recursos administrativos e fez dez pareceres técnicos a pedido do Ministério Público. Criou o Programa de Gestão e Melhoria da Qualidade (PGMQ), digitalizou o acervo e testa o SGPA com cerca de mil processos. Passou a usar o Sinesp Infoseg por convênio com o Ministério da Justiça."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Corregedoria da Saúde fez 86 inspeções educativas (meta de 24), 25 ações de capacitação para comissões correcionais (meta 16) e 17 para comissões sancionatórias, fiscais e gestores de contratos (meta 10). A Coordenação de Controle Interno fez 20 inspeções (meta 15) e concluiu o Plano de Gestão de Riscos de Contratações Públicas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Ouvidoria SUS/BA encaminhou 100% das denúncias e reclamações e fez 132 atividades de apoio às ouvidorias da rede. A Comissão de Integridade Pública elabora o Plano 2027-2028, com publicação prevista para janeiro de 2027."
+   }
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159669/sesab-amplia-acoes-preventivas-nas-areas-de-controle",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valores informados.",
+   "afetados": "Servidores e unidades da Sesab; municípios sujeitos a auditoria do SUS/BA.",
+   "riscos": "Auditorias podem apontar falhas na aplicação de recursos.",
+   "acoes": [
+    "Manter documentação dos municípios atendidos organizada para auditorias.",
+    "Guardar para conhecimento."
+   ]
+  }
  }
 ]
