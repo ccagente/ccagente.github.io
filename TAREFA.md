@@ -36,6 +36,30 @@ Município atendido citado = impacto "Alto" e o nome vai no campo `municipios`.
 | `cib` | `https://www.ba.gov.br/saude/cib/resolucoes-cib-por-ano/resolucoes-2026-cib` (troque o ano quando virar). Siga a sequência: pegue só resoluções com número maior que `ultimo_numero` da fonte `cib` e atualize esse campo. O PDF está no Google Drive: baixe com `https://drive.usercontent.google.com/download?id=ID&export=download`. |
 | `ig` | Instagram. Leia as issues abertas com label `instagram-post` (cada uma tem um link de post). Sem login, o post abre com `curl -A "facebookexternalhit/1.1"`: `og:title`/`og:description` trazem autor, data e legenda completa; `og:image` traz a imagem. Monte a ficha (fonte `ig`, `numero` = "@perfil", `integra` = legenda em parágrafos). Comente o link da ficha e feche a issue. |
 
+### Como ler o CONASEMS (`legis` e `conasems`)
+
+As páginas do portal carregam por JavaScript. Leia os dados direto da API pública (JSON, sem login):
+
+- Legislação Diária: `https://api-institucional.conasems.org.br/legislacaodiaria/?start=0&rows=10`
+- Notícias: `https://api-institucional.conasems.org.br/noticias/?start=0&rows=15`
+
+A lista vem em `response.docs`: `title`, `slug`, `startDate` e `content` (HTML com as portarias e os links do DOU).
+O link da ficha é o do portal: `https://portal.conasems.org.br/legislacao-diaria/<slug>` ou `https://portal.conasems.org.br/noticias/<slug>`.
+O endereço antigo `institucional.api.conasems.app` foi desativado em dezembro de 2026. Não use.
+
+Se a API não responder, antes de marcar `"falhou"`:
+
+1. Abra a página da edição no portal (`/legislacao-diaria/<slug>`): o HTML dela já traz o texto completo.
+2. Procure o endereço atual da API nos arquivos `/_next/static/chunks/*.js` do portal (busque por `institucional`) e teste os candidatos `conasems.org.br`.
+3. Se achar outro endereço que funcione, use-o e corrija esta seção do `TAREFA.md` no mesmo commit.
+4. Se nada funcionar, escreva em `avisos` o endereço testado e o erro exato (DNS, 403, 502, tempo esgotado).
+
+### Recuperar dias perdidos
+
+Se uma fonte estava `"falhou"` nas coletas anteriores, busque tudo o que ela publicou desde a última leitura boa, não só o de hoje.
+Na `legis`, confira todas as edições desde a última que já tem fichas. Compare por número e link para não duplicar.
+Registre essas fichas com `coletado` = hoje e `data` = data da publicação.
+
 Fonte fora do ar: marque `"falhou"` no status do dia e siga com as outras.
 
 ## Novas fontes
