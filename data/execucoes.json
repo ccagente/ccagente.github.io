@@ -1,7 +1,7 @@
 [
  {
   "data": "2026-12-15",
-  "hora": "09:50",
+  "hora": "10:15",
   "conferidas": 8,
   "status": {
    "legis": "ok",
@@ -13,7 +13,7 @@
    "cib": "sem novidade",
    "ig": "sem novidade"
   },
-  "analise": "A API do CONASEMS voltou a responder e a Legislação Diária de 14/12 (DOU) foi recuperada: 32 portarias. Dois municípios atendidos aparecem em repasses. Serra Preta recebe R$ 600.000,00 na Portaria GM/MS nº 12.727, de parcelas suplementares de custeio da Atenção Primária (R$ 300.000,00 em cada um de dois programas de trabalho do anexo). Itacaré recebe R$ 400.000,00 na Portaria GM/MS nº 12.731, de parcelas suplementares de custeio da Média e Alta Complexidade (R$ 200.000,00 em cada um de dois programas de trabalho do anexo). Os dois atos pedem conferência do pagamento no FNS e plano de execução com prestação de contas no RAG. As demais portarias não citam os outros oito municípios atendidos. Houve ainda habilitações do Agora Tem Especialistas, incrementos temporários e a republicação da Portaria SAES nº 5.173 (OCI), todas sem efeito direto. A CIB-BA segue na Resolução nº 318. A edição de 15/12 da Legislação Diária ainda não saiu no momento da coleta.",
+  "analise": "A API do CONASEMS voltou a responder e a Legislação Diária de 14/12 (DOU) foi recuperada: 32 portarias. Dois municípios atendidos aparecem em repasses. Serra Preta recebe R$ 600.000,00 na Portaria GM/MS nº 12.727, de parcelas suplementares de custeio da Atenção Primária (R$ 300.000,00 em cada um de dois programas de trabalho do anexo). Itacaré recebe R$ 400.000,00 na Portaria GM/MS nº 12.731, de parcelas suplementares de custeio da Média e Alta Complexidade (R$ 200.000,00 em cada um de dois programas de trabalho do anexo). Os dois atos pedem conferência do pagamento no FNS e plano de execução com prestação de contas no RAG. As demais portarias não citam os outros oito municípios atendidos. Houve ainda habilitações do Agora Tem Especialistas, incrementos temporários e a republicação da Portaria SAES nº 5.173 (OCI), todas sem efeito direto. A CIB-BA segue na Resolução nº 318. A edição de 15/12 da Legislação Diária ainda não saiu no momento da coleta. Atualização das 10:15: a Legislação Diária de 15/12 saiu e foi lida (27 atos do Ministério da Saúde). Nenhum dos 10 municípios atendidos aparece nos anexos. Destaques: a Portaria GM/MS nº 12.748 cria a ação Dose Certa no Farmácia Popular (medicamentos manipulados gratuitos para crianças, começando nas capitais, R$ 7,3 milhões por ano a partir de 2027). Seis portarias de emendas e equipamentos (12.742 a 12.747) somam R$ 15.183.827,00, com só uma proposta baiana (Macaúbas, R$ 200.000,00). Houve cinco incorporações no SUS (Portarias SCTIE 78 a 82) e nove consultas públicas da Conitec.",
   "acoes": [
    {
     "texto": "Conferir no FNS o pagamento de R$ 600.000,00 a Serra Preta (Portaria GM/MS nº 12.727, Atenção Primária) e definir a destinação com a gestão municipal.",
@@ -24,7 +24,7 @@
     "nivel": "Alto"
    },
    {
-    "texto": "Ler amanhã a Legislação Diária de 15/12, que ainda não havia sido publicada.",
+    "texto": "Avisar a assistência farmacêutica dos municípios atendidos sobre a ação Dose Certa (Portaria GM/MS nº 12.748): por ora só capitais.",
     "nivel": "Médio"
    },
    {
@@ -33,10 +33,11 @@
    }
   ],
   "avisos": [
-   "Legislação Diária do CONASEMS de 15/12 ainda não publicada na coleta (09:50).",
    "Portarias de 14/12: colunas do anexo mantidas como no DOU; a divisão por finalidade deve ser conferida no PDF.",
    "Nenhuma issue aberta com label nova-fonte ou instagram-post.",
-   "Dias 12 a 14/12 da Legislação Diária foram recuperados nesta coleta (edição de 14/12)."
+   "Dias 12 a 14/12 da Legislação Diária foram recuperados nesta coleta (edição de 14/12).",
+   "Legislação Diária de 15/12 lida às 10:15, após a primeira coleta (09:50). Anexos do DOU conferidos por busca dos 10 municípios e do IBGE.",
+   "Páginas dos atos 12.742 a 12.747 não tiveram o anexo completo copiado na íntegra; conferir no DOU se necessário."
   ]
  },
  {
