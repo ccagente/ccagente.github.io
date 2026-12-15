@@ -1,5 +1,45 @@
 [
  {
+  "data": "2026-12-15",
+  "hora": "09:50",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "A API do CONASEMS voltou a responder e a Legislação Diária de 14/12 (DOU) foi recuperada: 33 portarias. Dois municípios atendidos aparecem em repasses. Serra Preta recebe R$ 600.000,00 na Portaria GM/MS nº 12.727, de parcelas suplementares de custeio da Atenção Primária (o anexo mostra duas parcelas de R$ 300.000,00). Itacaré recebe R$ 400.000,00 na Portaria GM/MS nº 12.731, de parcelas suplementares de custeio da Média e Alta Complexidade (duas parcelas de R$ 200.000,00). Os dois atos pedem conferência do pagamento no FNS e plano de execução com prestação de contas no RAG. As demais portarias não citam os outros oito municípios atendidos. Houve ainda habilitações do Agora Tem Especialistas, incrementos temporários e a republicação da Portaria SAES nº 5.173 (OCI), todas sem efeito direto. A CIB-BA segue na Resolução nº 318. A edição de 15/12 da Legislação Diária ainda não saiu no momento da coleta.",
+  "acoes": [
+   {
+    "texto": "Conferir no FNS o pagamento de R$ 600.000,00 a Serra Preta (Portaria GM/MS nº 12.727, Atenção Primária) e definir a destinação com a gestão municipal.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Conferir no FNS o pagamento de R$ 400.000,00 a Itacaré (Portaria GM/MS nº 12.731, Média e Alta Complexidade) e orientar o uso e a prestação de contas.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ler amanhã a Legislação Diária de 15/12, que ainda não havia sido publicada.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Avaliar o impacto regional do fechamento do Hospital Lopes Rodrigues (Feira de Santana) até 31/01/2027 para a regulação de saúde mental.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Legislação Diária do CONASEMS de 15/12 ainda não publicada na coleta (09:50).",
+   "Portarias de 14/12: colunas do anexo mantidas como no DOU; a divisão por finalidade deve ser conferida no PDF.",
+   "Nenhuma issue aberta com label nova-fonte ou instagram-post.",
+   "Dias 12 a 14/12 da Legislação Diária foram recuperados nesta coleta (edição de 14/12)."
+  ]
+ },
+ {
   "data": "2026-12-14",
   "hora": "10:15",
   "conferidas": 8,
