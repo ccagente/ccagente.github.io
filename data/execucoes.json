@@ -1,5 +1,49 @@
 [
  {
+  "data": "2026-12-16",
+  "hora": "10:05",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "ok",
+   "ig": "sem novidade"
+  },
+  "analise": "Dois municípios atendidos aparecem na CIB-BA. A Resolução CIB nº 327 aprova ad referendum o pedido de Conceição do Coité ao Fundo Nacional de Investimento em Infraestrutura Social (FIIS): proposta nº 36000021810/2025, total de R$ 40.100.000,00, para obras da 2ª e 3ª etapas do hospital (R$ 30.000.000,00) e equipamentos (R$ 10.100.000,00, com contrapartida municipal). A decisão final é do Ministério da Saúde. A Resolução CIB nº 326 dá parecer favorável ao Plano de Ação Regional da Rede de Atenção Psicossocial da Região de Saúde de Serrinha. Recuperadas as resoluções 319 a 330 (a coleta anterior parava na 318); as demais tratam de transporte sanitário, Teto MAC (Santa Maria da Vitória, Gandu, Jitaúna, Mutuípe), FIIS de Feira de Santana (R$ 15.961.890,00) e Rede Vigidesastres, que pede ponto focal municipal. Na Legislação Diária de 16/12 (DOU) nenhum dos 10 municípios atendidos aparece nos anexos. O destaque nacional é a Portaria GM/MS nº 12.741, que institui a Rename 2026 e exige revisão das listas municipais. Há ainda emendas de incremento da APS e obras (nenhuma para os municípios atendidos; Antonio Cardoso, BA, recebe R$ 800.000,00) e 21 portarias da SAES (CEBAS, hospital dia, Agora Tem Especialistas) sem efeito direto. As três retificações de portarias da SCTIE nº 78, 79 e 80 não geraram ficha.",
+  "acoes": [
+   {
+    "texto": "Conceição do Coité: confirmar com a SMS o andamento da proposta FIIS nº 36000021810/2025 (R$ 40,1 milhões), a contrapartida e o custeio do hospital.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Serrinha: obter o Plano de Ação Regional da RAPS aprovado na CIB (Res. 326) e ver quais serviços e metas atingem o município e a região.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Comparar a REMUME dos municípios atendidos com a Rename 2026 (Portaria GM/MS nº 12.741) e ajustar as compras de 2027.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Indicar o ponto focal municipal da Rede Vigidesastres (Res. CIB nº 323).",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Usar a Res. CIB nº 324 (FIIS de Feira de Santana) como modelo de itens aceitos para propostas FIIS dos municípios atendidos.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Recuperadas as resoluções CIB nº 319 a 330 (data das resoluções de 02 a 14/12/2026); a fonte tinha ficado em 318.",
+   "Sem issues abertas com labels nova-fonte ou instagram-post.",
+   "Retificações da SCTIE nº 78, 79 e 80 e a republicação da Portaria SAES nº 5.173 não geraram ficha nova (a 5.173 já existe).",
+   "Sem acesso à API do FNS e do COSEMS-BA com novidades: páginas lidas, sem posts novos."
+  ]
+ },
+ {
   "data": "2026-12-15",
   "hora": "10:15",
   "conferidas": 8,
