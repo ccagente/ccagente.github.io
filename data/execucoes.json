@@ -1,5 +1,51 @@
 [
  {
+  "data": "2026-12-17",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "sem novidade",
+   "cosemsba": "ok",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "O destaque do dia é o aviso do FNS que prorroga o cronograma das emendas individuais e coletivas de 2026: envio da proposta e do plano de trabalho até 19/12 (sábado), análise e ajustes até 23/12 e decisão final até 28/12. O valor por município não foi informado. Prazo curto para os 10 municípios atendidos que tenham emenda de saúde a receber. Na Legislação Diária de 17/12 (DOU, 23 atos conferidos nos PDFs) nenhum município atendido aparece nos anexos. Na Bahia aparecem só Itaguaçu da Bahia (R$ 1.000.000,00, emenda de custeio da Atenção Especializada, Portaria GM/MS nº 12.772) e dois serviços de Salvador (APAE e HUPES) habilitados em aconselhamento genético (Portaria SAES/MS nº 5.527). O restante são renovações de UPA de outros estados, repasses de emendas fora da Bahia e habilitações do Agora Tem Especialistas, sem efeito direto. Na SESAB, a notícia do El Niño cita 80 municípios baianos prioritários, mas não traz a lista. Não saiu resolução CIB nova (última segue a nº 330) nem post novo no Instagram; as issues abertas estão zeradas.",
+  "acoes": [
+   {
+    "texto": "Até 19/12: perguntar a cada município atendido se há emenda de saúde de 2026 sem proposta e plano de trabalho enviados ao Ministério da Saúde (InvestSUS) e cobrar o envio.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Acompanhar análise e ajustes (até 23/12) e a decisão final (até 28/12) das propostas de emenda dos municípios atendidos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Pedir à Suvisa/SESAB a lista dos 80 municípios prioritários do plano El Niño 2026/2027 e conferir se algum município atendido está nela.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Testar o TabNetBD, nova plataforma de dados do SUS, com os dados dos municípios atendidos e avisar as equipes de planejamento.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Pedir ao COSEMS-BA a lista dos 110 municípios premiados no Prêmio Santa Dulce dos Pobres e ver se algum município atendido consta.",
+    "nivel": "Baixo"
+   },
+   {
+    "texto": "Conferir quantas vagas do Mais Médicos cada município atendido ocupa e se há vaga aberta.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Conasems: a última notícia (14/12) já estava coletada.",
+   "Instagram: nenhuma issue instagram-post ou nova-fonte aberta."
+  ]
+ },
+ {
   "data": "2026-12-16",
   "hora": "10:05",
   "conferidas": 8,
