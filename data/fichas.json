@@ -24928,5 +24928,1787 @@
     "Apenas para conhecimento."
    ]
   }
+ },
+ {
+  "id": "ms-painel-infraestrutura-saneamento-saude-indigena",
+  "fonte": "ms",
+  "data": "2026-12-18",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Ministério da Saúde disponibiliza painel de infraestrutura e saneamento em saúde indígena",
+  "tema": "Sistemas de informação",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Ministério da Saúde colocou no ar, na Sala de Apoio à Gestão Estratégica (Sage), o Painel de Infraestrutura e Saneamento em Saúde Indígena. Ele reúne dados e indicadores dos territórios indígenas.",
+  "pontos": [
+   "Painel está na Sage, em dezembro de 2026.",
+   "Serve para planejar e decidir com base em dados."
+  ],
+  "impacto": "Sem efeito direto nos municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde disponibilizou, neste mês de dezembro, o Painel de Infraestrutura e Saneamento em Saúde Indígena, na Sala de Apoio à Gestão Estratégica (Sage). A ferramenta reúne dados e indicadores que permitem acompanhar as ações desenvolvidas nos territórios indígenas, subsidiar o planejamento e fortalecer a tomada de decisões baseada em evidências."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“A transformação digital do SUS deve contribuir para a redução das desigualdades e a promoção da equidade em saúde. Ao ampliar o acesso a informações estratégicas sobre infraestrutura e saneamento nos territórios indígenas, fortalecemos a capacidade de planejamento e tomada de decisão dos gestores, respeitando as especificidades culturais e territoriais dos povos indígenas e contribuindo para a melhoria de suas condições de saúde e qualidade de vida”, destaca a secretária de Informação e Saúde Digital, Maria Aparecida Cina da Silva."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A garantia de condições adequadas de infraestrutura e saneamento nos territórios indígenas é fundamental para a promoção da saúde, a prevenção de doenças e a melhoria da qualidade de vida dos povos indígenas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Garantir água de qualidade, saneamento adequado e estruturas de saúde apropriadas também é cuidar da vida e prevenir doenças. Esse painel representa um importante instrumento de apoio à gestão, pois reúne informações estratégicas que permitem aprimorar o monitoramento das condições de infraestrutura e saneamento, além de qualificar o planejamento das ações. Com dados mais organizados e acessíveis, fortalecemos nossa capacidade de identificar prioridades e orientar políticas públicas que considerem as especificidades de cada território”, pontuou a secretária de Saúde Indígena, Lucinha Tremembé."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre os indicadores disponibilizados pela ferramenta, estão informações relacionadas ao monitoramento da qualidade da água, ao levantamento das necessidades territoriais dos Distritos Sanitários Especiais Indígenas (Dsei) e à elaboração de projetos arquitetônicos culturalmente adequados às especificidades dos povos indígenas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A iniciativa foi desenvolvida pelo Departamento de Monitoramento, Avaliação e Disseminação de Informações Estratégicas em Saúde (Demas), da Secretaria de Informação e Saúde Digital (Seidigi), em articulação com as áreas técnicas da Secretaria de Saúde Indígena (Sesai)."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Transparência e gestão baseada em evidências"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A disponibilização das informações em um ambiente integrado de visualização representa um avanço na qualificação da gestão da informação em saúde indígena, facilitando o acesso aos dados e ampliando sua utilização nos processos de planejamento, monitoramento e avaliação das políticas públicas de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A ferramenta também contribui para fortalecer a transparência das ações governamentais, oferecendo aos gestores e profissionais envolvidos na política de saúde indígena subsídios para avaliar necessidades, acompanhar avanços e orientar estratégias de atuação nos territórios."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Acesse o Painel de Infraestrutura e Saneamento em Saúde Indígena"
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-disponibiliza-painel-de-infraestrutura-e-saneamento-em-saude-indigena",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Gestores e equipes de saúde indígena (DSEI).",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "ms-censo-nacional-equipamentos-oncologicos-mamografia",
+  "fonte": "ms",
+  "data": "2026-12-18",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Ministério da Saúde lança censo nacional de equipamentos oncológicos, começando pela mamografia",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "2027-01-16",
+  "resumo": "O Ministério da Saúde lançou o Censo Nacional de Equipamentos Oncológicos do SUS. A primeira etapa cobre mamografia e toda a linha de cuidado do câncer de mama. Gestores municipais e estabelecimentos devem responder até 16/01/2027.",
+  "pontos": [
+   "Três questionários: gestores estaduais, gestores municipais (mesmo sem mamógrafo) e estabelecimentos com mamógrafo para o SUS.",
+   "Preenchimento eletrônico, com cadastro e perfil do respondente.",
+   "Prazo: 16 de janeiro de 2027.",
+   "Dados vão orientar investimentos, inclusive no Novo PAC."
+  ],
+  "impacto": "Os 10 municípios atendidos precisam responder ao questionário de gestor municipal, mesmo sem mamógrafo próprio.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde lançou o Censo Nacional de Equipamentos Oncológicos do Sistema Único de Saúde (SUS). Nesta primeira etapa, o levantamento terá como foco a mamografia e toda a linha de cuidado do câncer de mama, do rastreamento e da investigação diagnóstica ao tratamento e à continuidade do cuidado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O objetivo é conhecer, com maior precisão, a infraestrutura, a capacidade instalada e operacional, a oferta assistencial, a demanda e a organização dos serviços oncológicos no país. A mamografia abre uma série de levantamentos que, nos próximos meses, serão ampliados para outras tecnologias, equipamentos e serviços da atenção ao câncer."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "\"Conhecer a realidade dos serviços é o primeiro passo para planejar melhor, investir onde há maior necessidade e reduzir desigualdades no acesso ao diagnóstico e ao tratamento do câncer de mama. A participação dos gestores e dos estabelecimentos será fundamental para que o censo retrate com precisão a rede do SUS em todo o país\", afirma o secretário de Atenção Especializada à Saúde, Mozart Sales."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Quem deve responder"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O censo é formado por três instrumentos de coleta, conforme o perfil do respondente:"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Gestores estaduais de saúde, especialmente das áreas de atenção oncológica, planejamento, regulação e organização das redes;"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Gestores municipais de saúde, inclusive de municípios que não possuem mamógrafos, responsáveis por organizar o acesso da população aos serviços de referência;"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Gestores e responsáveis técnicos de estabelecimentos que ofertam mamografia ou possuem mamógrafos destinados ao SUS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Devem participar hospitais, clínicas, policlínicas, centros de diagnóstico por imagem e serviços ambulatoriais especializados (públicos, filantrópicos ou privados prestadores do SUS), independentemente da natureza jurídica, da modalidade de gestão ou da habilitação em oncologia. Também devem responder os serviços com equipamentos temporariamente inoperantes."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "O que será levantado"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os questionários reúnem informações sobre quantidade, características e condições de funcionamento dos mamógrafos; capacidade produtiva e oferta de exames; equipes e carga horária dos profissionais; custos, financiamento e manutenção; distribuição territorial dos serviços e vazios assistenciais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Também serão mapeados a organização do rastreamento e da investigação diagnóstica, filas e tempos de espera para exames, consultas, biópsias e tratamentos, absenteísmo e busca ativa, emissão de laudos e comunicação de resultados alterados."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O levantamento ainda contempla a oferta de ultrassonografia mamária, biópsias e mamotomia, as estratégias de navegação das pessoas com suspeita ou diagnóstico de câncer e os fluxos de referência e regulação entre os pontos da rede."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Por que o censo importa"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As respostas complementarão os dados dos sistemas nacionais de informação em saúde. Saber que um equipamento está cadastrado, por exemplo, não basta para compreender se ele funciona, quantos exames realiza, se há profissionais disponíveis ou quais barreiras a população enfrenta para concluir a investigação diagnóstica."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com esse diagnóstico, o Ministério da Saúde poderá qualificar o planejamento das políticas públicas, orientar investimentos e a expansão e modernização do parque tecnológico do SUS, inclusive no âmbito do Novo PAC, enfrentar desigualdades regionais e organizar a Rede de Prevenção e Controle do Câncer (RPCC), em consonância com a Política Nacional de Prevenção e Controle do Câncer."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A expectativa é identificar oportunidades para ampliar a oferta a partir da estrutura existente, reduzir barreiras de acesso e fortalecer o diagnóstico oportuno e a continuidade do cuidado."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Como participar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O preenchimento é eletrônico, mediante cadastro e identificação do perfil do respondente. Diante da diversidade das informações solicitadas, recomenda-se envolver diferentes profissionais e áreas técnicas na elaboração das respostas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O prazo termina em 16 de janeiro de 2027."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Acesse o Censo Nacional de Equipamentos Oncológicos"
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-lanca-censo-para-mapear-a-mamografia-e-a-linha-de-cuidado-do-cancer-de-mama-no-sus",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem valor informado. As respostas vão orientar investimentos e a expansão do parque tecnológico (inclusive Novo PAC).",
+   "afetados": "Gestores municipais de saúde e serviços que ofertam mamografia para o SUS.",
+   "riscos": "Não responder pode deixar o município fora do planejamento de equipamentos.",
+   "acoes": [
+    "Avisar os 10 municípios atendidos sobre o censo e o prazo de 16/01/2027.",
+    "Ver quais têm mamógrafo ou serviço prestador e quem responde por eles."
+   ]
+  }
+ },
+ {
+  "id": "ms-malaria-menor-numero-casos-48-anos",
+  "fonte": "ms",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Redução dos casos de malária aproxima Brasil da meta de eliminação",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Brasil deve fechar 2026 com o menor número de casos de malária em 48 anos. Até 8/12 foram cerca de 95,6 mil casos. A meta é eliminar a doença até 2035.",
+  "pontos": [
+   "2025: cerca de 118 mil casos (queda de 15%).",
+   "2026 até 8/12: cerca de 95,6 mil casos.",
+   "Reunião Nacional de Malária em Brasília, 17 e 18/12."
+  ],
+  "impacto": "Sem efeito direto nos municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Brasil deve encerrar 2026 com o menor número de casos de malária dos últimos 48 anos. O resultado reflete o esforço para ampliar a prevenção, o diagnóstico, o tratamento e as ações de controle e eliminação da doença nos territórios. Os resultados dos últimos quatro anos, a avaliação do Projeto Apoiadores e os desafios para eliminar a malária até 2035 foram os principais temas da Reunião Nacional de Malária, realizada em Brasília nos dias 17 e 18 de dezembro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Durante o encontro, foram apresentados os resultados das estratégias implementadas entre 2023 e 2026, com destaque para a redução dos casos, das hospitalizações e dos óbitos. Em 2025, o país registrou aproximadamente 118 mil casos, uma queda de 15% em relação ao ano anterior e o menor número dos últimos 47 anos. A tendência de redução continuou em 2026. Até 8 de dezembro, foram contabilizados cerca de 95,6 mil casos, indicando a possibilidade de o Brasil fechar o ano abaixo de 100 mil notificações."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os resultados são fruto de um conjunto de iniciativas do Programa Nacional de Prevenção, Controle e Eliminação da Malária (PNCEM), desenvolvido em parceria com estados e municípios. Entre as principais ações estão a ampliação do acesso aos testes rápidos, a implementação da tafenoquina para adultos e da formulação pediátrica, o fortalecimento do diagnóstico oportuno, a busca ativa direcionada de casos e a qualificação dos profissionais de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para o diretor do Departamento de Doenças Transmissíveis do Ministro da Saúde, Francisco Edilson, os resultados demonstram a importância da atuação conjunta e da continuidade das estratégias, especialmente nas regiões mais afetadas. Ele ressaltou que, apesar dos avanços, é preciso manter a atenção e evitar interrupções no trabalho realizado. “Os resultados mostram um avanço importante na redução dos casos, mas não podemos baixar a guarda. A interrupção das ações pode favorecer o retorno da transmissão e comprometer todo o trabalho realizado até aqui”, alertou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A presença das equipes nacionais nos territórios, o diálogo com estados e municípios e o trabalho dos apoiadores também tiveram papel importante na redução da transmissão. Entre os resultados apresentados estão os avanços em áreas historicamente afetadas pela doença, como o Alto Rio Negro e o Distrito Sanitário Especial Indígena (DSEI) Yanomami. Os dados também apontam uma redução de 34% dos casos entre a população indígena no período de 2023 a 2026, além de uma queda expressiva nos óbitos desse grupo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Nesse cenário, a parceria entre a Secretaria de Vigilância em Saúde e Ambiente (SVSA) com a Secretaria de Saúde Indígena (Sesai) foi apontada como fundamental para ampliar a vigilância e melhorar a resposta à doença nas comunidades. A articulação envolve o planejamento das atividades, a disponibilidade de medicamentos e insumos, a qualificação permanente dos profissionais e o aprimoramento do diagnóstico, respeitando as particularidades culturais e administrativas dos Distritos Sanitários Especiais Indígenas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A cooperação com a Organização Pan-Americana da Saúde (Opas) também contribuiu para o desenvolvimento das estratégias nacionais, principalmente no apoio às ações em áreas de fronteira e na identificação de desafios para interromper a transmissão do Plasmodium falciparum, espécie associada às formas mais graves da doença. A integração entre instituições e a cooperação entre as três esferas de gestão foram destacadas como essenciais para sustentar os resultados."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Projeto Apoiadores e desafios para a eliminação"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Outro destaque da reunião foi a avaliação do Projeto Apoiadores, que reúne profissionais com atuação direta nos territórios. Eles auxiliam estados e municípios na organização das ações, no acompanhamento dos indicadores e na articulação entre as equipes locais e a coordenação nacional. A iniciativa permite aproximar as estratégias das necessidades de cada região e contribuir para respostas mais rápidas e adequadas aos diferentes cenários de transmissão."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ao apresentar o balanço do programa, o coordenador-geral de Eliminação da Malária do Ministério da Saúde, Alexander Vargas, destacou que os cerca de 95,6 mil casos registrados até 8 de dezembro indicam que o país está próximo de alcançar a meta estabelecida para 2026. Ele também ressaltou os resultados da ampliação do acesso ao diagnóstico, da implementação da tafenoquina e da busca ativa direcionada de casos. “O balanço do programa é positivo. Temos pontos que ainda precisam melhorar, mas o Brasil está avançando”, avaliou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Apesar dos resultados, a eliminação da malária exige atenção permanente aos fatores que favorecem a transmissão. A ocorrência de casos em áreas de garimpo, especialmente nas proximidades de territórios indígenas, as dificuldades de acesso a comunidades remotas, a mobilidade das populações e os efeitos das mudanças climáticas estão entre os desafios identificados. Também foram discutidas medidas para garantir recursos, melhorar a previsibilidade do abastecimento de medicamentos e insumos e assegurar a continuidade das ações diante de mudanças nas gestões estaduais e municipais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A reunião também discutiu o fortalecimento do controle vetorial, a integração das salas de situação e a atualização do Plano Nacional de Eliminação da Malária, com definição de metas e priorização das áreas onde a transmissão persiste. Entre as prioridades estão o combate ao Plasmodium falciparum, parasito responsável pelas formas mais graves da doença, e a prevenção de óbitos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para os próximos anos, o desafio é manter os resultados alcançados e ampliar a resposta à malária nos territórios onde a transmissão persiste. A redução dos casos demonstra os resultados das ações implementadas, mas o alcance da eliminação da malária até 2035 depende da continuidade das estratégias de controle, da atuação integrada entre os gestores e do monitoramento constante da transmissão. “Temos muito trabalho pela frente. Precisamos continuar com a vigilância, fortalecer as ações e não esmorecer, porque, se deixarmos de atuar, os casos podem aumentar”, concluiu Alexander."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/b0f81fe43f5e.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/reducao-dos-casos-de-malaria-aproxima-brasil-da-meta-de-eliminacao",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Vigilância em saúde, principalmente na Amazônia.",
+   "riscos": "Nenhum risco direto para a Bahia.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "ms-vacina-vsr-gestantes-2-milhoes",
+  "fonte": "ms",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Em um ano, SUS vacina mais de 2 milhões de gestantes contra o vírus sincicial respiratório (VSR)",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Em um ano de vacina contra o VSR no SUS, mais de 2,1 milhões de doses foram aplicadas em gestantes. Casos graves em bebês caíram 44,2% e os óbitos, 38,6%.",
+  "pontos": [
+   "Estratégia começou em dezembro de 2025.",
+   "Quase 4 milhões de doses distribuídas aos estados.",
+   "Cerca de 10,7 mil casos graves evitados em menores de 6 meses."
+  ],
+  "impacto": "Os municípios aplicam a vacina nas gestantes; vale conferir a cobertura local.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Em um ano de oferta da vacina contra o vírus sincicial respiratório (VSR) no Sistema Único de Saúde (SUS), mais de 2,1 milhões de doses foram aplicadas em gestantes em todo o país. A estratégia, iniciada em dezembro de 2025 pelo Ministério da Saúde, tem como objetivo proteger os bebês nos primeiros seis meses de vida contra as formas graves da infecção pelo vírus, principal causador da bronquiolite em crianças."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre 2025 e 2026, o Brasil registrou uma redução de 44,2% nos casos graves e de 38,6% nos óbitos associados ao VSR entre bebês menores de seis meses, na contramão da tendência de aumento anual observada nos últimos anos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Desde o início da estratégia, o Ministério da Saúde distribuiu quase 4 milhões de doses do imunizante aos estados e ao Distrito Federal, das quais 2,8 milhões foram enviadas somente em 2026. Do total de doses aplicadas desde a introdução da vacina no SUS, 1,8 milhão foi registrado neste ano."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde estima que cerca de 10,7 mil casos graves associados ao VSR tenham sido potencialmente evitados entre crianças menores de seis meses em 2026, o que representa uma redução estimada de 47,7% em relação ao número de casos esperados para o período. O resultado é compatível com o impacto combinado da vacinação materna e da oferta do anticorpo monoclonal nirsevimabe a crianças em situação de maior vulnerabilidade."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A vacina é indicada para gestantes a partir da 28ª semana de gestação, em dose única a cada gravidez. A imunização estimula a produção de anticorpos pela mãe, que são transferidos ao bebê pela placenta, conferindo proteção desde o nascimento, período de maior vulnerabilidade às complicações respiratórias associadas ao VSR."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Cenário"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Até a Semana Epidemiológica (SE) 47 de 2026, o Brasil registrou 11.766 casos de síndrome respiratória aguda grave (SRAG) por VSR em crianças menores de seis meses, uma redução de 44,2% em relação ao mesmo período de 2025, quando foram contabilizados 21.068 casos. Na mesma faixa etária, o número de óbitos passou de 184, em 2025, para 113, em 2026, uma queda de 38,6%."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre crianças de até quatro anos, o país registrou 31.560 casos e 211 óbitos por SRAG associada ao VSR em 2026, reduções de 19,3% e 29,6%, respectivamente, em relação ao mesmo período de 2025, quando foram contabilizados 39.138 casos e 300 óbitos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com a proteção dos bebês menores de seis meses, a participação dessa faixa etária no total de casos graves associados ao VSR entre crianças de até quatro anos também diminuiu, passando de 54,6%, em 2025, para 36,5%, em 2026."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Mais proteção"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Como estratégia complementar à vacinação materna, o Ministério da Saúde disponibiliza no SUS o nirsevimabe, anticorpo monoclonal que confere proteção imediata contra o VSR. O medicamento é destinado a bebês prematuros, nascidos com idade gestacional de até 36 semanas e seis dias, e a crianças de até 23 meses com comorbidades específicas, entre elas cardiopatias congênitas e doenças pulmonares crônicas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Aplicado em dose única, o medicamento oferece proteção por até seis meses e está disponível prioritariamente em maternidades e na Rede de Imunobiológicos para Pessoas com Situações Especiais (CRIE)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Diferentemente das vacinas, que estimulam a produção de anticorpos pelo organismo, o nirsevimabe fornece anticorpos prontos para combater o vírus."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde reforça a importância da vacinação durante o pré-natal e orienta as gestantes a procurarem uma unidade de saúde para receber gratuitamente o imunizante pelo SUS."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/9b2939f20ff3.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/em-um-ano-sus-vacina-mais-de-2-milhoes-de-gestantes-contra-o-virus-sincicial-respiratorio-vsr",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Salas de vacina e pré-natal dos municípios.",
+   "riscos": "Cobertura baixa deixa bebês sem proteção.",
+   "acoes": [
+    "Conferir a cobertura de VSR em gestantes nos 10 municípios atendidos."
+   ]
+  }
+ },
+ {
+  "id": "ms-cit-e-sus-af-autoriza-onco-estrategia-lilas",
+  "fonte": "ms",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "CIT pactua e-SUS Assistência Farmacêutica, Autoriza Onco, Estratégia Lilás e modelo de dados do SAMU",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "A CIT, reunida em 16/12, pactuou ferramentas digitais para medicamentos do câncer (e-SUS AF e Autoriza Onco), a Estratégia Lilás e o modelo de dados do SAMU 192. Também pactuou 45 medicamentos já ofertados no SUS.",
+  "pontos": [
+   "e-SUS AF e Autoriza Onco: começam por pilotos em 26 cidades.",
+   "Estratégia Lilás (Rede Alyne): R$ 36 mil por mês por serviço habilitado de referência 24 horas e R$ 30 milhões por ano para educação permanente nos estados e no DF.",
+   "Modelo de Informação do Atendimento Pré-Hospitalar Móvel: mais de 130 campos para as 193 centrais do SAMU.",
+   "100% dos municípios enviaram o Relatório Anual de Gestão."
+  ],
+  "impacto": "Nenhum município atendido é citado. A Estratégia Lilás entra nos Planos de Ação Regionais da Rede Alyne e pode gerar custeio.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Sistema Único de Saúde (SUS) vai iniciar o uso de novas ferramentas digitais para modernizar o acompanhamento e a entrega de medicamentos contra o câncer. O avanço será viabilizado pelas plataformas e-SUS Assistência Farmacêutica (e-SUS AF) e Autoriza Onco. A medida foi pactuada pelos integrantes da Comissão Intergestores Tripartite (CIT) na última quinta-feira (16/12), em Brasília."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A iniciativa, destacou o secretário-executivo do Ministério da Saúde, Adriano Massuda, integra o conjunto de ações priorizadas pelo Governo do Brasil para avançar na gestão do SUS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Nos últimos quatro anos, o governo do presidente Lula recolocou a saúde na agenda de desenvolvimento do país, reconhecendo-a como investimento, e recuperou o protagonismo da gestão interfederativa do SUS. As pactuações realizadas na CIT refletem o compromisso da União, dos estados e dos municípios com a construção coletiva de políticas públicas e a melhoria da saúde da população brasileira”, afirmou."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O e-SUS AF atenderá a gestão da assistência farmacêutica, com acompanhamento das etapas do processo, desde a prescrição médica até o controle de estoques, a entrega dos remédios e os registros clínicos, garantindo mais precisão no planejamento e na distribuição. A ação é coordenada pela Secretaria de Ciência, Tecnologia e Inovação em Saúde (SCTIE/MS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Já o Autoriza Onco será dedicado a organizar, padronizar e monitorar os pedidos de autorização prévia dos tratamentos. A ferramenta aumentará a transparência e a agilidade nas tramitações administrativas. A implementação será feita em etapas, a partir de serviços-piloto realizados em unidades hospitalares em 26 cidades pelo país."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A reunião também foi marcada pela pactuação de 45 medicamentos já ofertados no SUS para tratamento de doenças como coqueluche, sífilis, leishmaniose e câncer de colo do útero, entre outras."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Cuidado e acolhimento para meninas e mulheres em situação de violência"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Secretaria de Atenção Especializada à Saúde (Saes) apresentou a Estratégia Lilás, por meio de Thatiane Torres, coordenadora da Rede Alyne, e a proposta foi pactuada. A estratégia organiza a rede de atenção para garantir acolhimento sigiloso, escuta qualificada, avaliação de risco, cuidado integral e encaminhamento seguro de mulheres e meninas em situação de violência, evitando revitimização e peregrinação entre serviços. A rede será estruturada em três categorias, conforme a capacidade assistencial: acolhimento e articulação com a proteção social; atendimento clínico, exames, profilaxias e contracepção de emergência; e serviço especializado de referência, com funcionamento 24 horas, coleta e preservação de vestígios e acesso aos procedimentos previstos em lei. A implantação será incorporada aos Planos de Ação Regionais da Rede Alyne, com custeio mensal de R$ 36 mil para cada serviço habilitado na terceira categoria e R$ 30 milhões anuais para educação permanente nos estados e no Distrito Federal."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Também foi pactuada a minuta de portaria que institui o Modelo de Informação do Atendimento Pré-Hospitalar Móvel (MI-APHM), apresentada por Felipe Augusto Reque, coordenador-geral de Urgência do Departamento de Atenção Hospitalar, Domiciliar e de Urgência da Saes. O modelo padroniza mais de 130 campos de registro das Centrais de Regulação das Urgências e do SAMU 192, abrangendo o chamado, a regulação médica, o acionamento, o atendimento no local, o transporte e o desfecho. A medida busca superar a heterogeneidade dos registros das 193 centrais, responsáveis por cerca de 29 milhões de atendimentos por ano, e produzir dados consistentes para monitorar tempos de resposta, qualificar a assistência e orientar a gestão. Como próximos passos, foram previstas uma cartilha de apoio às centrais e a elaboração de relatórios e indicadores para gestores regionais e estaduais."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Relatórios de gestão"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Durante a reunião, o Ministério da Saúde celebrou o recebimento dos Relatórios Anuais de Gestão de 100% dos municípios brasileiros, uma marca que não era alcançada há 12 anos. Na ocasião, o diretor do Departamento de Gestão Interfederativa e Participativa da Secretaria Executiva (DGIP/SE), André Bonifácio, entregou à secretária de Saúde do Ceará e presidente do Conselho Nacional de Secretários de Saúde (Conass), Tânia Mara Coelho, um certificado de reconhecimento pelo compromisso com a transparência e a qualidade da gestão pública."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Guia de Vigilância"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre os comunicados finais da reunião da CIT, o secretário de Vigilância em Saúde e Ambiente do Ministério da Saúde, Fabiano Pimenta, anunciou a publicação da 7ª edição do Guia de Vigilância em Saúde (GVS). Editado pela Secretaria, o documento foi atualizado para contemplar os desafios atuais e as estratégias de vigilância, prevenção, controle de doenças e agravos de importância para a saúde pública."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“O documento não era atualizado havia cinco anos, período em que muitos desafios e questões importantes surgiram no cenário da saúde pública brasileira. Esta edição contempla temas atuais e estratégicos, como a vigilância de emergências em saúde pública, mpox, doença falciforme, mudanças climáticas e vigilância das doenças crônicas não transmissíveis. Sua elaboração envolveu diversas oficinas e discussões. O Brasil passa a contar com um guia contemporâneo, atualizado e alinhado às necessidades da vigilância em saúde\", declarou Pimenta."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/f0c613f149d9.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-vai-implementar-nova-estrutura-digital-para-qualificar-a-assistencia-farmaceutica-em-oncologia",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Estratégia Lilás: R$ 36 mil por mês por serviço de referência 24 horas habilitado.",
+   "afetados": "Gestores estaduais e municipais, SAMU, serviços de violência sexual.",
+   "riscos": "Regras ainda vão ser publicadas em portaria.",
+   "acoes": [
+    "Acompanhar a portaria da Estratégia Lilás e dos Planos de Ação Regionais da Rede Alyne na Bahia."
+   ]
+  }
+ },
+ {
+  "id": "ms-medula-ossea-1-5-bilhao-2023-2026",
+  "fonte": "ms",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "SUS destina mais de R$ 1,5 bilhão a transplantes de medula óssea e amplia rede",
+  "tema": "Financiamento",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Entre 2023 e julho de 2026, o SUS destinou mais de R$ 1,5 bilhão ao custeio dos transplantes de medula óssea. Os transplantes subiram 18% entre 2022 e 2025, de 2.385 para 3.993 por ano.",
+  "pontos": [
+   "Semana de Mobilização Nacional para Doação de Medula: 14 a 21/12.",
+   "Novas habilitações em 18 unidades da federação."
+  ],
+  "impacto": "Sem efeito direto nos municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Encontrar um doador compatível é uma etapa decisiva para muitos pacientes que precisam de um transplante de medula óssea. De 14 a 21 de dezembro, a Semana de Mobilização Nacional para Doação de Medula Óssea incentiva o cadastro de novos voluntários para ampliar as chances de tratamento desses pacientes. No Brasil, que conta com o terceiro maior registro de doadores voluntários do mundo, o número de transplantes de medula óssea realizados pelo Sistema Único de Saúde (SUS) cresceu 18% entre 2022 e 2025, passando de 2.385 para 3.993 procedimentos anuais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A assistência a esses pacientes envolve uma série de cuidados que vão além da realização do transplante. Entre 2023 e julho de 2026, o SUS destinou mais de R$ 1,5 bilhão ao custeio dos transplantes e dos procedimentos relacionados ao tratamento, desde os exames de compatibilidade até o acompanhamento após o transplante."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Além de garantir o financiamento do tratamento, o Ministério da Saúde fortaleceu a rede transplantadora com novas habilitações de serviços em 18 unidades federativas, incentivos financeiros, qualificação de equipes de saúde e incorporação de medicamentos e exames que contribuem para a segurança do procedimento e a recuperação dos pacientes. O número de estabelecimentos que realizam transplantes pelo SUS cresceu 20,8%, passando de 53, em 2022, para 64, entre janeiro e julho de 2026. Neste ano, já foram realizados 2.558 transplantes de medula óssea."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Ampliação da rede de transplantes"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Brasil conta atualmente com 152 estabelecimentos de saúde autorizados pelo Ministério da Saúde para realizar transplantes de medula óssea. A rede reúne serviços habilitados para transplantes autólogos, quando são utilizadas células do próprio paciente, e alogênicos, quando as células são provenientes de um doador, que pode ser ou não um familiar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Neste ano, o Ministério da Saúde autorizou uma nova modalidade de habilitação de serviços para a realização de transplantes de medula óssea com doadores familiares parcialmente compatíveis, como pais, filhos e irmãos. Conhecido como transplante haploidêntico, o procedimento já era realizado no país e representa uma alternativa de tratamento para pacientes que não encontram um doador totalmente compatível. Atualmente, nove serviços já contam com essa habilitação específica."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O fortalecimento da rede também inclui incentivos financeiros para a qualificação da assistência. Em 2023, o Ministério da Saúde instituiu um incremento de 40% a 80% sobre os valores da Tabela SUS, ao qual podem ter acesso os serviços que realizam transplantes com doadores não aparentados e atendem aos critérios de habilitação ao incentivo."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre 2024 e 2025, o Ministério da Saúde incorporou ao SUS três medicamentos que contribuem para a segurança do tratamento e a recuperação dos pacientes: maribavir, ganciclovir intravenoso e valganciclovir oral, destinados à prevenção e ao tratamento de infecções por citomegalovírus, que podem provocar complicações após o transplante."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em setembro de 2025, o teste de quimerismo também foi incluído na Tabela SUS. O exame permite avaliar a eficácia do transplante e identificar precocemente sinais de rejeição ou de retorno da doença, possibilitando intervenções mais rápidas pela equipe de saúde."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Qualificação da assistência"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre 2024 e 2026, 11 centros transplantadores de nove unidades federativas foram contemplados pelo projeto Mais TMO Brasil, executado pela Beneficência Portuguesa de São Paulo, no âmbito do Programa de Apoio ao Desenvolvimento Institucional do SUS (Proadi-SUS). A iniciativa contempla a capacitação de equipes multiprofissionais e o aprimoramento de protocolos clínicos e assistenciais, desde a avaliação da indicação do transplante até o acompanhamento dos pacientes após o procedimento."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Mobilização para salvar vidas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para os pacientes que precisam de um transplante alogênico e não encontram um doador compatível na família, o Registro Brasileiro de Doadores Voluntários de Medula Óssea (REDOME) desempenha um papel fundamental. Com mais de 6,1 milhões de voluntários inscritos, o registro já viabilizou cerca de 6,5 mil transplantes com doadores não aparentados para pacientes brasileiros."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Somente em 2025, mais de 148 mil novos voluntários foram cadastrados, um crescimento de 7,1% em relação ao ano anterior. Em 2026, até setembro, foram cadastrados mais de 101 mil novos doadores. Neste ano, no mesmo período, 1.978 pacientes foram inscritos para a busca de doadores não aparentados."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A busca por doadores é realizada de forma contínua para todos os pacientes inscritos no REDOME, uma vez que o encontro de um doador depende da compatibilidade genética, e não da ordem de inscrição. Por isso, ampliar a diversidade do cadastro é tão importante quanto aumentar o número de voluntários. Quanto mais representativo da diversidade da população brasileira for o registro, maiores serão as chances de encontrar doadores compatíveis."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A solidariedade dos doadores brasileiros também beneficia pacientes de outros países. Em 2025, o REDOME viabilizou o envio de 119 produtos celulares ao exterior para a realização de transplantes. Em 2026, até setembro, foram enviados outros 93."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Quem pode doar?"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Qualquer pessoa que:"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Tenha 18 a 35 anos;"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Esteja em bom estado de saúde;"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Não tenha histórico de doenças autoimunes, câncer, doenças infecciosas graves ou crônicas específicas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para se tornar um doador, procure o hemocentro mais próximo de você para se cadastrar."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Mais informações estão disponíveis no site do REDOME."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/ede21fcc1cb3.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/sus-destina-mais-de-r-1-5-bilhao-a-transplantes-de-medula-ossea-e-amplia-rede-de-atendimento",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "R$ 1,5 bilhão em âmbito nacional (2023 a julho de 2026). Nada específico para os municípios.",
+   "afetados": "Pacientes e hospitais transplantadores.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "ms-mais-medicos-46-ciclo-inscricoes-26-dez",
+  "fonte": "ms",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Mais Médicos abre inscrições até 26 de dezembro para cerca de 700 vagas em 588 municípios",
+  "tema": "Gestão de pessoas",
+  "municipios": [],
+  "prazo": "2026-12-26",
+  "resumo": "O Ministério da Saúde abriu o 46º ciclo do Mais Médicos. São cerca de 700 vagas em 588 municípios e 19 DSEI. As inscrições dos médicos vão até 26/12 na plataforma PGP.",
+  "pontos": [
+   "Vagas imediatas e cadastro de reserva.",
+   "Três perfis de inscrição (formados no Brasil, brasileiros formados fora e estrangeiros).",
+   "Reserva de vagas para ações afirmativas.",
+   "A lista de municípios não está na notícia."
+  ],
+  "impacto": "Se algum município atendido tem vaga aberta, os médicos têm só até 26/12 para se inscrever. A lista de municípios não foi informada.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde abriu hoje (17) as inscrições para o 46º ciclo do Programa Mais Médicos. São cerca de 700 vagas distribuídas em 588 municípios e 19 Distritos Sanitários Especiais Indígenas em 26 Unidades da Federação. O Distrito Federal não será contemplado neste ciclo, porque está com todas as vagas ocupadas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As inscrições vão até 26 de dezembro na Plataforma de Gerenciamento de Programas de Provimento (PGP), com participação aberta a médicos brasileiros e estrangeiros. O novo chamamento público, coordenado pela Secretaria de Gestão do Trabalho e da Educação na Saúde (SGTES), tem como objetivo preencher vagas remanescentes do 45º ciclo e vagas desocupadas do programa, fortalecendo a assistência na Atenção Primária à Saúde e integrando ensino, serviço e comunidade no âmbito da Estratégia Nacional de Formação de Especialistas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A iniciativa busca ampliar a presença de médicos em regiões que mais precisam de assistência, com vagas destinadas também a territórios indígenas, populações em situação de rua e pessoas privadas de liberdade. As vagas contemplam diferentes modalidades de atuação na Atenção Primária, incluindo territórios indígenas, populações em situação de rua e pessoas privadas de liberdade, reforçando o compromisso do programa com a equidade e a universalização do cuidado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Segundo o secretário de Gestão do Trabalho e da Educação na Saúde, Felipe Proenço, o Mais Médicos é fundamental para levar assistência a quem mais precisa, especialmente às regiões com maior dificuldade de acesso aos serviços de saúde. \"Com este novo ciclo, ampliamos a presença de profissionais na rede pública de saúde e fortalecemos a Atenção Primária em todo o país”, disse."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Distribuição de profissionais por equipes e regiões"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As oportunidades são distribuídas entre Equipes de Saúde da Família (eSF), Equipes Multiprofissionais de Saúde Indígena (eMSI) em DSEI, Equipes de Consultório na Rua (eCR) e Equipes de Atenção Primária Prisional (eAPP). Os postos de trabalho estão distribuídos regionalmente nos 26 Estados brasileiros."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "São vagas imediatas e de cadastro de reserva que corresponde aos municípios que não possuem vagas para preenchimento imediato, mas que, em caso de desocupações, poderão ter vagas ofertadas em chamadas futuras, enquanto durar a vigência do edital."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Perfis de participação e ações afirmativas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O 46º ciclo do PMM mantém três perfis de inscrição: Perfil 1, voltado a médicos formados no Brasil ou com diploma revalidado no país e registro no Conselho Regional de Medicina (CRM); Perfil 2, para médicos brasileiros formados no exterior e habilitados para exercer a medicina no país de formação; e Perfil 3, destinado a médicos estrangeiros formados no exterior e habilitados para exercer a medicina no país de formação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A seleção também prevê reserva de vagas para a política de ações afirmativas para étnico/racial (negro, indígena, quilombola) e pessoa com deficiência (pCD), observando os quantitativos ofertados por localidade e as regras do edital."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Contratação de 500 médicos de Família e Comunidade"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde e a Agência Brasileira de Apoio à Gestão do SUS (AgSUS) também lançaram o processo seletivo para contratar 500 médicos de Família e Comunidade, além da formação de cadastro reserva, com remuneração e benefícios para atuação em equipes de Saúde da Família."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Voltado a especialistas com residência médica ou título na área e Registro de Qualificação de Especialista (RQE) obrigatório no momento da contratação, o edital prioriza municípios de alta vulnerabilidade e de difícil provimento e fixação, valoriza quem atua ou atuou no Mais Médicos e reserva 35% das vagas para políticas afirmativas. As inscrições acontecem de 15 de dezembro de 2026 a 4 de janeiro de 2027 pelo site avalia.org.br."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A seleção terá duas etapas: prova objetiva em 24 de janeiro de 2027 e avaliação de títulos e experiência profissional, com homologação prevista para 5 de março de 2027. Após a homologação, a AgSUS convocará os aprovados conforme a classificação e as vagas indicadas pelo Ministério da Saúde, oferecendo três opções de alocação. A previsão é de contratação via CLT em maio de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Essa iniciativa amplia a presença de médicos especialistas nos locais onde a população mais precisa. Queremos atrair e valorizar profissionais qualificados, especialmente para regiões de maior vulnerabilidade e de difícil provimento e fixação”, afirmou a diretora de Atenção Integral à Saúde da AgSUS, Luciana Maciel."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/c5e0e8e9c3b9.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mais-medicos-abre-inscricoes-ate-26-de-dezembro-para-cerca-de-700-vagas-em-588-municipios-do-pais",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem valor informado. O programa paga a bolsa dos médicos.",
+   "afetados": "Municípios com vaga em equipes de Saúde da Família e médicos interessados.",
+   "riscos": "Vaga sem médico inscrito fica descoberta no início de 2027.",
+   "acoes": [
+    "Conferir no edital do 46º ciclo se algum dos 10 municípios tem vaga e divulgar até 26/12."
+   ]
+  }
+ },
+ {
+  "id": "ms-mpox-25-mil-doses-distribuicao-18-12",
+  "fonte": "ms",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Mpox: Ministério inicia distribuição de 25 mil doses da vacina e pede mais 127 mil à OPAS",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Ministério da Saúde começa a distribuir em 18/12 as 25 mil novas doses da vacina contra mpox para 18 estados, incluindo a Bahia. Pediu mais 127 mil doses pelo Fundo Rotatório da OPAS, com chegada a partir de janeiro.",
+  "pontos": [
+   "Distribuição em 18/12 para 18 estados e o DF.",
+   "Mais de 23,3 mil doses já distribuídas antes neste ano.",
+   "Novos lotes (127 mil doses) previstos a partir de janeiro de 2027."
+  ],
+  "impacto": "A Bahia recebe 1.000 doses. A SESAB lista Serrinha e Ilhéus entre os municípios com as primeiras doses (ver ficha da SESAB).",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde inicia, nesta sexta-feira (18), a distribuição das 25 mil novas doses da vacina contra a mpox, quantitativo total disponibilizado ao Brasil até o momento pelo fabricante do imunizante pré-qualificado pela Organização Mundial da Saúde (OMS). As primeiras remessas serão destinadas a 18 estados que concentram o maior número de casos da doença ou necessitam reforçar seus estoques locais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em reunião permanente com possíveis fornecedores de vacina, a Organização Pan-Americana da Saúde (OPAS), que acompanha, desde 2023, as demandas do Brasil pela vacina contra a mpox, informou, na noite desta quarta-feira (16), que o laboratório dinamarquês sinalizou a disponibilidade de mais 127 mil doses para o Brasil. Diante dessa nova informação, o Ministério da Saúde já formalizou o pedido de aquisição de todo o quantitativo disponibilizado, por meio do Fundo Rotatório da OPAS. A previsão é de que os novos lotes cheguem ao Brasil a partir de janeiro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Essa não é a primeira distribuição do imunizante neste ano. Até o momento, mais de 23,3 mil doses já foram distribuídas pelo Ministério da Saúde. Com a disponibilidade limitada de doses no mercado mundial, a distribuição é realizada de forma estratégica, em parceria com a OPAs/OMS, considerando as necessidades dos estados e a manutenção de um estoque para eventuais emergências."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Neste primeiro momento, serão distribuídas 13.120 doses para 18 estados, sendo 3 mil para São Paulo, 3 mil para o Rio de Janeiro e 1,5 mil para o Ceará. Esses três estados juntos concentram 73,75 % dos casos registrados no país este ano. Também serão enviadas novas doses para AC, AL, AM, BA, DF, ES, MA, MG, MS, PI, RN, RO, RS, SE e TO. O quantitativo considera ainda a necessidade de uma segunda dose, garantindo o esquema completo de vacinação a todos que receberem a vacina."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Organização Mundial da Saúde não recomenda vacinação em massa e sim de grupos mais vulneráveis. A mpox é uma doença que evoluiu para casos graves em pessoas com baixíssima imunidade, especialmente pessoas com HIV/aids com baixa contagem de CD4. Por isso, para esse público mais vulnerável, é fundamental a manutenção do seu tratamento para preservar a imunidade e evitar formas graves de mpox."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Seguindo as orientações da Organização Mundial da Saúde e da Câmara Técnica de Assessoramento em Imunização (CTAI), a vacinação contra a mpox no SUS é recomendada para grupos específicos, especialmente para pessoas que vivem com HIV/aids e baixa contagem de células CD4."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Mesmo com a vacinação dos grupos recomendados, a forma mais eficaz de controle da doença continua sendo a prevenção, com medidas como higiene das mãos com água e sabão ou alcool em gel, não compartilhar objetos pessoais evitar contato físico e próximo com pessoas que apresentem lesões suspeitas e procurar atendimento diante de sintomas (lesões na pele, febre, dor de cabeça e dores no corpo, cansaço e ínguas)."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Vacinação"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A vacinação contra mpox começou no Brasil em 2023. Desde então, o Ministério da Saúde já distribuiu mais de 93 mil doses, das quais 69,4 mil foram aplicadas. Somente em 2026, mais de 25 mil doses foram aplicadas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A partir de hoje, o SUS passa a recomendar a aplicação via subcutânea, prioritariamente, para pessoas vivendo com HIV/aids (PVHA) com contagem de linfócitos T-CD4+ inferior a 200 células/mm³."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Também estão no grupo recomendado com aplicação intradérmica para todas as PVHA com CD4 acima de 200, usuários da profilaxia pré-exposição ao HIV (PrEP) e profissionais de laboratório, que manipulam amostras de mpox e pessoas de 18 a 49 anos após exposição de médio ou alto risco a casos suspeitos, prováveis ou confirmados."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Cenário epidemiológico"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No Brasil, em 2026, foram registrados cerca de 3 mil casos de mpox, uma redução de 71,7% em relação a 2022, quando o país contabilizou 10.591 casos, no pico da doença. Em relação aos óbitos, foram cinco mortes neste ano, contra 14 em 2022, uma queda de 64,3%. Em 2026, os óbitos foram registrados no Rio de Janeiro (três) e em São Paulo (dois)."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/ec098dd26cb3.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-inicia-distribuicao-das-25-mil-novas-doses-da-vacina-e-solicita-mais-127-mil-ao-fundo-da-organizacao-pan-americana-da-saude",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Serviços de referência e vigilância dos municípios.",
+   "riscos": "Doses limitadas; só grupos prioritários.",
+   "acoes": [
+    "Ver a ficha da SESAB sobre mpox na Bahia."
+   ]
+  }
+ },
+ {
+  "id": "ms-prontuario-e-sus-aps-versao-6",
+  "fonte": "ms",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Prontuário e-SUS APS 6.0 envia pedidos de consultas e exames ao atendimento especializado",
+  "tema": "Sistemas de informação",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Ministério da Saúde lançou a versão 6.0 do Prontuário Eletrônico e-SUS APS. Agora a UBS pede consultas e exames especializados direto no sistema e notifica doenças ao e-SUS Sinan durante o atendimento.",
+  "pontos": [
+   "Integração com e-SUS Sinan (notificação compulsória) e e-SUS Regulação.",
+   "Mapa com os imóveis cadastrados pelas equipes.",
+   "4.297 municípios (75,53%) usam o e-SUS APS."
+  ],
+  "impacto": "Os municípios que usam o prontuário e-SUS precisam atualizar para a versão 6.0 para usar as novas funções.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde lançou nesta quarta-feira (16/12) a versão 6.0 do Prontuário Eletrônico e-SUS APS, com novidades que ampliam a conexão entre as unidades básicas de saúde (UBS) e outros serviços do Sistema Único de Saúde (SUS). A atualização permite que profissionais de saúde solicitem exames e consultas especializadas durante o atendimento, diretamente no software, com informações clínicas que qualificam os encaminhamentos. Também facilita a notificação de doenças e agravos à vigilância e oferece novas ferramentas para que as equipes conheçam melhor o território, planejem visitas e identifiquem famílias e áreas que precisam de maior atenção."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“A integração entre a atenção primária, a atenção especializada e a vigilância em saúde é um passo muito importante para qualificar a coordenação do cuidado. Ter acesso, em tempo real, às notificações realizadas no próprio território permite às equipes identificar surtos e epidemias, tomar decisões oportunas e reorganizar os processos de trabalho quando necessário”, explicou a secretária de Atenção Primária à Saúde, Ana Luiza Caldas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Estratégia e-SUS APS, da qual o prontuário eletrônico faz parte, está presente no cotidiano dos serviços de saúde em todo o Brasil. Atualmente, 4.297 municípios utilizam a solução, o que corresponde a 75,53% do total nacional. Isso evidencia a ampla capilaridade territorial e o papel estratégico do prontuário eletrônico e-SUS APS na consolidação de uma infraestrutura pública de saúde digital, contribuindo para qualificar a informação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Mais do que incorporar novas ferramentas tecnológicas, a versão 6.0 amplia as possibilidades de articulação entre diferentes áreas do SUS. As novidades contemplam a integração com o Sistema de Informação de Agravos de Notificação (e-SUS Sinan) e com o e-SUS Regulação, a gestão e o georreferenciamento de informações territoriais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As entregas estão organizadas em dois eixos estratégicos. Confira os detalhes:"
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Integração entre assistência, vigilância e regulação"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Uma das principais novidades é a integração do Prontuário Eletrônico e-SUS APS com o e-SUS Sinan, que aproxima os processos de assistência e vigilância em saúde. Com a funcionalidade, os profissionais podem fazer notificações compulsórias de doenças e agravos suspeitos diretamente no prontuário, durante o atendimento na atenção primária."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Enquanto faz o atendimento, o profissional registra os problemas e as condições de saúde identificados na avaliação clínica. Quando esse registro inclui um código CID-10 relacionado a uma doença ou agravo contemplado pela integração, o Prontuário apresenta um aviso sobre a necessidade de notificação compulsória e disponibiliza o formulário para preenchimento. O documento é organizado em quatro etapas: dados de identificação, dados do indivíduo, informações clínicas e notificação. Após a finalização do atendimento, o formulário preenchido é enviado automaticamente ao e-SUS Sinan."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Já a integração com o e-SUS Regulação permite que os profissionais solicitem consultas especializadas, exames, procedimentos e Ofertas de Cuidados Integrados (OCI) diretamente no Prontuário, durante o atendimento. Ao final da consulta, as solicitações são enviadas automaticamente ao e-SUS Regulação. A medida facilita o acesso a especialistas no SUS e o acompanhamento do status na fila de espera."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Inteligência territorial para qualificar o planejamento"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A versão 6.0 também amplia as possibilidades de gestão territorial com a funcionalidade Mapa do território, disponível no módulo Acompanhamento do Território. O recurso permite visualizar, de forma georreferenciada, os imóveis cadastrados pelas equipes da APS que têm informações de localização registradas por meio do aplicativo e-SUS Território, utilizado pelos agentes comunitários de saúde (ACS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com a ferramenta, os profissionais podem consultar a distribuição dos imóveis no território, aplicar filtros relacionados às informações dos cadastros individuais e domiciliares, identificar características da população e criar camadas temáticas para demarcar áreas de interesse. Também é possível organizar os imóveis que serão visitados no dia e exportar a lista em planilha. Os recursos ampliam a utilização estratégica das informações produzidas pelas equipes, especialmente pelos ACS, apoiando a análise situacional, a identificação de vulnerabilidades e o planejamento das ações de cuidado."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Como acessar"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A versão 6.0 do Prontuário Eletrônico e-SUS APS está disponível para download no portal da Estratégia e-SUS APS. No mesmo endereço, gestores e profissionais de saúde encontram as notas de versão, os manuais e os materiais técnicos de apoio à atualização, entre eles o Guia de Configuração e Utilização da Integração entre o Prontuário e-SUS APS e o e-SUS Regulação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dúvidas sobre a instalação e o uso da nova versão podem ser encaminhadas pelos canais oficiais de suporte da Estratégia e-SUS APS."
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/prontuario-eletronico-das-ubs-passa-a-encaminhar-pedidos-de-consultas-e-exames-diretamente-ao-atendimento-especializado-no-sus",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "UBS, Atenção Primária e vigilância dos municípios.",
+   "riscos": "Atualizar sem treinar a equipe pode gerar erro de registro.",
+   "acoes": [
+    "Verificar qual versão do e-SUS APS cada município atendido usa e programar a atualização."
+   ]
+  }
+ },
+ {
+  "id": "ms-padilha-continua-ministro-saude-2027",
+  "fonte": "ms",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Lula confirma Alexandre Padilha no comando do Ministério da Saúde no próximo mandato",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O presidente Lula confirmou que Alexandre Padilha continua ministro da Saúde no próximo mandato. O anúncio foi na cerimônia da Medalha do Mérito Oswaldo Cruz, em 17/12.",
+  "pontos": [
+   "Terceira passagem de Padilha pela pasta.",
+   "Lula citou investimento em saúde, pesquisa e produção nacional de vacinas e remédios."
+  ],
+  "impacto": "Dá continuidade à gestão federal; sem efeito direto.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O presidente Luiz Inácio Lula da Silva confirmou a permanência de Alexandre Padilha no comando do Ministério da Saúde em seu quarto mandato. O anúncio foi feito nesta quinta-feira (17), durante agenda no Palácio do Planalto, em Brasília, que condecorou 137 personalidades e instituições com a Medalha do Mérito Oswaldo Cruz e marcou a sanção da lei que institucionaliza a Força Nacional do SUS como política de Estado. Esta será a terceira vez de Padilha à frente da pasta, que comandou no governo Dilma Rousseff e voltou a assumir em 2025, no terceiro mandato de Lula."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Eu não preciso dizer a vocês que Padilha vai continuar sendo ministro da Saúde”, anunciou o presidente Lula. Durante a cerimônia, Lula também destacou a trajetória da Força Nacional do SUS, idealizada pelo ministro e que completa 15 anos de atuação. O presidente reforçou, ainda, o compromisso do governo com a continuidade dos investimentos em saúde e pesquisa, destacando a importância de fortalecer o SUS e ampliar a autonomia do Brasil na produção de medicamentos, vacinas e outras tecnologias essenciais para a saúde da população."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Médico infectologista, doutor em Saúde Coletiva, professor universitário e deputado federal licenciado (PT-SP), Padilha tem trajetória marcada pela ampliação do acesso à saúde e pelo fortalecimento do Sistema Único de Saúde (SUS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O ministro Alexandre Padilha agradeceu o convite e destacou o compromisso de trabalhar para promover uma revolução tecnológica no SUS e reduzir o tempo de espera da população por atendimento na rede pública de saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Com muita honra e enorme gratidão, aceitei o convite do presidente Lula e serei, pela terceira vez, ministro da Saúde do Brasil. Presidente, trabalharei cada dia dos quatro anos do seu novo governo pela sua obsessão: uma revolução tecnológica no SUS que reduza o tempo que nosso povo espera nas filas de estados e municípios,” disse."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Recorde de cirurgias e transformação digital do SUS"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ao assumir o Ministério da Saúde em 2025, Padilha lançou o programa Agora Tem Especialistas, voltado à expansão da assistência e redução do tempo de espera por consultas, exames e cirurgias na rede pública. No mesmo ano, o SUS bateu recordes de atendimento, com 14,9 milhões de cirurgias eletivas, 42% mais que em 2022. A expectativa é chegar a um patamar ainda maior este ano."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na assistência oncológica, realizou a maior entrega de aceleradores lineares, com 55 novos centros de radioterapia, garantindo, pela primeira vez, atendimento em todos os estados do país. O Ministério da Saúde incorporou ainda 23 novos medicamentos de alta tecnológica para câncer, um crescimento de 35% na oferta de tratamento para a doença no SUS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A gestão ampliou o uso da telessaúde para conectar equipes da atenção básica a especialistas e facilitar o atendimento em municípios com menor oferta desses profissionais. Com foco na transformação digital da rede pública, criou a primeira rede de UTIs inteligentes do SUS."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Vacinação e produção nacional"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na imunização, a gestão avançou na recuperação das coberturas vacinais infantis. Segundo o Fundo das Nações Unidas para a Infância (Unicef), o número de crianças que não receberam a primeira dose da vacina pentavalente caiu de 360 mil para 50 mil. O calendário do SUS também foi ampliado com a vacina contra o vírus sincicial respiratório (VSR), aplicada em gestantes para proteger os bebês contra a bronquiolite causada pelo vírus."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para ampliar a capacidade do país de produzir medicamentos e vacinas para o SUS, o ministro Alexandre Padilha priorizou o fortalecimento do Complexo Econômico-Industrial da Saúde. A estratégia resultou em 31 novas Parcerias para o Desenvolvimento Produtivo (PDPs), voltadas à redução da dependência externa. A gestão também avançou no desenvolvimento de plataformas para a fabricação nacional de vacinas, incluindo as de RNA mensageiro."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Mais Médicos"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na primeira passagem pelo Ministério da Saúde, entre 2011 e 2014, Padilha esteve à frente da criação e da implementação do Mais Médicos. O programa ampliou a presença de profissionais na atenção básica em regiões historicamente desassistidas e hoje reúne mais de 26,4 mil médicos em 4,5 mil municípios, garantindo assistência a mais de 67 milhões de brasileiros. Na mesma gestão, foi criada a Força Nacional do SUS (FN-SUS), voltada à resposta rápida a emergências de saúde pública."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Outro marco daquele período foi a ampliação da distribuição gratuita de medicamentos para diabetes, hipertensão e asma pelo Farmácia Popular. O programa alcançou, neste ano, o recorde de 27 milhões de beneficiários e passou a oferecer gratuitamente todos os itens que dispensa."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Trajetória no governo e no Legislativo"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Padilha foi duas vezes ministro das Relações Institucionais e atuou como secretário municipal de Saúde e de Relações Governamentais na Prefeitura de São Paulo, durante a gestão de Fernando Haddad."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na Câmara dos Deputados, foi relator da proposta que viabilizou a aprovação do Piso Nacional da Enfermagem e autor das leis que regulamentaram a profissão de sanitarista e garantiram indenização a profissionais de saúde permanentemente incapacitados em decorrência da Covid-19 e aos familiares daqueles que perderam a vida em razão da doença. Também foi autor do projeto de lei que institucionalizou a estrutura da Força Nacional do SUS, aprovado pelo Congresso Nacional e sancionado pelo presidente Lula."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/f51cf08aa74b.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/presidente-lula-confirma-alexandre-padilha-no-comando-do-ministerio-da-saude-no-proximo-mandato",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Gestão federal e secretarias.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "ms-forca-nacional-sus-lei-sancionada",
+  "fonte": "ms",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Lula sanciona lei que institucionaliza a Força Nacional do SUS como política de Estado",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Lula sancionou o Projeto de Lei nº 351/2019, que institucionaliza a Força Nacional do SUS como política de Estado. A norma reforça a resposta a emergências, desastres climáticos e desassistência.",
+  "pontos": [
+   "Sanção em 17/12/2026, no Palácio do Planalto.",
+   "Nove bases da Força Nacional no país.",
+   "A notícia não detalha o texto da lei."
+  ],
+  "impacto": "Municípios em emergência podem pedir apoio da Força Nacional pelas regras federais.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O presidente da República, Luiz Inácio Lula da Silva, sancionou, nesta quinta-feira (17), o Projeto de Lei nº 351/2019, que institucionaliza a Força Nacional do Sistema Único de Saúde (FN-SUS) como política de Estado. A medida fortalece as ações de prevenção, assistência e resposta a emergências, desastres climáticos e desassistência à população. A cerimônia foi realizada no Palácio do Planalto, em Brasília, e contou com a presença do ministro da Saúde, Alexandre Padilha."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“É uma alegria terminar o ano reconhecendo o significado do grandioso trabalho que o SUS tem feito neste país. Eu vi a Força Nacional do SUS atuando nas enchentes do Rio Grande do Sul e de São Paulo. A Força está cuidando dos yanomami a 340 km da capital. É o que as pessoas precisam saber\", afirma o presidente Lula."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“A Força Nacional do SUS é essencial para garantir assistência em grandes tragédias, como a do Rio Grande do Sul. Hoje, as equipes estão na Amazônia, região impactada pelo fogo, pela fumaça e pelo aumento das temperaturas. São nove bases distribuídas pelo país, ampliando a capacidade de resposta e permitindo que a atuação não fique concentrada apenas em Brasília\", ressalta o ministro da Saúde, Alexandre Padilha."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com a legislação, a FN-SUS, que já atua em situações emergenciais em todo o país, passa a ter respaldo legal permanente como política de Estado e previsão de recursos orçamentários específicos. A nova legislação garante reconhecimento legal permanente à FN-SUS, que até então funcionava com base em decreto, e estabelece maior segurança jurídica para a mobilização de profissionais, incluindo servidores públicos, contratados e voluntários."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A lei também vai permitir mais agilidade na mobilização de equipes, equipamentos e insumos, além de reforçar a assistência em regiões com serviços de saúde comprometidos, inclusive em comunidades indígenas e ribeirinhas de difícil acesso. Outra possibilidade será a participação brasileira em missões humanitárias internacionais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As equipes passam a contar com profissionais da União, ampliando a capacidade de atuação da Força Nacional do SUS. O trabalho conjunto com outros órgãos e instituições parceiras vai fortalecer a articulação e permitir uma resposta mais integrada para proteger a saúde da população em emergências."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Medalha do Mérito da FN-SUS"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na mesma ocasião, Lula assinou um decreto que institui a Medalha do Mérito da Força Nacional do SUS. A homenagem será para pessoas e instituições, brasileiras ou estrangeiras, que tenham contribuído para a atuação da FN-SUS. Entre as contribuições reconhecidas estão o enfrentamento de emergências em saúde pública, desastres e crises humanitárias, além do desenvolvimento científico e tecnológico voltado ao fortalecimento da resposta a essas situações."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Força Nacional do SUS em atuação"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A FN-SUS já desempenha papel importante na resposta a emergências em saúde em todo o país. Entre 2023 e 2026, foram realizadas 104 missões, das quais 27 estiveram relacionadas a desastres, com a mobilização de 2,4 mil profissionais em 25 estados."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre as principais atuações do período estão a resposta à emergência sanitária Yanomami, que contabilizou mais de 21,3 mil atendimentos em 2024, e a assistência às vítimas das enchentes no Rio Grande do Sul, com mais de 25,3 mil atendimentos, 634 profissionais mobilizados e quatro hospitais de campanha. A Força também atuou no enfrentamento à seca, à estiagem e às queimadas na Amazônia, alcançando 23 municípios."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "15 anos de história"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Criada em 2011, após as chuvas e os deslizamentos que atingiram a Região Serrana do Rio de Janeiro, a Força Nacional do SUS já realizou mais de 170 missões nesses 15 anos, beneficiando cerca de 10 milhões de pessoas. Ao longo de sua trajetória, 3 mil voluntários foram mobilizados 20 mil profissionais qualificados."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O programa esteve presente em algumas das principais emergências sanitárias e humanitárias enfrentadas pelo país, como o incêndio da Boate Kiss, em Santa Maria (RS); os rompimentos das barragens de Mariana e Brumadinho, em Minas Gerais; as enchentes na Bahia, em Pernambuco e no Rio Grande do Sul; a emergência sanitária Yanomami; e a Operação Acolhida, voltada à assistência à população migrante venezuelana."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Plataforma SouForça"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Força Nacional do SUS encerra 2026 com mais de 5,6 mil profissionais cadastrados na plataforma SouForça. Lançada em setembro deste ano pelo Ministério da Saúde, em parceria com a Universidade de Brasília (UnB), a ferramenta reúne, em um único ambiente digital, as etapas de cadastramento, recrutamento, seleção e mobilização de profissionais para atuação em emergências em saúde pública. A plataforma permite identificar as competências dos profissionais e organizar equipes de acordo com as necessidades de cada missão."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Padilha permanece à frente do Ministério da Saúde"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Durante a cerimônia, Lula confirmou a permanência de Alexandre Padilha no comando do Ministério da Saúde em seu quarto mandato. Esta será a terceira vez de Padilha à frente da pasta, que comandou durante o governo Dilma Rousseff e voltou a assumir em 2025."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Eu não preciso dizer a vocês que Padilha vai continuar sendo ministro da Saúde”, anunciou Lula. O presidente reforçou, ainda, o compromisso do governo com a continuidade dos investimentos em saúde e pesquisa, destacando a importância de fortalecer o SUS e ampliar a autonomia do Brasil na produção de medicamentos, vacinas e outras tecnologias essenciais para a saúde da população."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Medalha de Mérito Oswaldo Cruz"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Também nesta quinta-feira (17), o ministro da Saúde, Alexandre Padilha, entregou a Medalha de Mérito Oswaldo Cruz a 137 personalidades e instituições, que inclui a Força Nacional do SUS.  Nesta edição, a homenagem também destacou as contribuições dos agraciados para a recuperação das coberturas vacinais, o enfrentamento à dengue e a eliminação da transmissão vertical do HIV como problema de saúde pública."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Instituída em 1970, honraria reconhece pessoas e instituições, brasileiras ou estrangeiras, que se destacam por suas contribuições à saúde pública e ao bem-estar da população. A medalha é concedida em três categorias: ouro, prata e bronze."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/529e79934f4f.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/lula-sanciona-lei-que-institucionaliza-a-forca-nacional-do-sus-para-fortalecer-assistencia-a-emergencias",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Estados e municípios em emergência em saúde pública.",
+   "riscos": "Regras de acionamento podem mudar com a regulamentação.",
+   "acoes": [
+    "Ler o texto da lei quando sair no DOU."
+   ]
+  }
+ },
+ {
+  "id": "ms-residencia-11-mil-bolsas-2023-2026",
+  "fonte": "ms",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Ministério supera meta e concede mais de 11 mil bolsas de residência em saúde entre 2023 e 2026",
+  "tema": "Gestão de pessoas",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Ministério da Saúde concedeu 11.542 novas bolsas de residência em saúde entre 2023 e 2026, 15,4% acima da meta de 10 mil. Foram 6.835 de Residência Médica e 4.707 de Residência em Área Profissional.",
+  "pontos": [
+   "Chamadas em 2026 chegaram às 27 unidades da federação.",
+   "Destaque para a Amazônia Legal."
+  ],
+  "impacto": "Sem efeito direto nos municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde concedeu 11.542 novas bolsas de residência em saúde entre 2023 e 2026, por meio do Programa Nacional de Apoio à Formação de Médicos Especialistas em Áreas Estratégicas e de Residências em Área Profissional da Saúde - Pró-Residências. O resultado supera em 15,4% a meta inicial de 10 mil bolsas estabelecida para o período."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Do total de bolsas, 6.835 foram destinadas à Residência Médica, o equivalente a 113,9% da estimativa para a modalidade, e 4.707 à Residência em Área Profissional da Saúde, alcançando 117,7% da meta. As chamadas realizadas ao longo de 2026 foram fundamentais para ampliar a oferta e alcançar todas as 27 Unidades da Federação, com destaque para a Amazônia Legal e para especialidades prioritárias no atendimento à população."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com esse incremento, o Ministério da Saúde fortalece a rede assistencial e consolida a formação de profissionais qualificados em todas as regiões brasileiras. Essa expansão da força de trabalho reduz vazios assistenciais históricos, diminui significativamente o tempo de espera por procedimentos especializados e garante maior equidade no acesso aos serviços da rede pública."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Tivemos um ciclo de quatro anos de avanços para a residência no país, com importante investimento na Residência Médica e na Residência em Área Profissional de Saúde. Chegamos a mais de 11 mil novas bolsas ofertadas para formar especialistas. Com isso, ampliamos a formação de profissionais qualificados e a oferta de vagas nas diferentes áreas da saúde. O resultado do Pró-Residências demonstra a importância de fortalecer o SUS e formar especialistas”, afirmou o secretário de Gestão do Trabalho e da Educação na Saúde, Felipe Proenço."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Destaques e resultados de 2026"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A primeira chamada dos editais do Ministério da Saúde (SGTES/MS nº 4 e SGTES/MS nº 6 ) de 2026 somou 2.783 bolsas, alcançando capilaridade em todas as 27 unidades federativas do país. A segunda chamada do ano (SGTES/MS nº 417 e SGTES/MS nº 418) foi responsável por 1.885 bolsas (67,7% do total anual), o que representou um aumento de 109,9% em relação à primeira etapa."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A expansão também buscou interiorizar a especialização e aproximar os programas de formação das necessidades regionais de saúde, estimulando a permanência de profissionais em territórios com maior escassez de especialistas. Com essa dinâmica, os editais reforçaram o compromisso público com uma assistência mais resolutiva, equitativa e alinhada às diretrizes nacionais de gestão do trabalho e da educação na saúde."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Foco na Amazônia Legal"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A política de expansão priorizou regiões estratégicas para o SUS. Os nove estados que integram a Amazônia Legal foram contemplados com 361 bolsas ao longo de 2026, sendo 135 de Residência Médica e 226 de Área Profissional da Saúde. A participação da região no total de bolsas de cada chamada passou de 4,1%, na primeira, para 17,2%, na segunda."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na Residência em Área Profissional da Saúde, são 87 novas bolsas para Atenção Primária à Saúde, como Enfermagem Obstétrica (19 bolsas), Atenção à Saúde Neonatal (15 bolsas), Atenção à Saúde da Mulher (12 bolsas), Atenção à Saúde Mental (12 bolsas), além da criação do primeiro programa de residência em Física Médica. Já na Residência Médica, foram contemplados programas da região em especialidades como Clínica Médica (26 bolsas), Pediatria (19 bolsas), Ginecologia e Obstetrícia (10 bolsas) e Medicina de Família e Comunidade (9 bolsas), além de Patologia (2 bolsas)."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Evolução do financiamento federal"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O fortalecimento das residências também se refletiu no volume de programas e de profissionais ativos sob gestão do Ministério da Saúde. Entre 2022 e 2026, o número total de programas financiados passou de 2.536 para 6.287 (crescimento de 147,9%), enquanto o total de residentes ativos financiados saltou de 23.768 para 51.562 (+116,9%)."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/79f99ab5e05c.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-supera-meta-e-concede-mais-de-11-mil-bolsas-de-residencia-em-saude-entre-2023-e-2026",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Programas de residência e hospitais de ensino.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "sesab-159698-mpox-bahia-8-posicao",
+  "fonte": "sesab",
+  "data": "2026-12-18",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Secretaria da Saúde da Bahia",
+  "titulo": "Bahia ocupa a 8ª posição no país em casos de mpox em 2026",
+  "tema": "Vigilância",
+  "municipios": [
+   "São Sebastião do Passé",
+   "Serrinha",
+   "Ilhéus"
+  ],
+  "prazo": "",
+  "resumo": "A Bahia tem 79 casos confirmados de mpox até 16/12 (25 no mesmo período de 2025) e é o 8º estado do país. São Sebastião do Passé tem 2 casos. Serrinha e Ilhéus estão entre os 36 municípios que recebem as primeiras doses da vacina.",
+  "pontos": [
+   "Salvador tem 44 dos 79 casos; Feira de Santana, 6.",
+   "São Sebastião do Passé: 2 casos.",
+   "Casos suspeitos devem ser notificados em até 24 horas.",
+   "Bahia recebe 1.000 doses; estoque inicial de 500 doses é só para pessoas com HIV e imunossupressão grave (CD4 abaixo de 100).",
+   "Primeiras doses: Serrinha e Ilhéus entre os 36 municípios.",
+   "Não há vacinação aberta ao público em geral."
+  ],
+  "impacto": "São Sebastião do Passé tem casos confirmados; Serrinha e Ilhéus vão receber doses. Os serviços dos 10 municípios devem notificar suspeitas em até 24 horas.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Sesab reforça a vigilância epidemiológica durante o período de grandes festas"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Bahia ocupa a 8ª posição no país em casos de mpox em 2026. No levantamento da Secretaria da Saúde do Estado (Sesab), foram confirmados 79 casos até 16 de dezembro, ante 25 no mesmo período do ano passado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Salvador concentra 44 das 79 confirmações. Fora da capital, Feira de Santana registra seis casos, seguida por Camaçari e Vitória da Conquista, com três cada. Alagoinhas, Lauro de Freitas, Porto Seguro, São Francisco do Conde e São Sebastião do Passé têm dois casos cada."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Euclides da Cunha, Filadélfia, Gandu, Jaguarari, Juazeiro, Mata de São João, Queimadas e Ribeira do Pombal registram um caso cada. O balanço inclui ainda cinco residentes de outros estados, cujos casos foram notificados na Bahia."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com o aumento da circulação de pessoas durante o período de grandes festas, a Sesab reforçou as ações de vigilância epidemiológica em conjunto com os Núcleos Regionais de Saúde e os municípios. Os serviços de saúde devem notificar os casos suspeitos em até 24 horas para que as equipes possam iniciar a investigação e identificar os contatos próximos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "De acordo com a coordenadora de Vigilância Epidemiológica de Doenças e Agravos Transmissíveis da Sesab, Eleuzina Falcão, a transmissão da mpox ocorre principalmente pelo contato direto com lesões na pele, secreções corporais e objetos contaminados."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Embora a realização de grandes eventos, isoladamente, não determine o aumento da transmissão, situações que envolvem contato físico próximo e prolongado podem favorecer a exposição ao vírus”, explica a coordenadora."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Quem apresentar bolhas ou feridas na pele sem causa conhecida deve procurar uma unidade de saúde, mesmo sem febre. Até a avaliação, a orientação é evitar contato físico próximo, inclusive relações sexuais, e não compartilhar roupas, toalhas ou lençóis. Pessoas que tiveram contato próximo com alguém com suspeita ou confirmação de mpox também devem procurar um serviço de saúde."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Vacinação"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Bahia está entre os estados contemplados na nova remessa de 25 mil doses da vacina contra a mpox, que começam a ser distribuídas pelo Ministério da Saúde nesta sexta-feira (18) em 18 unidades da federação. Ao todo, o estado receberá 1.000 doses. Também receberão novas doses Acre, Alagoas, Amazonas, Ceará, Espírito Santo, Maranhão, Minas Gerais, Mato Grosso do Sul, Piauí, Rio Grande do Norte, Rondônia, Rio Grande do Sul, Sergipe e Tocantins, além do Distrito Federal."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Diante da disponibilidade limitada do imunizante no mercado mundial, a distribuição é realizada de forma estratégica, em parceria com a Organização Pan-Americana da Saúde (OPAS)/Organização Mundial da Saúde (OMS), considerando as necessidades de cada estado e a manutenção de um estoque para eventuais emergências."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na Bahia, a vacinação contra a mpox foi iniciada de forma gradual, com um estoque inicial de 500 doses, destinado a um público restrito: pessoas vivendo com HIV/aids (PVHA) que apresentam imunossupressão grave, caracterizada pela contagem de linfócitos T-CD4 inferior a 100 células/mm³."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os pacientes elegíveis estão sendo identificados e contatados diretamente pelos serviços de saúde de referência para o agendamento e a aplicação da vacina. Com a chegada de novas remessas, a vacinação será ampliada gradualmente para os demais grupos elegíveis, conforme os critérios de priorização estabelecidos pelo Ministério da Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os municípios contemplados para receber as primeiras doses são: Salvador, Camaçari, Lauro de Freitas, Simões Filho, São Francisco do Conde, Amargosa, Santo Antônio de Jesus, Feira de Santana, Itaberaba, Seabra, Serrinha, Irecê, Alagoinhas, Juazeiro, Remanso, Senhor do Bonfim, Paulo Afonso, Ilhéus, Canavieiras, Itabuna, Ipiaú, Jequié, Valença, Porto Seguro, Itabela, Eunápolis, Itamaraju, Teixeira de Freitas, Mucuri, Brumado, Guanambi, Itapetinga, Vitória da Conquista, Barreiras, Luís Eduardo Magalhães e Bom Jesus da Lapa."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Sesab reforça que, neste momento, não há vacinação aberta à população em geral. As pessoas que integram o público prioritário devem aguardar o contato e as orientações do serviço de saúde de referência."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/1d2bcfd81535.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159698/bahia-ocupa-8a-posicao-no-pais-em-casos-de-mpox-em-2026",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Sem valor informado. Vacina distribuída pelo Ministério da Saúde, sem custo para o município.",
+   "afetados": "Vigilância epidemiológica e serviços de referência de São Sebastião do Passé, Serrinha e Ilhéus; demais municípios atendidos na notificação.",
+   "riscos": "Casos podem subir nas festas de fim de ano. Vacina limitada a grupo restrito.",
+   "acoes": [
+    "Reforçar com a vigilância de São Sebastião do Passé, Serrinha e Ilhéus a notificação em até 24 horas.",
+    "Confirmar com Serrinha e Ilhéus o serviço de referência que recebe as doses e como avisar o público elegível.",
+    "Avisar os demais municípios atendidos sobre a orientação de notificar suspeitas."
+   ]
+  }
+ },
+ {
+  "id": "sesab-159697-vigidesastres-boa-vista-tupim-itaete",
+  "fonte": "sesab",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Secretaria da Saúde da Bahia",
+  "titulo": "Vigilância em Saúde da Bahia mapeia vulnerabilidades socioambientais em Boa Vista do Tupim e Itaetê",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "A rede Vigidesastres/CIEVS Bahia visitou Boa Vista do Tupim e Itaetê, no NRS Centro-Leste, para mapear vulnerabilidades. O objetivo é preparar a resposta a desastres e emergências em saúde.",
+  "pontos": [
+   "Visita a comunidades rurais, assentamentos e distritos.",
+   "Rede Vigidesastres segue diretrizes do Ministério da Saúde."
+  ],
+  "impacto": "Nenhum município atendido citado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Visita técnica do Vigidesastres/CIEVS Bahia percorreu comunidades rurais, assentamentos e distritos no território do NRS Centro-Leste para qualificar as ações de prevenção e resposta a emergências em saúde pública."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Superintendência de Vigilância e Proteção da Saúde (SUVISA), por meio da Rede Vigidesastres, vinculada ao Centro de Informações Estratégicas em Vigilância em Saúde da Bahia (CIEVS Bahia), realizou uma visita técnica aos municípios de Boa Vista do Tupim e Itaetê, integrantes da área de abrangência do Núcleo Regional de Saúde (NRS) Centro-Leste, sediado em Feira de Santana. A iniciativa teve como objetivo identificar e mapear vulnerabilidades socioambientais, sanitárias e territoriais, contribuindo para o aprimoramento das ações de prevenção, preparação e resposta a emergências em saúde pública e desastres na região. Integrante da Rede CIEVS Bahia, o Vigidesastres atua na preparação e na resposta a emergências em saúde pública decorrentes de desastres naturais e tecnológicos, conforme as diretrizes do Ministério da Saúde."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Durante a agenda, a equipe técnica percorreu comunidades rurais, assentamentos, acampamentos e distritos para conhecer as condições de vida e saúde da população. Entre as principais vulnerabilidades identificadas estavam as dificuldades de acesso à água para consumo humano, a dependência do abastecimento por carros-pipa e cisternas, as condições de esgotamento sanitário, o manejo de resíduos sólidos e a exposição a eventos climáticos, como estiagens, alagamentos e inundações."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O cenário observado está relacionado aos riscos apontados pelo Plano de Contingência do Setor Saúde para Enfrentamento da Estiagem/Seca na Bahia (2026). O documento destaca que a escassez hídrica pode comprometer a qualidade da água destinada ao consumo humano, prejudicar a produção de alimentos de subsistência, dificultar a higienização de profissionais e equipamentos nos serviços de saúde e provocar alterações nos ciclos de vetores, com impactos diretos sobre a saúde coletiva."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A atividade contemplou dois municípios localizados na região da bacia do Rio Paraguaçu, com características territoriais e populacionais distintas. De acordo com o Censo Demográfico 2022, do Instituto Brasileiro de Geografia e Estatística (IBGE), Boa Vista do Tupim possui 16.873 habitantes e extensão territorial de 2.972,112 km². Itaetê, por sua vez, reúne 13.472 habitantes, conforme dados oficiais baseados no mesmo levantamento censitário."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No território, a equipe também avaliou os principais riscos locais, com atenção especial à segurança hídrica, às condições de saneamento e aos aspectos relacionados às barragens da região, especialmente a Barragem Bandeira de Melo. Construída em 2006, no município de Itaetê, a estrutura possui volume máximo normal de 111,59 hectômetros cúbicos, segundo o boletim de monitoramento de barragens da Companhia de Engenharia Hídrica e de Saneamento da Bahia (CERB). O acompanhamento desses empreendimentos está relacionado às diretrizes da Política Nacional de Segurança de Barragens, instituída pela Lei Federal nº 12.334/2010, que estabelece critérios para a gestão e o monitoramento da segurança dessas estruturas, considerando a categoria de risco e o dano potencial associado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A visita também promoveu a aproximação entre gestores municipais, equipes técnicas, Defesa Civil, Corpo de Bombeiros e representantes das comunidades. Durante as atividades, foram identificadas fragilidades e potencialidades locais relevantes para a proteção da saúde, como a organização comunitária, a atuação de lideranças, a mobilização social e a presença de serviços de saúde na rede territorial. As informações levantadas contribuirão para qualificar o planejamento municipal e subsidiar estratégias de prevenção, preparação e resposta diante de situações de emergência e desastres."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/e1611e68914c.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159697/vigilancia-em-saude-da-bahia-mapeia-vulnerabilidades-socioambientais-em-boa",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Municípios do NRS Centro-Leste.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Lembrar o ponto focal Vigidesastres do município (CIB nº 323)."
+   ]
+  }
+ },
+ {
+  "id": "sesab-lacen-semana-qualidade-2026",
+  "fonte": "sesab",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Secretaria da Saúde da Bahia",
+  "titulo": "Semana da Qualidade do LACEN/BA integra a rede estadual de laboratórios",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O LACEN/BA fez a Semana da Qualidade, de 14 a 18/12, em formato híbrido, com profissionais dos municípios da Rede Estadual de Laboratórios de Saúde Pública.",
+  "pontos": [
+   "Foco em qualidade e segurança dos resultados.",
+   "Participação de laboratórios municipais."
+  ],
+  "impacto": "Sem efeito direto nos municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Evento reuniu especialistas e profissionais de diferentes municípios para discutir aprimoramento dos processos, segurança dos resultados e melhoria contínua dos serviços de vigilância laboratorial na Bahia."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A qualidade dos exames laboratoriais é fundamental para orientar decisões clínicas, apoiar diagnósticos e subsidiar respostas oportunas às emergências em saúde pública. Com esse propósito, o Laboratório Central de Saúde Pública da Bahia (LACEN/BA) realizou, entre os dias 14 e 18 de dezembro de 2026, a Semana da Qualidade, iniciativa voltada ao fortalecimento dos processos laboratoriais e à qualificação dos serviços oferecidos à população baiana."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em formato híbrido, o evento promoveu a integração entre trabalhadores da unidade central e profissionais dos municípios que integram a Rede Estadual de Laboratórios de Saúde Pública (RELSP/BA). A programação reuniu especialistas de referência nacional e proporcionou momentos de atualização técnico-científica, compartilhamento de experiências e discussão de estratégias para aprimorar a qualidade dos serviços laboratoriais."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os debates abordaram a importância de manter o cuidado com o paciente como referência em todas as etapas do processo laboratorial, desde o recebimento e processamento das amostras até a emissão dos resultados. Também foram discutidos aspectos como padronização de procedimentos, biossegurança, controle de insumos e confiabilidade das análises, fatores essenciais para reduzir falhas e garantir resultados seguros e oportunos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre os temas da programação estiveram a garantia da qualidade, com destaque para avaliação externa, controle interno e validação de lotes; as boas práticas laboratoriais, incluindo procedimentos na área de microbiologia e produção de insumos; e a gestão integrada, com discussões sobre aquisição de materiais, biossegurança e gerenciamento de riscos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A dimensão humana dos processos de trabalho também ganhou espaço na programação. Questões como cultura justa, confiança entre equipes e aprendizagem institucional foram discutidas como elementos importantes para o fortalecimento de ambientes de trabalho seguros e comprometidos com a melhoria contínua. Nesse contexto, a análise de indicadores de desempenho e o tratamento de não conformidades foram apresentados como instrumentos para identificar oportunidades de aprimoramento e prevenir riscos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O encontro também valorizou as experiências e produções científicas dos próprios trabalhadores do LACEN/BA, destacando a contribuição da inovação interna e do intercâmbio de conhecimentos entre os laboratórios que compõem a rede estadual."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A programação segue até esta sexta-feira (18), evidenciando que a busca pela excelência na Vigilância Laboratorial é um compromisso coletivo e permanente. Com o aprimoramento da rede estadual e o engajamento de seus profissionais, o LACEN/BA segue consolidando uma cultura de qualidade, na qual cada etapa do trabalho técnico tem um propósito fundamental: assegurar resultados confiáveis e contribuir para uma assistência à saúde cada vez mais segura para a população baiana."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/994cdd973872.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159696/semana-da-qualidade-do-lacenba-consolida-praticas-laboratoriais-e",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Laboratórios municipais da rede estadual.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "sesab-hoeb-ortopedia-alta-complexidade",
+  "fonte": "sesab",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Secretaria da Saúde da Bahia",
+  "titulo": "Hospital Ortopédico do Estado da Bahia consolida procedimentos de alta complexidade no SUS",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Hospital Ortopédico do Estado da Bahia (HOEB), 100% SUS, soma mais de 33 mil cirurgias, 373 mil consultas e 168 mil atendimentos de reabilitação. É administrado pelo Einstein.",
+  "pontos": [
+   "586.782 exames laboratoriais e 214.964 de imagem.",
+   "Reconhecimento internacional e inovação."
+  ],
+  "impacto": "Sem efeito direto; a regulação de ortopedia é feita pelo Estado.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Procedimentos de alta complexidade, reconhecimento internacial e novas iniciativas de inovação e formação especializada marcam uma nova etapa da assistência"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Mais de 33 mil cirurgias, 373 mil consultas e 168 mil atendimentos de reabilitação. Os números dimensionam a atuação do Hospital Ortopédico do Estado da Bahia (HOEB), unidade 100% SUS da rede estadual de saúde, administrada pelo Einstein Hospital Israelita. Desde o início de suas atividades, o hospital vem ampliando o acesso da população a tratamentos especializados e incorporando procedimentos de alta complexidade à rede pública, com avanços que incluem técnicas inéditas, reconhecimento internacional e iniciativas de inovação assistencial."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os resultados refletem um trabalho contínuo de qualificação da assistência, apoiado na experiência do Einstein em gestão hospitalar, na aplicação de protocolos e boas práticas assistenciais e no desenvolvimento das equipes. Nesse período, a unidade também realizou 586.782 exames laboratoriais e 214.964 exames de imagem, consolidando uma estrutura que integra diagnóstico, tratamento cirúrgico e reabilitação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“O Hospital Ortopédico representa um avanço importante para a saúde pública da Bahia, ao ampliar o acesso da população a procedimentos especializados e tratamentos de alta complexidade pelo SUS. Os resultados demonstram o compromisso com o fortalecimento da rede pública e com uma assistência cada vez mais qualificada, capaz de oferecer à população baiana o que há de mais avançado na área da ortopedia”, destaca Roberta Santana, secretária da Saúde do Estado da Bahia."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Procedimentos inéditos ampliam possibilidades de tratamento pelo SUS"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre os avanços registrados em 2026 estão procedimentos que ampliaram as alternativas de tratamento ortopédico disponíveis na rede pública baiana. A equipe de cirurgia da mão realizou a primeira artroscopia de punho pelo SUS no estado, técnica minimamente invasiva utilizada no diagnóstico e tratamento de lesões articulares."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O hospital também realizou seu segundo transplante osteocondral, procedimento de alta complexidade que utiliza enxertos para reconstruir estruturas articulares. Outro marco foi a primeira reconstrução de tornozelo com enxerto de tendão de doador pelo SUS na Bahia. A cirurgia beneficiou uma paciente de 26 anos, vítima de um grave acidente de motocicleta em Caculé, no interior do estado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A ampliação da assistência também ocorreu por meio de ações concentradas de atendimento. Em um mutirão dedicado à cirurgia da mão, foram realizados 80 procedimentos em apenas três dias, com a participação de especialistas e médicos residentes."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Além dos avanços cirúrgicos, a unidade incorporou iniciativas voltadas à continuidade e à integralidade do cuidado. Entre elas estão o Atendimento da Dor, com abordagem multidisciplinar para pacientes com dores agudas e crônicas, e o projeto de telerreabilitação, que permite o acompanhamento por videoconferência e facilita o acesso à reabilitação para pacientes que vivem fora de Salvador."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Qualidade assistencial e formação de especialistas ganham reconhecimento internacional"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A qualificação dos serviços também se refletiu em importantes reconhecimentos. O HOEB foi credenciado como Centro Internacional de Treinamento da AO Trauma, iniciativa da AO Foundation voltada à formação de especialistas em ortopedia e traumatologia. Com a certificação, passou a integrar um grupo de apenas seis instituições brasileiras habilitadas a receber cirurgiões de diferentes países em programas internacionais de aperfeiçoamento."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na assistência intensiva, a UTI adulta conquistou o selo UTI Eficiente, concedido pela Epimed em parceria com a Associação de Medicina Intensiva Brasileira, após avaliação de indicadores de mais de 2.300 unidades do país. O hospital também recebeu o reconhecimento Committed to Care Excellence, do Institute for Healthcare Improvement (IHI), tornando-se uma das três instituições brasileiras com essa distinção pelo compromisso com a qualidade do cuidado à população idosa."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A formação de profissionais é outra frente de atuação da unidade. Em 2026, o hospital recebeu dez novos médicos residentes, chegando a 40 profissionais em formação. Entre eles, dois iniciaram especialização em Medicina Física e Reabilitação (Fisiatria), no segundo programa da especialidade na Bahia e terceiro da região Norte-Nordeste."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Práticas desenvolvidas no hospital também ganharam visibilidade internacional. Três iniciativas incorporadas à rotina assistencial foram selecionadas para apresentação no 26º Congresso Nacional de Pediatria, em Portugal. Os trabalhos abordam a qualidade do sono de crianças hospitalizadas, o uso de realidade virtual na reabilitação e os cuidados paliativos pediátricos para pacientes com uma condição genética rara."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "“Os avanços do Hospital Ortopédico refletem um trabalho contínuo de desenvolvimento das equipes e aprimoramento dos processos assistenciais, que combina a experiência do Einstein com o conhecimento dos profissionais que atuam na unidade. Essa troca de experiências, aliada à incorporação de protocolos e boas práticas, tem contribuído para ampliar as possibilidades de tratamento e fortalecer a qualidade e a segurança do cuidado oferecido à população”, afirma Roger Monteiro, diretor do HOEB."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Além da assistência, compromisso com a comunidade"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A atuação do hospital também se estende à humanização do cuidado e ao relacionamento com as comunidades do entorno. Em seu primeiro ano no HOEB, o Voluntariado Einstein realizou mais de 55 mil atendimentos a pacientes e acompanhantes, contribuindo para uma experiência de cuidado mais acolhedora."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No Cabula, bairro onde está localizado o hospital, o Einstein formou a segunda turma do Repórter Comunidades, iniciativa da Comunicação Institucional da organização que capacita jovens para levar informação confiável sobre saúde às comunidades de Salvador. Já o Projeto Saberes do Cabula, desenvolvido com a Associação Odeart, promoveu a aproximação com a cultura, a ancestralidade e os conhecimentos da comunidade local."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Outra iniciativa é o programa Territórios em Rede, desenvolvido pelo Einstein em conjunto com o Instituto para o Desenvolvimento do Investimento Social (IDIS), que oferece capacitação gratuita a organizações sociais do Cabula e de bairros vizinhos, contribuindo para fortalecer sua atuação nos territórios."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na área de sustentabilidade ambiental, o hospital encaminhou 16,5 toneladas de papelão para reciclagem entre janeiro e agosto de 2026 e destinou mais de 1,1 tonelada de garrafas PET ao reaproveitamento entre outubro de 2025 e agosto de 2026."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A experiência do HOEB demonstra como a colaboração entre os setores público e privado pode contribuir para qualificar a assistência no SUS. Ao compartilhar sua experiência em gestão, qualidade e segurança do cuidado e assistência especializada, o Einstein apoia o desenvolvimento de serviços e equipes capazes de incorporar avanços assistenciais e ampliar as possibilidades de tratamento para a população. Essa atuação também se conecta ao compromisso da organização com a promoção do acesso à saúde de qualidade e com o fortalecimento da saúde pública brasileira."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/7b82266a7d0f.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159694/hospital-publico-consolida-novos-caminhos-para-ortopedia-de-alta",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Pacientes que precisam de cirurgia ortopédica.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "conasems-1545-fiocruz-nota-tecnica-queimadas-amazonia",
+  "fonte": "conasems",
+  "data": "2026-12-18",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Fiocruz / Conasems",
+  "titulo": "Fiocruz publica nota técnica sobre queimadas na Amazônia e orientações aos gestores",
+  "tema": "Vigilância",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "A Fiocruz publicou nota técnica sobre a poluição do ar pelas queimadas na Amazônia, com orientações de proteção à saúde. A nota traz um plano de ações em 24 a 72 horas, 30 dias e 1 a 24 meses.",
+  "pontos": [
+   "Grupos de risco: crianças, gestantes, idosos e quem tem doença respiratória ou do coração.",
+   "Uso de máscara PFF2 ou N95 quando necessário.",
+   "Gestores devem preparar a rede, acompanhar vulneráveis pela APS e vigiar agravos respiratórios."
+  ],
+  "impacto": "Sem efeito direto na Bahia; vale como guia para períodos de fumaça.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O agravamento da poluição atmosférica provocada pelas queimadas e pelos incêndios florestais na Amazônia representa um importante desafio para a saúde pública brasileira. Diante desse cenário, a Fundação Oswaldo Cruz (Fiocruz) publicou a Nota Técnica “Queimadas na Amazônia: agravamento da poluição atmosférica e recomendações para proteção da saúde” , que reúne orientações para reduzir a exposição da população à fumaça e prevenir o agravamento de doenças respiratórias e cardiovasculares."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O documento destaca os riscos associados ao material particulado fino (MP2,5), que pode penetrar profundamente nos pulmões. Em Manaus (AM), dados de monitoramento registraram, em 17 de outubro de 2026, concentração média diária de 139 µg/m³, aproximadamente 9,3 vezes superior ao valor-guia de 15 µg/m³ recomendado pela Organização Mundial da Saúde (OMS)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre os grupos que exigem atenção especial estão crianças, gestantes, pessoas idosas e indivíduos com doenças respiratórias ou cardiovasculares, além de trabalhadores que exercem atividades ao ar livre. A nota recomenda reduzir a exposição à fumaça, restringir atividades externas em períodos críticos, utilizar máscaras PFF2 ou N95 quando necessário e adotar cuidados para melhorar a qualidade do ar em ambientes internos."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "Orientações para os gestores municipais"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Para os gestores municipais de saúde, a Fiocruz recomenda preparar a rede assistencial para possíveis aumentos na demanda por atendimentos, intensificar o acompanhamento de pessoas mais vulneráveis por meio da Atenção Primária à Saúde (APS) e fortalecer a vigilância dos agravos respiratórios e cardiovasculares. Também é importante avaliar as condições de ventilação das unidades de saúde, proteger a saúde dos trabalhadores e organizar estratégias de comunicação de riscos à população."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A nota técnica propõe ainda uma resposta intersetorial, envolvendo saúde, meio ambiente, educação, assistência social, trabalho e defesa civil. As medidas prioritárias estão organizadas em diferentes horizontes: ações imediatas, nas primeiras 24 a 72 horas; iniciativas de curto prazo, em até 30 dias; e ações de médio e longo prazo, de 1 a 24 meses, incluindo a ampliação do monitoramento da qualidade do ar e a incorporação dos riscos associados à fumaça aos planos de contingência."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Fiocruz ressalta que a proteção da saúde exige tanto medidas individuais quanto ações públicas coordenadas, considerando as desigualdades socioambientais e as necessidades específicas dos territórios mais expostos à fumaça."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/c687d02c4966.jpg"
+  ],
+  "link": "https://portal.conasems.org.br/noticias/1545",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Gestores municipais de saúde.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "conasems-1544-medalha-merito-oswaldo-cruz",
+  "fonte": "conasems",
+  "data": "2026-12-17",
+  "coletado": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Conasems",
+  "titulo": "Conasems recebe Medalha do Mérito Oswaldo Cruz em reconhecimento à atuação em defesa do SUS",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Conasems recebeu, em 17/12, a Medalha do Mérito Oswaldo Cruz, entregue por Lula e Padilha. Foram homenageadas 137 personalidades e instituições.",
+  "pontos": [
+   "Reconhecimento à defesa da gestão municipal do SUS.",
+   "Cerimônia no Palácio do Planalto."
+  ],
+  "impacto": "Sem efeito direto nos municípios atendidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Conselho Nacional de Secretarias Municipais de Saúde (Conasems) foi agraciado, nesta quinta-feira (17) com a Medalha do Mérito Oswaldo Cruz, uma das mais importantes condecorações do Governo Federal na área da saúde. A homenagem reconhece a contribuição da entidade para o fortalecimento do Sistema Único de Saúde (SUS) e para a defesa da gestão municipal."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A medalha foi entregue pelo presidente da República, Luiz Inácio Lula da Silva, e pelo ministro da Saúde, Alexandre Padilha, durante cerimônia realizada no Palácio do Planalto em Brasília (DF). Ao todo, 137 personalidades e instituições foram homenageadas por suas contribuições à saúde pública brasileira."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A conquista da Medalha reforça a importância da atuação tripartite na consolidação do SUS e de políticas públicas compreensivas na área da saúde em todo o país. Por meio do diálogo permanente entre governos federal, estadual e municipal, além de demais áreas do setor e da sociedade civil organizada, o Conasems segue  trabalhando para ampliar a capacidade de resposta dos serviços de saúde e garantir que as políticas públicas cheguem aos 5570 municípios."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/ed83295aa023.jpg"
+  ],
+  "link": "https://portal.conasems.org.br/noticias/1544_conasems-recebe-medalha-do-merito-oswaldo-cruz-em-reconhecimento-a-atuacao-em-defesa-do-sus",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Gestores municipais de saúde.",
+   "riscos": "Nenhum risco direto.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "id": "dou-inc-526-2026",
+  "fonte": "legis",
+  "data": "2026-12-18",
+  "coletado": "2026-12-18",
+  "tipo": "Portaria",
+  "numero": "Portaria INC nº 526",
+  "orgao": "Ministério da Saúde / Instituto Nacional de Cardiologia",
+  "titulo": "Torna pública a lista de 5 concluintes de mestrado profissional em Ciências Cardiovasculares do INC.",
+  "tema": "Gestão",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Torna pública a lista de cinco alunas concluintes do mestrado profissional em Ciências Cardiovasculares do Instituto Nacional de Cardiologia, para validação de registros acadêmicos e certificação. Assinada em 16/12/2026.",
+  "pontos": [
+   "Art. 1º Lista de 5 concluintes do mestrado profissional.",
+   "Art. 2º Vigência na data da publicação.",
+   "Assinada em 16 de dezembro de 2026; publicada no DOU de 18/12/2026 (página 377)."
+  ],
+  "impacto": "Sem efeito nos municípios atendidos. Não cita a Bahia.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PORTARIA INC Nº 526, DE 16 DE DEZEMBRO DE 2026"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Diretor Substituto do Instituto Nacional de Cardiologia do Ministério da Saúde, no uso de suas atribuições legais conferidas pela Portaria SE/MS nº. 346, de 18/04/2023, publicada no DOU nº. 76 de 20/04/2023, e a subdelegação de competência confe rida pela PT/CGRH/SAA/MS nº 1.041, de 30/10/2009, publicada no DOU nº. 209, de 03/11/2009, com base na Portaria MEC 609/2019 de 14/03/2019, publicada no DOU nº52 de 18/03/2019, resolve: "
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º. Tornar pública a listagem da aluna concluinte do curso de pós-graduação stricto sensu para o prosseguimento das atividades de validação de registros acadêmicos e certificação:"
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "Nome",
+     "CPF",
+     "Curso",
+     "Período",
+     "Processo SEI",
+     "Registro"
+    ],
+    "linhas": [
+     [
+      "FRANCINE KIMIE VAZ MARIYA",
+      "088.***.***-00",
+      "Mestrado profissional em Ciências Cardiovasculares",
+      "15/03/2023 a 08/04/2026",
+      "33409.010808/2024-47",
+      "0029"
+     ],
+     [
+      "EVELYN GOMES OSÓRIO",
+      "108.***.***-10",
+      "Mestrado profissional em Ciências Cardiovasculares",
+      "20/03/2024 a 15/05/2026",
+      "33409.010817/2024-38",
+      "0030"
+     ],
+     [
+      "TATIANA MELLO DA SILVA CAMPOS",
+      "087.***.***-41",
+      "Mestrado profissional em Ciências Cardiovasculares",
+      "16/03/2022 a 28/05/2026",
+      "33409.012465/2026-17",
+      "0031"
+     ],
+     [
+      "THAÍS RIBEIRO TAVARES DE OLIVEIRA MOLITERNO",
+      "418.***.***-09",
+      "Mestrado profissional em Ciências Cardiovasculares",
+      "20/03/2024 a 20/08/2026",
+      "33409.010858/2024-24",
+      "0032"
+     ],
+     [
+      "CRISTIANNE RAFAEL CAMPOS",
+      "101.***.***-00",
+      "Mestrado profissional em Ciências Cardiovasculares",
+      "19/03/2025 a 31/08/2026",
+      "33409.005801/2025-94",
+      "0033"
+     ]
+    ]
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º. Esta portaria entra em vigor na data de sua publicação."
+   },
+   {
+    "tipo": "assinatura",
+    "texto": "ALEXANDRE ROUGE FELIPE"
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "DOU de 18/12/2026, página 377 (PDF)",
+    "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=18/12/2026&jornal=515&pagina=377"
+   }
+  ],
+  "imagens": [],
+  "link": "https://portal.conasems.org.br/legislacao-diaria/2921_legislacao-diaria-nacional-18-de-dezembro-de-2026",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Sem valor informado para os municípios.",
+   "afetados": "Alunos do mestrado do INC.",
+   "riscos": "Nenhum risco.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
  }
 ]

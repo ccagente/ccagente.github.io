@@ -1,5 +1,47 @@
 [
  {
+  "data": "2026-12-18",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "O destaque do dia é a mpox na Bahia. A SESAB informa 79 casos confirmados até 16/12 (eram 25 no mesmo período de 2025) e São Sebastião do Passé aparece com 2 casos. Serrinha e Ilhéus estão entre os 36 municípios que recebem as primeiras doses da vacina; a Bahia recebe 1.000 doses e o público ainda é restrito (pessoas com HIV e imunossupressão grave). Os serviços devem notificar suspeitas em até 24 horas. Outro prazo é o Censo Nacional de Equipamentos Oncológicos (mamografia): gestores municipais devem responder até 16/01/2027, mesmo sem mamógrafo. O Mais Médicos abriu o 46º ciclo, com inscrições dos médicos até 26/12 e lista de municípios não informada. A CIT pactuou a Estratégia Lilás (R$ 36 mil por mês por serviço de referência 24 horas) e o e-SUS AF para medicamentos do câncer. Na Legislação Diária de 18/12 há só a Portaria INC nº 526 (lista de concluintes de mestrado), sem efeito nos municípios atendidos. O restante pode ficar de lado: malária, medula óssea, residências, Padilha e Medalha Oswaldo Cruz.",
+  "acoes": [
+   {
+    "texto": "Falar com a vigilância de São Sebastião do Passé, Serrinha e Ilhéus sobre mpox: notificação em até 24 horas e, em Serrinha e Ilhéus, o serviço que recebe as doses.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Até 19/12: seguir cobrando dos 10 municípios atendidos o envio da proposta e do plano de trabalho das emendas 2026 (cronograma prorrogado pelo FNS; decisão final até 28/12).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Até 16/01/2027: avisar os 10 municípios sobre o Censo Nacional de Equipamentos Oncológicos e definir quem responde por cada um.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Até 26/12: conferir no edital do 46º ciclo do Mais Médicos se algum município atendido tem vaga e divulgar aos médicos.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Verificar a versão do prontuário e-SUS APS usada em cada município (versão 6.0 já saiu) e acompanhar a portaria da Estratégia Lilás.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Nenhuma fonte falhou. A API do CONASEMS respondeu normalmente. A edição da Legislação Diária de 18/12 tinha só 1 ato no momento da coleta (10h); o restante do DOU pode entrar depois.",
+   "Sem resolução CIB nova (última segue a nº 330). Sem issues abertas com labels nova-fonte ou instagram-post. COSEMS-BA e FNS sem notícia nova."
+  ]
+ },
+ {
   "data": "2026-12-17",
   "hora": "10:30",
   "conferidas": 8,
