@@ -1,5 +1,44 @@
 [
  {
+  "data": "2026-12-19",
+  "hora": "10:15",
+  "conferidas": 8,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "Sábado de pouco movimento. Não há edição nova da Legislação Diária (a última é a de 18/12, já registrada) e a CIB segue na Resolução nº 330. O destaque é a entrega de 641 veículos do Novo PAC Saúde (R$ 206,1 milhões): 227 ambulâncias do SAMU 192 (R$ 69,7 milhões), 394 veículos do Caminhos da Saúde e 20 unidades odontológicas móveis. A notícia não traz a lista de municípios, então não dá para dizer se Serrinha, Ilhéus ou outro município atendido recebe algo. Ilhéus aparece na SESAB como ponto de saída de duas UTIs aéreas com gêmeos prematuros do Hospital Materno-Infantil, sem efeito financeiro para o município. Os prazos abertos continuam os de ontem: mpox (notificação em até 24 horas), Censo de mamografia até 16/01/2027 e inscrições do Mais Médicos até 26/12. O resto (agrotóxicos, guia de IA da Auditoria, covid, doulas) pode ficar de lado.",
+  "acoes": [
+   {
+    "texto": "Perguntar à SESAB ou na CIB se algum município atendido está na lista dos 641 veículos (SAMU, Caminhos da Saúde, UOM) e conferir pedidos em andamento.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Seguir cobrando mpox (notificação em 24 horas) em São Sebastião do Passé, Serrinha e Ilhéus.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Lembrar os gestores do Censo de mamografia, com resposta até 16/01/2027, e do Mais Médicos, com inscrições dos médicos até 26/12.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Pedir busca ativa de menores de 2 anos e idosos sem vacina de covid-19 em dia.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Sem issues abertas com labels nova-fonte ou instagram-post.",
+   "COSEMS-BA: última notícia em 16/12 (Prêmio Santa Dulce), já registrada.",
+   "FNS: sem notícia nova desde a Cartilha de Emendas 2027."
+  ]
+ },
+ {
   "data": "2026-12-18",
   "hora": "10:30",
   "conferidas": 8,

@@ -26710,5 +26710,340 @@
     "Só para conhecimento."
    ]
   }
+ },
+ {
+  "coletado": "2026-12-19",
+  "prazo": "",
+  "altera": "",
+  "anexos": [],
+  "municipios": [
+   "Ilhéus"
+  ],
+  "id": "sesab-159699-utis-aereas-gemeos-ilheus",
+  "fonte": "sesab",
+  "data": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "SESAB",
+  "titulo": "Duas UTIs aéreas levam gêmeos prematuros do Materno-Infantil de Ilhéus a Vitória da Conquista",
+  "tema": "Regulação",
+  "resumo": "Gêmeos nascidos com 29 semanas no Hospital Materno-Infantil Dr. Joaquim Sampaio, em Ilhéus, foram transferidos em duas UTIs aéreas para Vitória da Conquista. A Central de Regulação do Estado conseguiu vaga em menos de 24 horas.",
+  "pontos": [
+   "Parto prematuro de gestação gemelar de alto risco, mãe de Una.",
+   "Transferência na tarde de 17/12 pelo aeroporto de Ilhéus, com duas ambulâncias e duas UTIs aéreas.",
+   "Vaga aceita no Hospital Samur, em Vitória da Conquista, em menos de 24 horas.",
+   "O hospital tem 105 leitos, 10 de UTI neonatal e 25 semi-intensivos, e é referência regional em gestação de alto risco."
+  ],
+  "impacto": "Mostra que a regulação estadual funciona para casos neonatais de alto risco da região de Ilhéus. Não cria obrigação nem repasse para o município.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "No final da tarde desta quinta-feira (17), no Aeroporto Jorge Amado, em Ilhéus, duas ambulâncias e duas UTIs aéreas se prepararam para transportar dois recém-nascidos para Vitória da Conquista. Eram os gêmeos Luan e Levi, com menos de 24 horas de vida."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Filhos de Jaqueline e Lucas, moradores de Una (a 63 km de Ilhéus), os gêmeos nasceram no Hospital Materno-Infantil Dr. Joaquim Sampaio, unidade da Sesab administrada pela Fundação Estatal Saúde da Família (FESF-SUS). Com 29 semanas de gestação, Jaqueline sentiu as primeiras contrações no início da semana e foi internada. Na quarta-feira (16), o parto prematuro evoluiu."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A gestação era gemelar e de alto risco. Os médicos indicaram transferência para UTI, e os gêmeos foram inseridos na Central de Regulação do Estado. Menos de 24 horas depois, foram aceitos no Hospital Samur, em Vitória da Conquista. Os técnicos do hospital organizaram a operação e os planos de voo. Jaqueline permaneceu na unidade e deve receber alta."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O hospital tem 105 leitos de internação (10 de UTI neonatal, 25 semi-intensivos e 5 do Centro de Parto Normal Intra-hospitalar). É referência regional em partos de risco, gestação de alto risco e cuidados intensivos neonatais, e o único habilitado na Bahia para atender Povos Indígenas. Funciona 24 horas."
+   }
+  ],
+  "imagens": [
+   "data/img/727987b017ec.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159699/hospital-materno-infantil-e-sesab-mobilizam-duas-utis-aereas-para",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Não informado. O transporte aéreo foi custeado pelo Estado; nada indica custo para o município.",
+   "afetados": "Gestantes de alto risco e recém-nascidos de Ilhéus e de municípios vizinhos, como Una; equipe da regulação municipal.",
+   "riscos": "Falta de leito de UTI neonatal na região pode obrigar transferências longas.",
+   "acoes": [
+    "Conferir se a regulação de Ilhéus tem o fluxo de gestante de alto risco e neonatal atualizado com o Materno-Infantil."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-19",
+  "prazo": "",
+  "altera": "",
+  "anexos": [],
+  "municipios": [],
+  "id": "sesab-159702-para-2025-agrotoxicos-bahia",
+  "fonte": "sesab",
+  "data": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "SESAB",
+  "titulo": "Bahia cumpre 98,6% da meta de coleta no monitoramento de agrotóxicos em alimentos",
+  "tema": "Vigilância",
+  "resumo": "O relatório do ciclo 2025 do PARA (Anvisa) registra o menor índice de irregularidades em 12 anos. A Bahia cumpriu 98,6% da meta de coleta e análise de amostras.",
+  "pontos": [
+   "3.213 amostras de 13 alimentos vegetais, de 92 municípios de 25 estados e do DF.",
+   "81,4% satisfatórias: 51,3% sem resíduos e 30,1% com resíduos dentro do limite.",
+   "18,6% (598 amostras) com alguma não conformidade, o menor percentual desde 2013.",
+   "Bahia: 98,6% da meta de coleta e análise."
+  ],
+  "impacto": "Informação de vigilância sanitária estadual. Não há ação nem repasse para os municípios atendidos.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O relatório do ciclo de 2025 do Programa de Análise de Resíduos de Agrotóxicos em Alimentos (PARA), divulgado pela Anvisa, avaliou 3.213 amostras de 13 alimentos de origem vegetal, coletadas em 92 municípios de 25 estados e no Distrito Federal. Foi o menor índice de irregularidades dos últimos 12 anos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Segundo os dados, 81,4% das amostras foram satisfatórias: 51,3% sem resíduos detectáveis e 30,1% com resíduos dentro dos limites máximos permitidos. Já 18,6% (598 amostras) apresentaram alguma não conformidade, o menor percentual desde 2013."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A execução descentralizada nos estados é fundamental para a validade estatística do levantamento. A Bahia atingiu 98,6% da meta de coleta e análise de amostras no período, o que amplia a representatividade e apoia a rastreabilidade e a fiscalização junto ao setor produtivo."
+   }
+  ],
+  "imagens": [
+   "data/img/d99dbd1f490b.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159702/bahia-cumpre-986-da-meta-em-monitoramento-que-registra-menor-indice-de",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Não informado.",
+   "afetados": "Vigilância sanitária estadual e produtores de alimentos.",
+   "riscos": "Nenhum direto para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento da vigilância sanitária municipal."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-19",
+  "prazo": "",
+  "altera": "",
+  "anexos": [],
+  "municipios": [],
+  "id": "sesab-159703-guia-ia-auditoria-sus-ba",
+  "fonte": "sesab",
+  "data": "2026-12-18",
+  "tipo": "Publicação",
+  "numero": "",
+  "orgao": "SESAB - Auditoria do SUS/BA",
+  "titulo": "Auditoria do SUS/BA publica guia para o uso responsável de inteligência artificial",
+  "tema": "Gestão",
+  "resumo": "O guia traz regras de segurança da informação, proteção de dados e responsabilidade humana no uso de IA. Foi feito para a Auditoria, mas está aberto às unidades da Sesab e ao público.",
+  "pontos": [
+   "Define o que é permitido, condicionado ou não autorizado no uso de IA.",
+   "Trata de dados pessoais e sensíveis, verificação das respostas, transparência e supervisão humana.",
+   "Feito pela Auditoria do SUS/BA, pela CGTICS e pela Comissão de Integridade Pública."
+  ],
+  "impacto": "Pode servir de modelo para a política de uso de IA nas secretarias municipais. Não é norma obrigatória.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A Auditoria do SUS/BA disponibilizou para acesso público o Guia para o Uso Responsável da Inteligência Artificial na Auditoria do SUS/BA, voltado ao uso ético, seguro e responsável da tecnologia nas atividades técnicas e administrativas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O guia foi feito pela Auditoria, pela Coordenação-Geral de Gestão de Sistemas de TIC na Saúde (CGTICS) e pela Comissão de Integridade Pública (CIP). Apresenta situações práticas e critérios para identificar atividades permitidas, condicionadas ou não autorizadas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre os temas estão proteção de dados pessoais e sensíveis, verificação das informações produzidas por IA, transparência, supervisão humana e prevenção de riscos. Para o diretor Diego Aires, \"a inteligência artificial pode acelerar respostas, mas é a inteligência humana que deve garantir a qualidade das decisões\"."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O material é disponibilizado a todas as unidades da Sesab e à sociedade como referência de boas práticas."
+   }
+  ],
+  "imagens": [
+   "data/img/40b2622b43e5.jpg"
+  ],
+  "link": "https://www.ba.gov.br/saude/noticias/2026-12/159703/auditoria-do-sus-publica-guia-para-o-uso-responsavel-da-inteligencia",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Não informado.",
+   "afetados": "Gestores e equipes de TI e auditoria que usem IA.",
+   "riscos": "Uso de IA com dados pessoais de pacientes sem regra interna.",
+   "acoes": [
+    "Avaliar adaptar o guia como referência nas secretarias atendidas."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-19",
+  "prazo": "",
+  "altera": "",
+  "anexos": [],
+  "municipios": [],
+  "id": "ms-641-veiculos-novo-pac-saude-2026-12-18",
+  "fonte": "ms",
+  "data": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Ministério da Saúde entrega 641 veículos em 25 estados com R$ 206,1 milhões do Novo PAC Saúde",
+  "tema": "Investimento",
+  "resumo": "Entrega nacional de 394 veículos do Caminhos da Saúde (251 vans e 143 ambulâncias Tipo A), 227 ambulâncias do SAMU 192 e 20 unidades odontológicas móveis. Em Camaçari (BA) foram entregues 251 vans.",
+  "pontos": [
+   "Investimento total: R$ 206,1 milhões do Novo PAC Saúde.",
+   "SAMU 192: 227 ambulâncias, R$ 69,7 milhões, para 21 estados; 121 são renovação de frota.",
+   "Caminhos da Saúde: 302 veículos só para transporte de pacientes de radioterapia e hemodiálise.",
+   "20 unidades odontológicas móveis, cerca de R$ 8 milhões.",
+   "A lista de municípios beneficiados não aparece na notícia."
+  ],
+  "impacto": "A notícia não cita município atendido. Vale conferir com a SESAB se algum dos veículos vai para a região.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O ministro Alexandre Padilha realizou, nesta sexta-feira (18), em Sorocaba (SP), a entrega nacional de 641 veículos para a rede pública de saúde em 25 estados. Houve entrega simultânea em Camaçari (BA)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O investimento é de R$ 206,1 milhões do Novo PAC Saúde: 394 unidades do Caminhos da Saúde, 227 ambulâncias do SAMU 192 e 20 Unidades Odontológicas Móveis (UOM)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Em Sorocaba foram entregues 227 ambulâncias do SAMU e 143 ambulâncias Tipo A do Caminhos da Saúde. Em Camaçari, 251 vans para transporte de pacientes em atendimento especializado."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dos 394 veículos do Caminhos da Saúde, 302 são exclusivos para pacientes de radioterapia e hemodiálise. Estima-se 91 mil pacientes com indicação de radioterapia e mais de 31 mil em hemodiálise a mais de 50 km do serviço de referência. O programa recebeu R$ 1,4 bilhão para 3,3 mil veículos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As 227 ambulâncias do SAMU 192 vão a 21 estados (R$ 69,7 milhões): 121 renovam a frota, 105 são Unidades de Suporte Básico e uma é de Suporte Avançado. Desde 2023, foram entregues 2,2 mil."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "As 20 UOM custaram cerca de R$ 8 milhões. O Novo PAC Saúde soma R$ 36,9 bilhões em obras, equipamentos e veículos."
+   }
+  ],
+  "imagens": [
+   "data/img/f587811e01c6.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-entrega-641-veiculos-para-ampliar-acesso-ao-sus-em-25-estados",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "R$ 206,1 milhões no total (SAMU R$ 69,7 milhões; UOM cerca de R$ 8 milhões). Valor por município: não informado.",
+   "afetados": "Estados e municípios contemplados com ambulâncias, vans e UOM; pacientes de radioterapia e hemodiálise.",
+   "riscos": "Município que recebe veículo assume custo de manutenção, combustível e equipe.",
+   "acoes": [
+    "Perguntar à SESAB/CIB se Serrinha, Ilhéus ou outro município atendido está na lista de veículos.",
+    "Conferir pedidos de ambulância e UOM em andamento."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-19",
+  "prazo": "",
+  "altera": "",
+  "anexos": [],
+  "municipios": [],
+  "id": "ms-covid-vacinacao-criancas-idosos-2026-12-18",
+  "fonte": "ms",
+  "data": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Covid-19: Ministério reforça vacinação de crianças e idosos; cinco estados em alerta",
+  "tema": "Vigilância",
+  "resumo": "Nas últimas oito semanas, mais de 95% das crianças menores de 2 anos hospitalizadas por covid-19 não estavam vacinadas. O InfoGripe põe Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Tocantins em alerta.",
+  "pontos": [
+   "2.001 casos de SRAG por covid-19 em oito semanas; 933 em idosos e 523 em menores de 5 anos.",
+   "Mais de 90% dos idosos hospitalizados tinham a última dose há mais de um ano; o intervalo indicado é de seis meses.",
+   "A Bahia não está entre os estados em alerta.",
+   "Dados das últimas semanas são preliminares."
+  ],
+  "impacto": "Reforça a busca ativa de crianças pequenas e idosos para vacina de covid-19 na rotina das salas de vacina.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde destaca a importância da vacinação contra a covid-19, principalmente em crianças e idosos, que concentram a maioria das hospitalizações. Nas últimas oito semanas epidemiológicas, mais de 95% das crianças menores de 2 anos e mais de 90% das de 2 a 4 anos hospitalizadas, com informação vacinal válida, não estavam vacinadas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre os idosos, mais de 90% haviam recebido a última dose há mais de um ano. O intervalo recomendado é de seis meses."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Brasil registrou 2.001 casos de SRAG por covid-19 no período: 933 em pessoas com 65 anos ou mais e 523 em menores de 5 anos (447 em menores de 2 anos e 76 de 2 a 4 anos). Idosos e crianças pequenas somam cerca de 73% das hospitalizações."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na SE 42 (18 a 24/10) houve 109 casos e 7 óbitos; na SE 46 (15 a 21/11), 398 casos e 42 óbitos; na SE 49 (6 a 12/12), 86 casos e 2 óbitos. Dados preliminares."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Segundo o InfoGripe (Fiocruz), há tendência de alta e nível de alerta em Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Tocantins. Os imunizantes são gratuitos no SUS."
+   }
+  ],
+  "imagens": [
+   "data/img/f79da32f5c5b.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-reforca-importancia-da-vacinacao-de-criancas-e-idosos",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Não informado.",
+   "afetados": "Crianças menores de 5 anos e idosos; salas de vacina.",
+   "riscos": "Baixa cobertura vacinal pode elevar internações no verão.",
+   "acoes": [
+    "Pedir à imunização dos municípios atendidos busca ativa de menores de 2 anos e idosos sem dose em dia."
+   ]
+  }
+ },
+ {
+  "coletado": "2026-12-19",
+  "prazo": "",
+  "altera": "",
+  "anexos": [],
+  "municipios": [],
+  "id": "ms-estrategia-nacional-doulas-2026-12-18",
+  "fonte": "ms",
+  "data": "2026-12-18",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "SUS ganha Estratégia Nacional de Formação de Doulas, com primeiro edital pelo IFBA",
+  "tema": "Atenção primária",
+  "resumo": "O Ministério lançou a estratégia para formar doulas no SUS: 810 vagas em cursos livres e R$ 3,8 milhões iniciais. O primeiro edital, com 40 vagas, é feito com o Instituto Federal da Bahia.",
+  "pontos": [
+   "810 vagas de cursos livres em todas as regiões, investimento inicial de R$ 3,8 milhões.",
+   "IFBA: 40 vagas para estudantes e até 18 para docentes; edital até a primeira quinzena de janeiro de 2027.",
+   "Novo edital no primeiro semestre de 2027, com a Escola Politécnica Joaquim Venâncio.",
+   "Seleção com critérios inclusivos e afirmativos."
+  ],
+  "impacto": "Sem efeito financeiro direto nos municípios atendidos. Pode abrir vaga de formação para candidatas da Bahia.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde lançou em Brasília, nesta sexta-feira (18), a Estratégia Nacional de Formação de Doulas no SUS, para fortalecer a atuação das doulas na gestação, no parto, no nascimento e no puerpério, com cuidado humanizado e garantia de direitos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O primeiro edital sai por parceria com o Instituto Federal da Bahia (IFBA): 40 vagas para estudantes e até 18 para docentes. O curso é gratuito, as vagas são limitadas e o edital deve ser publicado até a primeira quinzena de janeiro de 2027."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "No primeiro semestre de 2027 está prevista a publicação de edital com novas vagas, por parceria com a Escola Politécnica Joaquim Venâncio."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Ao todo são 810 vagas em cursos livres, com investimento inicial de R$ 3,8 milhões. Os processos seletivos devem valorizar a trajetória comunitária, o notório saber e o vínculo com os territórios."
+   }
+  ],
+  "imagens": [
+   "data/img/4314adac2f93.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/sus-passa-a-ter-uma-estrategia-nacional-para-a-formacao-de-doulas-em-todo-o-territorio-nacional",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "R$ 3,8 milhões iniciais no país; por município, não informado.",
+   "afetados": "Gestantes, doulas e maternidades.",
+   "riscos": "Nenhum direto.",
+   "acoes": [
+    "Divulgar o edital do IFBA às doulas locais quando sair, em janeiro de 2027."
+   ]
+  }
  }
 ]
