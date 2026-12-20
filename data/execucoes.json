@@ -1,5 +1,43 @@
 [
  {
+  "data": "2026-12-20",
+  "hora": "10:07",
+  "conferidas": 8,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "sem novidade",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "sem novidade",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "Domingo sem publicação nova. A Legislação Diária do CONASEMS continua na edição de 18/12, já registrada, e não há edição de 19 ou 20/12. A CIB-BA segue na Resolução nº 330. As demais fontes (Ministério da Saúde, FNS, CONASEMS, COSEMS-BA e SESAB) não trazem nada além do que já está nas fichas de 18/12. Nenhum município atendido aparece em item novo. Os prazos abertos continuam os mesmos: inscrições do Mais Médicos até 26/12, Censo de mamografia até 16/01/2027 e notificação de mpox em até 24 horas. O destaque segue sendo a entrega de 641 veículos do Novo PAC Saúde (R$ 206,1 milhões), ainda sem lista de municípios.",
+  "acoes": [
+   {
+    "texto": "Perguntar à SESAB ou na CIB se algum município atendido está na lista dos 641 veículos (SAMU, Caminhos da Saúde, UOM) e conferir pedidos em andamento.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Seguir cobrando mpox (notificação em 24 horas) em São Sebastião do Passé, Serrinha e Ilhéus.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Lembrar os gestores do Censo de mamografia, com resposta até 16/01/2027, e do Mais Médicos, com inscrições dos médicos até 26/12.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Pedir busca ativa de menores de 2 anos e idosos sem vacina de covid-19 em dia.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Sem issues abertas com labels nova-fonte ou instagram-post.",
+   "Itens menores do MS (3 mil doses de mpox para São Paulo, curso de clima e saúde) e notícias institucionais de hospitais da SESAB de 18/12 ficaram de fora por não afetarem os municípios atendidos."
+  ]
+ },
+ {
   "data": "2026-12-19",
   "hora": "10:15",
   "conferidas": 8,
