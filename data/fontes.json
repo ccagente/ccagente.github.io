@@ -174,7 +174,7 @@
   "ativo": false,
   "categoria": "Municípios",
   "municipio": "Conceição do Coité",
-  "obs": "Não deu para ler: o portal do diário (diario.indap.org.br) não devolve as edições de Coité."
+  "obs": "Não deu para ler: o site do diário oficial não mostra as edições de Coité para o robô. Veja direto no site da prefeitura."
  },
  {
   "id": "do-ilheus",
@@ -185,7 +185,7 @@
   "ativo": false,
   "categoria": "Municípios",
   "municipio": "Ilhéus",
-  "obs": "Não deu para ler: o site da prefeitura bloqueia leitura automática (erro 403)."
+  "obs": "Não deu para ler: o site desta prefeitura não deixa o robô ler. Veja direto no site."
  },
  {
   "id": "noticias-municipios",
