@@ -26,10 +26,15 @@ a{color:inherit;text-decoration:none}
 button{font:inherit}
 :focus-visible{outline:2px solid var(--brand2);outline-offset:2px;border-radius:6px}
 
+/* Logo CC AGENTE: o símbolo da marca e a palavra AGENTE (as mesmas do CC Gestor) */
+.cc{--h:40px;display:flex;align-items:center;gap:calc(var(--h)*.117)}
+.cc img{height:var(--h);width:auto;display:block;flex:none}
+.cc .nm{height:calc(var(--h)*.3516);width:auto;flex:none;fill:#2F857E}
+.top .cc{--h:34px}
 /* Estrutura: barra lateral no computador, barra inferior no celular */
 .side{position:fixed;inset:0 auto 0 0;width:240px;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:20px 14px;z-index:10}
 .side .lg{padding:4px 8px 22px}
-.side .lg img{height:40px;display:block}
+.side .lg .cc{--h:44px}
 .side nav{display:flex;flex-direction:column;gap:2px}
 .side nav button{display:flex;align-items:center;justify-content:space-between;background:none;border:0;padding:10px 12px;border-radius:8px;color:var(--ink2);font-weight:500;cursor:pointer;text-align:left;min-height:42px}
 .side nav button:hover{background:var(--bg)}
@@ -48,7 +53,7 @@ main{max-width:1080px;margin:0 auto;padding:28px 32px 48px}
   .side{display:none}
   .wrap{margin-left:0;padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   .top{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10;background:var(--panel);border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top)) 16px 10px}
-  .top img{height:32px;display:block}
+  
   .top span{font-size:13px;color:var(--mut)}
   main{padding:18px 16px 32px}
   .bar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:10;background:var(--panel);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
@@ -261,6 +266,28 @@ td.n{text-align:right}
 .frm .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:640px){.frm .two{grid-template-columns:1fr}}
 .err{color:var(--mun);font-size:13.5px;min-height:1em}
+/* Seus municípios e assuntos */
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.mc{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--mun);border-radius:var(--r);padding:12px 14px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:6px;min-height:44px}
+.mc:hover{border-color:var(--soft);border-left-color:var(--mun)}
+.mc .hd{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.mc h3{font-size:15px;font-weight:600;margin:0;color:var(--ink)}
+.mc .n{font-size:13px;font-weight:600;color:var(--mun);white-space:nowrap}
+.mc .u{font-size:13px;color:var(--ink2);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;border-top:1px solid var(--line);padding-top:6px}
+.mc .u small{display:block;color:var(--mut);font-size:12.5px}
+.mc .f{font-size:13px;color:var(--mut)}
+.mc.z{background:transparent;box-shadow:none;border-style:dashed;border-left:1px dashed var(--line);min-height:0}
+.mc.z h3{color:var(--mut);font-weight:500}
+@media(max-width:640px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mc{padding:10px 12px}.mc .hd{flex-direction:column;gap:0}}
+.tabs a{flex:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink2);border-radius:8px;padding:0 12px;min-height:40px;font-size:13.5px;font-weight:500;white-space:nowrap}
+.tabs a .ct{font-size:12px;color:var(--mut)}
+.tabs a[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.tabs a[aria-pressed=true] .ct{color:#d0d5dd}
+.nota{background:var(--bbg);border:1px solid #b2ddff;color:var(--ink2);border-radius:var(--r);padding:12px 16px;font-size:14px;margin-bottom:8px}
+.nota a{color:var(--b);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.vt{border-top:1px solid var(--line);padding:4px 16px}
+.vt a{display:inline-flex;align-items:center;min-height:40px;font-size:13.5px;font-weight:600;color:var(--brand)}
+.side nav .gr{font-size:12px;font-weight:600;color:var(--soft);text-transform:uppercase;letter-spacing:.04em;padding:12px 12px 4px}
+.fl .o{grid-column:1/-1;font-size:12.5px;color:var(--mun)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 #print{display:none}
@@ -280,28 +307,52 @@ td.n{text-align:right}
 </head>
 <body>
 <aside class="side">
-  <div class="lg"><img src="logo.png" alt="CC Assessoria e Consultoria em Saúde Pública"></div>
+  <div class="lg"><span class="cc" role="img" aria-label="CC Agente"><img src="simbolo.png" alt=""><svg class="nm" viewBox="0 0 489 100" aria-hidden="true"><g transform="translate(0)"><path fill-rule="evenodd" d="M0 100V29.75A29.75 29.75 0 0 1 29.75 0H49.25A29.75 29.75 0 0 1 79 29.75V100H59.5V73H19.5V100ZM19.5 55H59.5V29.75A10.25 10.25 0 0 0 49.25 19.5H29.75A10.25 10.25 0 0 0 19.5 29.75Z"/></g><g transform="translate(91)"><path d="M79 29.37L79 29.75A29.75 29.75 0 0 0 49.25 0L29.75 0A29.75 29.75 0 0 0 0 29.75L0 70.25A29.75 29.75 0 0 0 29.75 100L49.25 100A29.75 29.75 0 0 0 79 70.25L79 47L59.5 47L59.5 70.25A10.25 10.25 0 0 1 49.25 80.5L29.75 80.5A10.25 10.25 0 0 1 19.5 70.25L19.5 29.75A10.25 10.25 0 0 1 29.75 19.5L49.25 19.5A10.25 10.25 0 0 1 59.5 29.75L59.5 40.63Z"/><path d="M43 45h36v17.5h-36Z"/></g><g transform="translate(183)"><path d="M0 0h19.5v100h-19.5Z"/><path d="M0 0h62v18.5h-62Z"/><path d="M0 41h56v18h-56Z"/><path d="M0 81h62v19h-62Z"/></g><g transform="translate(258)"><path d="M0 0H21.5L56.5 62.5V0H76V100H54.500L19.5 37.5V100H0Z"/></g><g transform="translate(344)"><path d="M0 0h73v18.5h-73Z"/><path d="M26.75 0h19.5v100h-19.5Z"/></g><g transform="translate(427)"><path d="M0 0h19.5v100h-19.5Z"/><path d="M0 0h62v18.5h-62Z"/><path d="M0 41h56v18h-56Z"/><path d="M0 81h62v19h-62Z"/></g></svg></span></div>
   <nav aria-label="Seções">
     <button data-v="hoje">Hoje <span class="ct" id="cHoje"></span></button>
-    <button data-v="pastas">Pastas <span class="ct" id="cPastas"></span></button>
+    <span class="gr">Assuntos</span>
+    <button data-v="a-legislacao">Legislação <span class="ct" id="c-legislacao"></span></button>
+    <button data-v="a-dinheiro">Dinheiro e prazos <span class="ct" id="c-dinheiro"></span></button>
+    <button data-v="a-noticias">Notícias <span class="ct" id="c-noticias"></span></button>
+    <button data-v="a-redes">Redes sociais <span class="ct" id="c-redes"></span></button>
+    <span class="gr">Ferramentas</span>
     <button data-v="prazos">Prazos <span class="ct" id="cPrazos"></span></button>
     <button data-v="busca">Busca</button>
+    <button data-v="pastas">Pastas por fonte <span class="ct" id="cPastas"></span></button>
     <button data-v="fontes">Fontes <span class="ct" id="cFontes"></span></button>
   </nav>
   <div class="ft"><b>CC Agente</b><span id="ftAt"></span></div>
 </aside>
 <div class="wrap">
-  <div class="top"><img src="logo.png" alt="CC Assessoria e Consultoria em Saúde Pública"><span id="topAt"></span></div>
+  <div class="top"><span class="cc" role="img" aria-label="CC Agente"><img src="simbolo.png" alt=""><svg class="nm" viewBox="0 0 489 100" aria-hidden="true"><g transform="translate(0)"><path fill-rule="evenodd" d="M0 100V29.75A29.75 29.75 0 0 1 29.75 0H49.25A29.75 29.75 0 0 1 79 29.75V100H59.5V73H19.5V100ZM19.5 55H59.5V29.75A10.25 10.25 0 0 0 49.25 19.5H29.75A10.25 10.25 0 0 0 19.5 29.75Z"/></g><g transform="translate(91)"><path d="M79 29.37L79 29.75A29.75 29.75 0 0 0 49.25 0L29.75 0A29.75 29.75 0 0 0 0 29.75L0 70.25A29.75 29.75 0 0 0 29.75 100L49.25 100A29.75 29.75 0 0 0 79 70.25L79 47L59.5 47L59.5 70.25A10.25 10.25 0 0 1 49.25 80.5L29.75 80.5A10.25 10.25 0 0 1 19.5 70.25L19.5 29.75A10.25 10.25 0 0 1 29.75 19.5L49.25 19.5A10.25 10.25 0 0 1 59.5 29.75L59.5 40.63Z"/><path d="M43 45h36v17.5h-36Z"/></g><g transform="translate(183)"><path d="M0 0h19.5v100h-19.5Z"/><path d="M0 0h62v18.5h-62Z"/><path d="M0 41h56v18h-56Z"/><path d="M0 81h62v19h-62Z"/></g><g transform="translate(258)"><path d="M0 0H21.5L56.5 62.5V0H76V100H54.500L19.5 37.5V100H0Z"/></g><g transform="translate(344)"><path d="M0 0h73v18.5h-73Z"/><path d="M26.75 0h19.5v100h-19.5Z"/></g><g transform="translate(427)"><path d="M0 0h19.5v100h-19.5Z"/><path d="M0 0h62v18.5h-62Z"/><path d="M0 41h56v18h-56Z"/><path d="M0 81h62v19h-62Z"/></g></svg></span><span id="topAt"></span></div>
   <main id="app"><p class="vazio">Carregando…</p></main>
 </div>
 <nav class="bar" aria-label="Seções">
-  <button data-v="hoje">Hoje</button><button data-v="pastas">Pastas</button><button data-v="prazos">Prazos</button><button data-v="busca">Busca</button><button data-v="fontes">Fontes</button>
+  <button data-v="hoje">Hoje</button><button data-v="assuntos">Assuntos</button><button data-v="prazos">Prazos</button><button data-v="busca">Busca</button><button data-v="fontes">Fontes</button>
 </nav>
 <div id="print"></div>
 <script>
 {
-const MUN=["Conceição do Coité","Serrinha","Itiruçu","Ubatã","Ilhéus","Itacaré","Buritirama","Uruçuca","Passe","Serra Preta"];
-const TEMAS=["Todos","Municípios","Financiamento","Prestação de contas","Atenção Primária","Saúde digital","Gestão","Planejamento"];
+// Lista de reserva. A lista que vale vem do CC Gestor (rota pública municipios); se ela não responder, fica esta.
+const MUN0=["Conceição do Coité","Serrinha","Itiruçu","Ubatã","Ilhéus","Itacaré","Buritirama","Uruçuca","São Sebastião do Passé","Serra Preta"];
+const API_MUN="https://xafsjtnsuqsgxbfopgvq.supabase.co/functions/v1/api/municipios";
+let MUN=MUN0;
+const sa=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+const ehMun=s=>MUN.some(m=>sa(m)===sa(s));
+const cita=(f,m)=>(f.municipios||[]).some(x=>sa(x)===sa(m));
+// Assuntos: [endereço, nome, explicação]. A mesma regra está em ferramentas/assunto.py; mudou aqui, mude lá.
+const ASS=[["legislacao","Legislação","Portarias, resoluções, decretos, leis e notas técnicas"],["dinheiro","Dinheiro e prazos","Prazos, consultas, editais, adesões, repasses e emendas"],["noticias","Notícias","Notícias e publicações das fontes"],["redes","Redes sociais","Posts do Instagram enviados pela equipe"]];
+const NORMAS=["portaria","resolucao cib","resolucao","nota tecnica","decreto","lei","instrucao normativa","deliberacao"];
+const DINTIPO=["consulta publica","edital","chamamento","chamamento publico","adesao"],DINTEMA=["financiamento","emendas","investimento"];
+function assuntoDe(f){
+  if(ASS.some(a=>a[1]===f.assunto))return f.assunto;
+  const t=sa(f.tipo);
+  if(f.fonte==="ig"||t==="post"||t==="video")return"Redes sociais";
+  if(f.prazo||DINTIPO.includes(t))return"Dinheiro e prazos";
+  if(NORMAS.includes(t))return"Legislação";
+  if(DINTEMA.includes(sa(f.tema)))return"Dinheiro e prazos";
+  return"Notícias";
+}
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const url=u=>/^https:\/\//.test(u||"")?esc(u):"#";
 const imgu=u=>/^(https:\/\/|data\/img\/)/.test(u||"")?String(u).replace(/["'()\\\s]/g,encodeURIComponent):"";
@@ -312,9 +363,9 @@ const dt=s=>{if(!s)return"";const[a,m,d]=s.split("-");return`${d}/${m}/${a}`};
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const HOJE=iso(new Date());
 const dias=s=>Math.round((new Date(s+"T12:00")-new Date(HOJE+"T12:00"))/864e5);
-let F=[],FON=[],EX=[],tema="Todos";
+let F=[],FON=[],EX=[],mostrar=40;
 const fonte=id=>FON.find(f=>f.id===id)||{nome:id,id};
-const temMun=f=>(f.municipios||[]).length>0;
+const temMun=f=>(f.municipios||[]).some(ehMun);
 const aberto=f=>f.prazo&&f.prazo>=HOJE;
 const foto=f=>imgu((f.imagens||[])[0]);
 const app=document.getElementById("app");
@@ -336,15 +387,40 @@ const lv=f=>f.analise&&NVL[f.analise.nivel]?f.analise.nivel:"Baixo";
 const nv=f=>`<span class="nv ${lv(f)}">${NVL[lv(f)]}</span>`;
 const NV={Alto:3,"Médio":2,Baixo:1};
 const lista=(a,q)=>`<div class="list">${a.map(f=>item(f,q)).join("")}</div>`;
-const filtraTema=a=>tema==="Todos"?a:tema==="Municípios"?a.filter(temMun):a.filter(f=>f.tema===tema);
+// dentro de cada assunto: primeiro o que cita município atendido, depois nível (Alto, Médio, Baixo), depois data
+const ordAss=a=>[...a].sort((x,y)=>(temMun(y)-temMun(x))||((NV[lv(y)]||0)-(NV[lv(x)]||0))||(y.data||"").localeCompare(x.data||""));
+const doAss=(a,n)=>a.filter(f=>assuntoDe(f)===n);
+const compacta=a=>`<div class="list">${a.map(f=>`<a class="cp" href="#f-${esc(f.id)}"><span class="n">${esc(fonte(f.fonte).nome)}</span><span class="t">${esc(f.titulo)}</span></a>`).join("")}</div>`;
+function seusMun(base){
+  const d=new Date(HOJE+"T12:00");d.setDate(d.getDate()-30);const lim=iso(d);
+  const cs=MUN.map(m=>({m,it:ord(base.filter(f=>cita(f,m)&&(f.coletado||f.data||"")>=lim))})).sort((a,b)=>(b.it.length>0)-(a.it.length>0));
+  return `<div class="sec m">Seus municípios <span class="ct">o que citou cada um nos últimos 30 dias</span></div><div class="mgrid">${cs.map(({m,it})=>it.length?
+    `<a class="mc" href="#m-${encodeURIComponent(m)}"><div class="hd"><h3>${esc(m)}</h3><span class="n">${plural(it.length,"ficha","fichas")}</span></div>${it.slice(0,2).map(f=>`<span class="u"><small>${dt(f.data)} · ${esc(assuntoDe(f))}</small>${esc(f.titulo)}</span>`).join("")}</a>`:
+    `<a class="mc z" href="#m-${encodeURIComponent(m)}"><div class="hd"><h3>${esc(m)}</h3></div><span class="f">Nada novo</span></a>`).join("")}</div>`;
+}
+const abas=s=>`<div class="tabs" role="group" aria-label="Assuntos">${ASS.map(([k,n])=>`<a href="#a-${k}" aria-pressed="${k===s}">${n} <span class="ct">${doAss(F,n).length}</span></a>`).join("")}</div>`;
+function assunto(slug){
+  const [k,n,d]=ASS.find(a=>a[0]===slug)||ASS[0];localStorage.setItem("ultAssunto",k);
+  const it=ordAss(doAss(F,n));
+  return `<div class="ph"><div><h1>${n}</h1><p>${esc(d)} · ${plural(it.length,"ficha","fichas")}</p></div>${it.length?`<button class="btn o" id="pdfAss">PDF de ${n}</button>`:""}</div>
+  ${abas(k)}
+  ${k==="redes"?`<div class="nota">O agente não procura posts no Instagram sozinho. Só entra aqui o post que alguém da equipe enviar em <a href="#fontes">Fontes, no quadro Enviar post do Instagram</a>.</div>`:""}
+  ${seusMun(it)}
+  <div class="sec">Todas as fichas <span class="ct">primeiro as que citam seus municípios</span></div>
+  ${it.length?lista(it.slice(0,mostrar))+(it.length>mostrar?`<div style="text-align:center;margin-top:12px"><button class="btn o" id="mais">Mostrar mais ${Math.min(40,it.length-mostrar)} de ${it.length-mostrar}</button></div>`:""):'<div class="list"><p class="vazio">Nada neste assunto ainda.</p></div>'}`;
+}
+function municipio(m){
+  const it=F.filter(f=>cita(f,m));
+  return `<button class="back" data-back>← Voltar</button>
+  <div class="ph"><div><h1>${esc(m)}</h1><p>${it.length?plural(it.length,"ficha cita","fichas citam")+" este município, separadas por assunto.":"Nenhuma ficha cita este município até agora."}</p></div>${it.length?`<button class="btn o" id="pdfMun">PDF do município</button>`:""}</div>
+  ${it.length?ASS.map(([k,n])=>{const g=ordAss(doAss(it,n));return g.length?`<div class="sec">${n} <span class="ct">${g.length}</span></div>${lista(g)}`:""}).join(""):'<div class="list"><p class="vazio">Quando uma fonte citar este município, a ficha aparece aqui.</p></div>'}`;
+}
 
 function hoje(){
   const ult=EX[0];const dia=ult?ult.data:HOJE;const d=new Date(dia+"T12:00");
-  const novas=ord(F.filter(f=>f.coletado===dia));const vis=filtraTema(novas);
+  const novas=ord(F.filter(f=>f.coletado===dia));
   const byNv=a=>[...a].sort((x,y)=>(NV[y.analise?.nivel]||0)-(NV[x.analise?.nivel]||0));
-  const mun=byNv(vis.filter(temMun)),resto=byNv(vis.filter(f=>!temMun(f)));
   const nAb=F.filter(aberto).length;
-  const temas=["Todos",...(novas.some(temMun)?["Municípios"]:[]),...[...new Set(novas.map(f=>f.tema))].sort((a,b)=>novas.filter(f=>f.tema===b).length-novas.filter(f=>f.tema===a).length)];
   const hr=new Date().getHours(),sau=hr<12?"Bom dia":hr<18?"Boa tarde":"Boa noite";
   const dd=x=>x.split("-").reverse().slice(0,2).join("/"),falta=x=>Math.round((new Date(x+"T12:00")-new Date(HOJE+"T12:00"))/864e5);
   const alto=byNv(novas).filter(f=>f.analise?.nivel==="Alto");
@@ -360,8 +436,10 @@ function hoje(){
     ...(semEf?[`<li class="ps"><span class="pl">Para conhecimento</span>${plural(semEf,"publicação","publicações")} sem efeito para seus municípios. Estão separadas mais abaixo.</li>`]:[])];
   const tar=[...(ult?.acoes||[])].sort((a,b)=>(NV[b.nivel]||0)-(NV[a.nivel]||0));
   return `<section class="ola"><div class="ola-t"><div><p class="ola-d">${SEM[d.getDay()]}, ${d.getDate()} de ${MES[d.getMonth()]} de ${d.getFullYear()}${ult?` · fontes lidas às ${esc(ult.hora)}`:""}</p>
-  <h1>${sau}, Arthur. Seja bem-vindo.</h1><p class="ola-l">O que tem para hoje:</p></div>
-  ${novas.length?`<button class="btn o" id="pdfDia">Gerar PDF do dia</button>`:""}</div>
+  <h1>${sau}, Arthur. Seja bem-vindo.</h1></div>
+  ${novas.length?`<button class="btn o" id="pdfDia">Gerar PDF do dia</button>`:""}</div></section>
+  ${seusMun(F)}
+  <section class="ola" style="margin-top:20px"><p class="ola-l" style="margin:0">O que tem para hoje:</p>
   ${pauta.length?`<ol class="pauta">${pauta.join("")}</ol>`:`<p class="ola-l">Nada novo nas fontes hoje. Pode seguir com a agenda.</p>`}
   ${tar.length?`<h2 class="tt">Suas tarefas de hoje <span>${tar.length}</span></h2><ul class="tf">${tar.map((a,k)=>{const key="feito-"+dia+"-"+k,ok=localStorage.getItem(key);
     return `<li class="${ok?"ok":""}"><label><input type="checkbox" data-k="${key}" ${ok?"checked":""} onchange="localStorage.setItem(this.dataset.k,this.checked?'1':'');this.closest('li').classList.toggle('ok',this.checked)"><span>${esc(a.texto)}</span></label><span class="nv ${esc(a.nivel)}">${esc(NVL[a.nivel]||a.nivel)}</span></li>`}).join("")}</ul>`:""}
@@ -373,14 +451,14 @@ function hoje(){
     <a class="kpi p" href="#prazos"><span>Prazos em aberto</span><b>${nAb}</b></a>
     <div class="kpi"><span>Fontes conferidas</span><b>${ult?esc(ult.conferidas):0}</b></div>
   </div>
-  <div class="sec">Tudo o que chegou</div>
-  ${novas.length?`<div class="tabs" role="group" aria-label="Filtrar por tema">${temas.map(t=>`<button aria-pressed="${t===tema}" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>`:""}
-  ${!vis.length?`<div class="list"><p class="vazio">${novas.length?"Nada neste filtro.":"Sem novidades relevantes hoje."}</p></div>`:""}
-  ${[["Alto","Importantes","Pedem ação ou mexem com recursos dos municípios"],["Médio","Notificações","Para acompanhar e repassar"],["Baixo","Demais","Para conhecimento, sem efeito direto"]].map(([k,t,d])=>{
-    const g=vis.filter(f=>lv(f)===k).sort((x,y)=>(temMun(y)-temMun(x))||(x.fonte||"").localeCompare(y.fonte||""));if(!g.length)return"";
-    const fs=[...new Set(g.map(f=>fonte(f.fonte).nome))];
-    return `<details class="pst c-${k}"><summary><span class="pt"><b>${t}</b><span class="pn">${g.length}</span></span><span class="pd">${esc(d)} · ${esc(fs.slice(0,3).join(", "))}${fs.length>3?` e mais ${fs.length-3}`:""}</span></summary>
-    ${k==="Baixo"?`<div class="list">${g.map(f=>`<a class="cp" href="#f-${esc(f.id)}"><span class="n">${esc(fonte(f.fonte).nome)}</span><span class="t">${esc(f.titulo)}</span></a>`).join("")}</div>`:lista(g)}</details>`}).join("")}
+  <div class="sec">Tudo o que chegou hoje, por assunto</div>
+  ${!novas.length?'<div class="list"><p class="vazio">Sem novidades relevantes hoje.</p></div>':""}
+  ${ASS.map(([k,n,d])=>{const g=ordAss(doAss(novas,n));
+    const cor=!g.length?"av":g.some(f=>lv(f)==="Alto")?"Alto":g.some(f=>lv(f)==="Médio")?"Médio":"Baixo";
+    const fortes=g.filter(f=>temMun(f)||lv(f)!=="Baixo"),fracas=g.filter(f=>!fortes.includes(f));
+    return `<details class="pst c-${cor}"${g.some(temMun)?" open":""}><summary><span class="pt"><b>${n}</b><span class="pn">${g.length}</span></span><span class="pd">${g.length?esc(d):"Nada novo hoje"}${g.some(temMun)?" · cita seus municípios":""}</span></summary>
+    ${fortes.length?lista(fortes):""}${fracas.length?`<div class="vt"><b style="font-size:13px;color:var(--mut)">Para conhecimento</b></div>${compacta(fracas)}`:""}
+    <div class="vt"><a href="#a-${k}">Ver tudo de ${n}</a></div></details>`}).join("")}
   ${ult&&ult.avisos&&ult.avisos.length?`<details class="pst c-av"><summary><span class="pt"><b>Avisos da coleta</b><span class="pn">${ult.avisos.length}</span></span><span class="pd">Fontes que falharam ou mudaram</span></summary><div class="avisos"><ul>${ult.avisos.map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div></details>`:""}`;
 }
 function pzRow(f){
@@ -389,8 +467,8 @@ function pzRow(f){
   <div><h3>${esc(f.titulo)}</h3><div class="f">${esc(fonte(f.fonte).nome)} · ${esc(f.tipo)}</div></div>
   <span class="r">${n===0?"Vence hoje":n===1?"Vence amanhã":`Faltam ${n} dias`}</span></a>`;
 }
-const CATS=["Federal","Bahia","Entidades","Instagram","Outros"];
-const CATD={Federal:"Ministério da Saúde, órgãos e sistemas federais",Bahia:"Estado da Bahia e municípios baianos",Entidades:"Conselhos e entidades de gestores",Instagram:"Perfis acompanhados no Instagram",Outros:"Outras fontes"};
+const CATS=["Municípios","Federal","Bahia","Entidades","Instagram","Outros"];
+const CATD={"Municípios":"Diários oficiais e notícias dos municípios atendidos",Federal:"Ministério da Saúde, órgãos e sistemas federais",Bahia:"Estado da Bahia e municípios baianos",Entidades:"Conselhos e entidades de gestores",Instagram:"Perfis acompanhados no Instagram",Outros:"Outras fontes"};
 const CNT=it=>({a:it.filter(x=>lv(x)==="Alto").length,m:it.filter(x=>lv(x)==="Médio").length,b:it.filter(x=>lv(x)==="Baixo").length});
 const legenda=`<div class="leg"><span><i class="Alto"></i>Importante</span><span><i class="Médio"></i>Notificação</span><span><i class="Baixo"></i>Demais</span></div>`;
 function pastas(){
@@ -417,7 +495,7 @@ function pasta(id){
   const top=[...it].sort((a,b)=>(NV[b.analise?.nivel]||0)-(NV[a.analise?.nivel]||0)||(b.data||"").localeCompare(a.data||"")).filter(x=>x.analise&&x.analise.nivel!=="Baixo").slice(0,3);
   const acoes=it.flatMap(x=>(x.analise?.acoes||[]).map(a=>({a,x}))).filter(o=>o.x.analise.nivel!=="Baixo"||aberto(o.x)).slice(0,6);
   let resumo=it.length?`${esc(f.nome)} tem ${plural(it.length,"publicação relevante","publicações relevantes")} no fichário, ${m30} nos últimos 30 dias. `+(al+md?`${plural(al+md,"pede atenção","pedem atenção")} (${al} de impacto alto, ${md} de impacto médio). `:"Nenhuma com impacto alto ou médio até agora. ")+(pz.length?`${plural(pz.length,"prazo continua aberto","prazos continuam abertos")}.`:"Sem prazos em aberto."):"Nenhuma publicação relevante desta fonte até agora.";
-  return `<button class="back" data-back>← Pastas</button>
+  return `<button class="back" data-back>← Voltar</button>
   <div class="ph"><div><h1>${esc(f.nome)}</h1><p>${esc(f.categoria||"")} · ${esc(f.foco||"")}${st?` · última leitura: ${esc(st)}`:""}</p></div>
   <div style="display:flex;gap:8px;flex-wrap:wrap">${it.length?`<button class="btn o" id="pdfPasta">PDF da pasta</button>`:""}<a class="btn o" href="${url(f.url)}" target="_blank" rel="noopener">Abrir o site</a></div></div>
   <div class="kpis"><div class="kpi"><span>Fichas</span><b>${it.length}</b></div><div class="kpi"><span>Últimos 30 dias</span><b>${m30}</b></div>
@@ -436,7 +514,7 @@ const REPO="ccagente/ccagente.github.io";
 function fontes(){
   const ult=EX[0];const st=ult&&ult.status||{};
   const lab=s=>s==="ok"?["ok","Lida, com novidade"]:s==="falhou"?["falhou","Falhou na última leitura"]:s?["sem","Lida, sem novidade"]:["sem","Ainda não lida"];
-  return `<div class="ph"><div><h1>Fontes acompanhadas</h1><p>${plural(FON.filter(f=>f.ativo).length,"fonte ativa","fontes ativas")}${ult?` · última coleta em ${dt(ult.data)} às ${esc(ult.hora)}`:""}</p></div></div>
+  return `<div class="ph"><div><h1>Fontes acompanhadas</h1><p>${plural(FON.filter(f=>f.ativo).length,"fonte ativa","fontes ativas")}${ult?` · última coleta em ${dt(ult.data)} às ${esc(ult.hora)}`:""}</p></div><a class="btn o" href="#pastas">Ver pastas por fonte</a></div>
   <form class="frm" id="frmF" novalidate><h2>Adicionar nova fonte</h2>
   <p>O pedido vai para o GitHub do sistema. Na coleta seguinte, o agente cria a pasta e busca o que a fonte publicou nos últimos 30 dias.</p>
   <div class="two"><label>Nome da fonte<input id="fNome" required placeholder="Ex.: Secretaria de Saúde de Serrinha"></label>
@@ -445,11 +523,12 @@ function fontes(){
   <label>O que acompanhar<input id="fFoco" placeholder="Ex.: portarias, editais, prazos"></label></div>
   <div class="err" id="fErr" role="alert"></div><div><button class="btn" type="submit">Enviar pedido de nova fonte</button></div></form>
   <form class="frm" id="frmIg" novalidate><h2>Enviar post do Instagram</h2>
-  <p>Cole o link de um post ou reel. Na coleta seguinte, o agente lê a legenda e a imagem e monta a ficha com o impacto.</p>
+  <p>O agente não procura posts no Instagram sozinho. Só entra o post que alguém colar aqui. Na coleta seguinte, o agente lê a legenda e a imagem e monta a ficha com o impacto.</p>
   <label>Link do post<input id="igUrl" type="url" required placeholder="https://www.instagram.com/p/..."></label>
   <div class="err" id="igErr" role="alert"></div><div><button class="btn" type="submit">Enviar post</button></div></form>
   ${CATS.map(c=>{const g=FON.filter(f=>(f.categoria||"Outros")===c);if(!g.length)return"";
     return `<div class="sec">${esc(c)} <span class="ct">${g.length}</span></div><div class="list">${g.map(f=>{const[k,t]=lab(st[f.id]);
+    if(!f.ativo)return `<div class="fl"><h3>${esc(f.nome)}</h3><span class="st falhou">Não dá para ler</span><span class="u">${esc(f.url)}</span>${f.obs?`<span class="o">${esc(f.obs)}</span>`:""}</div>`;
     return `<a class="fl" href="#p-${esc(f.id)}"><h3>${esc(f.nome)}</h3><span class="st ${k}">${t}</span><span class="u">${esc(f.url)}</span></a>`}).join("")}</div>`}).join("")}`;
 }
 function novaFonte(e){
@@ -481,7 +560,7 @@ function integra(bl){
     if(b.tipo==="lista")return`<ul>${(b.itens||[]).map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`;
     if(b.tipo==="imagem"){const s=imgu(b.src);return s?`<figure style="margin:14px 0"><img src="${s}" alt="${esc(b.legenda)}" style="width:100%;border-radius:8px"><figcaption style="font-size:12.5px;color:var(--mut)">${esc(b.legenda)}</figcaption></figure>`:""}
     if(b.tipo==="tabela")return`<div class="tbw"><table><thead><tr>${(b.cabecalho||[]).map(c=>`<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${(b.linhas||[]).map(l=>
-      `<tr${l.some(c=>MUN.includes(c))?' class="hl"':""}>${l.map(c=>`<td${/^[\d.,]+$/.test(c)?' class="n"':""}>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+      `<tr${l.some(c=>ehMun(c))?' class="hl"':""}>${l.map(c=>`<td${/^[\d.,]+$/.test(c)?' class="n"':""}>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
     return`<p>${esc(b.texto)}</p>`;
   }).join("");
 }
@@ -536,13 +615,18 @@ function pdf(titulo,itens,extra){
 }
 function rota(){
   const h=decodeURIComponent(location.hash.slice(1))||"hoje";let v=h,html;
+  if(h!==rota.ult){mostrar=40;rota.ult=h}
   if(h.startsWith("f-")){html=ficha(h.slice(2));v=""}
   else if(h.startsWith("p-")){html=pasta(h.slice(2));v="pastas"}
+  else if(h.startsWith("m-")){html=municipio(h.slice(2));v=""}
+  else if(h.startsWith("a-")){const k=(ASS.find(a=>a[0]===h.slice(2))||ASS[0])[0];html=assunto(k);v="a-"+k}
   else{v={hoje:1,pastas:1,prazos:1,busca:1,fontes:1}[h]?h:"hoje";html=({hoje,pastas,prazos,busca,fontes})[v]()}
-  app.innerHTML=html;window.scrollTo(0,0);
-  document.querySelectorAll("[data-v]").forEach(b=>{const on=b.dataset.v===v;b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});
+  app.innerHTML=html;if(!rota.manter)window.scrollTo(0,0);
+  document.querySelectorAll("[data-v]").forEach(b=>{const on=b.dataset.v===v||(b.dataset.v==="assuntos"&&v.startsWith("a-"));b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});
   app.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>history.length>1?history.back():location.hash="hoje");
-  app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{tema=b.dataset.t;const y=scrollY;rota();scrollTo(0,y)});
+  const ms=document.getElementById("mais");if(ms)ms.onclick=()=>{mostrar+=40;rota.manter=1;rota();rota.manter=0};
+  const pa=document.getElementById("pdfAss");if(pa)pa.onclick=()=>{const n=(ASS.find(a=>"a-"+a[0]===v)||ASS[0])[1];pdf(n,ordAss(doAss(F,n)))};
+  const pm=document.getElementById("pdfMun");if(pm)pm.onclick=()=>{const m=h.slice(2);pdf("Município: "+m,ordAss(F.filter(f=>cita(f,m))))};
   const q=document.getElementById("q");if(q){q.oninput=()=>filtra(q.value);q.focus()}
   const pd=document.getElementById("pdfDia");if(pd)pd.onclick=()=>{const u=EX[0];const dia=u?.data;pdf("Relatório do dia "+dt(dia),ord(F.filter(f=>f.coletado===dia)),u&&u.analise?`<p><b>Análise do dia.</b> ${esc(u.analise)}</p>${(u.acoes||[]).length?`<ol>${u.acoes.map(a=>`<li>[${esc(a.nivel)}] ${esc(a.texto)}</li>`).join("")}</ol>`:""}<hr>`:"")};
   const pp=document.getElementById("pdfPasta");if(pp)pp.onclick=()=>{const id=h.slice(2);pdf("Pasta: "+fonte(id).nome,ord(F.filter(f=>f.fonte===id)))};
@@ -552,16 +636,20 @@ function rota(){
     window.open(`https://github.com/${REPO}/issues/new?labels=instagram-post&title=${encodeURIComponent("Post do Instagram")}&body=${encodeURIComponent(u)}`,"_blank","noopener")};
   const pf=document.getElementById("pdfF");if(pf)pf.onclick=()=>pdf("Ficha informativa",[F.find(x=>x.id===h.slice(2))]);
 }
-document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>location.hash=b.dataset.v);
+document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>location.hash=b.dataset.v==="assuntos"?"a-"+(localStorage.getItem("ultAssunto")||"legislacao"):b.dataset.v);
 addEventListener("hashchange",rota);
 const j=u=>fetch(u+"?t="+Date.now()).then(r=>r.ok?r.json():[]).catch(()=>[]);
-Promise.all([j("data/fichas.json"),j("data/fontes.json"),j("data/execucoes.json")]).then(([a,b,c])=>{
+// lista de municípios do CC Gestor: espera no máximo 4 segundos; se falhar, usa a lista de reserva
+const mun=Promise.race([fetch(API_MUN).then(r=>r.ok?r.json():null),new Promise(r=>setTimeout(()=>r(null),4000))]).catch(()=>null)
+  .then(l=>{const n=Array.isArray(l)?l.map(x=>x&&x.nome).filter(x=>typeof x==="string"&&x.trim()):[];if(n.length)MUN=n});
+Promise.all([j("data/fichas.json"),j("data/fontes.json"),j("data/execucoes.json"),mun]).then(([a,b,c])=>{
   F=a;FON=b;EX=[...c].sort((x,y)=>(y.data+y.hora).localeCompare(x.data+x.hora));
   const ult=EX[0];const at=ult?`Atualizado em ${dt(ult.data)} às ${ult.hora}`:"";
   document.getElementById("ftAt").textContent=at;document.getElementById("topAt").textContent=ult?dt(ult.data):"";
   document.getElementById("cHoje").textContent=ult?F.filter(f=>f.coletado===ult.data).length:"";
   document.getElementById("cPastas").textContent=new Set(F.map(f=>f.fonte)).size;
   document.getElementById("cPrazos").textContent=F.filter(aberto).length;
+  ASS.forEach(([k,n])=>document.getElementById("c-"+k).textContent=doAss(F,n).length);
   document.getElementById("cFontes").textContent=FON.filter(f=>f.ativo).length;
   rota()});
 if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
