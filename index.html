@@ -290,6 +290,9 @@ td.n{text-align:right}
 .vt a{display:inline-flex;align-items:center;min-height:40px;font-size:13.5px;font-weight:600;color:var(--brand)}
 .side nav .gr{font-size:13px;font-weight:600;color:var(--soft);text-transform:uppercase;letter-spacing:.04em;padding:12px 12px 4px}
 .fl .o{grid-column:1/-1;font-size:13px;color:var(--mun)}
+.avs{margin-top:14px;display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;font-size:13.5px;color:var(--mut)}
+.avs:empty{display:none}.avs .ok{color:var(--brand);font-weight:600}.avs .er{flex-basis:100%;color:var(--ink2)}
+.avs.cx{margin:0 0 16px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px 16px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 #print{display:none}
@@ -460,7 +463,7 @@ function hoje(){
   const tar=[...(ult?.acoes||[])].sort((a,b)=>(NV[b.nivel]||0)-(NV[a.nivel]||0));
   return `<section class="ola"><div class="ola-t"><div><p class="ola-d">${SEM[d.getDay()]}, ${d.getDate()} de ${MES[d.getMonth()]} de ${d.getFullYear()}${ult?` · fontes lidas às ${esc(ult.hora)}`:""}</p>
   <h1>${sau}, Arthur. Seja bem-vindo.</h1></div>
-  ${novas.length?`<button class="btn o" id="pdfDia">Gerar PDF do dia</button>`:""}</div></section>
+  ${novas.length?`<button class="btn o" id="pdfDia">Gerar PDF do dia</button>`:""}</div><div class="avs" data-aviso></div></section>
   <div id="chegou">${chegou}</div>
   ${seusMun(F)}
   <section class="ola" style="margin-top:20px"><p class="ola-l" style="margin:0">O que tem para hoje:</p>
@@ -531,6 +534,7 @@ function fontes(){
   const ult=EX[0];const st=ult&&ult.status||{};
   const lab=s=>s==="ok"?["ok","Lida, com novidade"]:s==="falhou"?["falhou","Falhou na última leitura"]:s?["sem","Lida, sem novidade"]:["sem","Ainda não lida"];
   return `<div class="ph"><div><h1>Fontes acompanhadas</h1><p>${plural(FON.filter(f=>f.ativo).length,"fonte ativa","fontes ativas")}${ult?` · última coleta em ${dt(ult.data)} às ${esc(ult.hora)}`:""}</p></div><a class="btn o" href="#pastas">Ver pastas por fonte</a></div>
+  <div class="avs cx" data-aviso></div>
   <form class="frm" id="frmF" novalidate><h2>Adicionar nova fonte</h2>
   <p>O pedido vai para o GitHub do sistema. Na coleta seguinte, o agente cria a pasta e busca o que a fonte publicou nos últimos 30 dias.</p>
   <div class="two"><label>Nome da fonte<input id="fNome" required placeholder="Ex.: Secretaria de Saúde de Serrinha"></label>
@@ -652,6 +656,59 @@ function rota(){
     if(!/^https:\/\/(www\.)?instagram\.com\/(p|reel)\//.test(u.replace(/instagram\.com\/[^/]+\/(p|reel)\//,"instagram.com/$1/"))){document.getElementById("igErr").textContent="Cole um link de post ou reel do Instagram.";return}
     window.open(`https://github.com/${REPO}/issues/new?labels=instagram-post&title=${encodeURIComponent("Post do Instagram")}&body=${encodeURIComponent(u)}`,"_blank","noopener")};
   const pf=document.getElementById("pdfF");if(pf)pf.onclick=()=>pdf("Ficha informativa",[F.find(x=>x.id===h.slice(2))]);
+  desenhaAviso();
+}
+// ---------- Aviso no celular todo dia às 10h30 (o servidor do CC Gestor manda; aqui só se liga e desliga) ----------
+const API_AVISO="https://xafsjtnsuqsgxbfopgvq.supabase.co/functions/v1/api/aviso";
+const VAPID="BKyrv12K4EMpQ50Ju7hY_DuWf9UfmPLzKp_RzOn5Mkgevpr_UhlnU0Cg5nP_K03lF56UePJmD03I5Xn6xVaveTM";
+const bytesVapid=()=>{const s=VAPID.replace(/-/g,"+").replace(/_/g,"/");return Uint8Array.from(atob(s+"===".slice((s.length+3)%4)),c=>c.charCodeAt(0))};
+const ehIOS=()=>/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+const naTela=()=>navigator.standalone===true||matchMedia("(display-mode: standalone)").matches;
+const regSW=()=>"serviceWorker"in navigator?Promise.race([navigator.serviceWorker.ready,new Promise(r=>setTimeout(()=>r(null),3000))]).catch(()=>null):Promise.resolve(null);
+const postaAviso=d=>fetch(API_AVISO,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(d)});
+let avisoMsg="",avisoOcupado=false;
+async function estadoAviso(){
+  if(ehIOS()&&!naTela())return"ios";
+  if(!window.isSecureContext||!("serviceWorker"in navigator)||!("PushManager"in window)||!("Notification"in window))return ehIOS()?"iosvelho":"sem";
+  if(Notification.permission==="denied")return"negado";
+  const reg=await regSW();if(!reg)return"sem";
+  const s=await reg.pushManager.getSubscription().catch(()=>null);
+  return s&&Notification.permission==="granted"?"ligado":"desligado";
+}
+async function desenhaAviso(){
+  if(!document.querySelector("[data-aviso]"))return;
+  const st=await estadoAviso().catch(()=>"sem");
+  const txt={ios:"Para receber o aviso no iPhone: toque em Compartilhar, depois em “Adicionar à Tela de Início”, e abra o CC Agente por lá.",
+    iosvelho:"Para receber o aviso, atualize o iPhone (iOS 16.4 ou mais novo) e abra o CC Agente pela Tela de Início.",
+    sem:"Este navegador não recebe avisos. No celular, abra o CC Agente no Chrome (Android) ou pela Tela de Início (iPhone).",
+    negado:"Os avisos estão bloqueados neste navegador. Para ligar, abra as configurações do site e permita as notificações."}[st];
+  const html=txt?`<span>${txt}</span>`:st==="ligado"?`<span class="ok">Avisos ligados neste aparelho</span><button class="btn o" data-parar ${avisoOcupado?"disabled":""}>Parar avisos</button>`
+    :`<button class="btn o" data-ligar ${avisoOcupado?"disabled":""}>${avisoOcupado?"Ligando…":"Receber aviso todo dia às 10h30"}</button>`;
+  document.querySelectorAll("[data-aviso]").forEach(e=>{e.innerHTML=html+(avisoMsg?`<span class="er" role="status">${esc(avisoMsg)}</span>`:"");
+    const l=e.querySelector("[data-ligar]");if(l)l.onclick=ligarAviso;const p=e.querySelector("[data-parar]");if(p)p.onclick=pararAviso});
+}
+async function ligarAviso(){
+  if(avisoOcupado)return;avisoOcupado=true;avisoMsg="";desenhaAviso();
+  try{
+    const perm=await Notification.requestPermission();
+    if(perm!=="granted"){if(perm!=="denied")avisoMsg="Os avisos não foram ligados. Toque de novo e escolha Permitir.";return}
+    const reg=await regSW();if(!reg)throw new Error("sem service worker");
+    let s=await reg.pushManager.getSubscription();
+    const k=s&&s.options&&s.options.applicationServerKey;
+    if(s&&k&&new Uint8Array(k).join()!==bytesVapid().join()){await s.unsubscribe();s=null}
+    if(!s)s=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:bytesVapid()});
+    const r=await postaAviso({acao:"entrar",inscricao:s.toJSON()});
+    if(!r.ok){const d=await r.json().catch(()=>null);await s.unsubscribe().catch(()=>{});
+      avisoMsg=r.status===400&&d&&typeof d.erro==="string"?d.erro:"Não deu para ligar os avisos agora. Tente de novo mais tarde."}
+  }catch(e){avisoMsg="Não deu para ligar os avisos agora. Tente de novo mais tarde."}
+  finally{avisoOcupado=false;desenhaAviso()}
+}
+async function pararAviso(){
+  if(avisoOcupado)return;avisoOcupado=true;avisoMsg="";
+  try{const reg=await regSW();const s=reg&&await reg.pushManager.getSubscription();
+    if(s){await postaAviso({acao:"sair",endpoint:s.endpoint}).catch(()=>{});await s.unsubscribe()}
+  }catch(e){avisoMsg="Não deu para parar os avisos agora. Tente de novo."}
+  finally{avisoOcupado=false;desenhaAviso()}
 }
 document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>location.hash=b.dataset.v==="assuntos"?"a-"+(localStorage.getItem("ultAssunto")||"legislacao"):b.dataset.v);
 addEventListener("hashchange",rota);
