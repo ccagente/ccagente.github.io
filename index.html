@@ -361,14 +361,15 @@ const imgu=u=>/^(https:\/\/|data\/img\/)/.test(u||"")?String(u).replace(/["'()\\
 const MES=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
 const MESC=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
 const SEM=["Domingo","Segunda-feira","Terça-feira","Quarta-feira","Quinta-feira","Sexta-feira","Sábado"];
-const dt=s=>{if(!s)return"";const[a,m,d]=s.split("-");return`${d}/${m}/${a}`};
+const ehData=s=>/^\d{4}-\d\d-\d\d$/.test(s||"");
+const dt=s=>{if(!s)return"";if(!ehData(s))return esc(s);const[a,m,d]=s.split("-");return`${d}/${m}/${a}`};
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const HOJE=iso(new Date());
 const dias=s=>Math.round((new Date(s+"T12:00")-new Date(HOJE+"T12:00"))/864e5);
 let F=[],FON=[],EX=[],mostrar=40,tema="Todos";
 const fonte=id=>FON.find(f=>f.id===id)||{nome:id,id};
 const temMun=f=>(f.municipios||[]).some(ehMun);
-const aberto=f=>f.prazo&&f.prazo>=HOJE;
+const aberto=f=>ehData(f.prazo)&&f.prazo>=HOJE;
 const foto=f=>imgu((f.imagens||[])[0]);
 const app=document.getElementById("app");
 const ord=a=>[...a].sort((x,y)=>(y.data||"").localeCompare(x.data||""));
@@ -397,8 +398,8 @@ function seusMun(base){
   const d=new Date(HOJE+"T12:00");d.setDate(d.getDate()-30);const lim=iso(d);
   const cs=MUN.map(m=>({m,it:ord(base.filter(f=>cita(f,m)&&(f.coletado||f.data||"")>=lim))})).sort((a,b)=>(b.it.length>0)-(a.it.length>0));
   return `<div class="sec m">Seus municípios <span class="ct">o que citou cada um nos últimos 30 dias</span></div><div class="mgrid">${cs.map(({m,it})=>it.length?
-    `<a class="mc" href="#m-${encodeURIComponent(m)}"><div class="hd"><h3>${esc(m)}</h3><span class="n">${plural(it.length,"ficha","fichas")}</span></div>${it.slice(0,2).map(f=>`<span class="u"><small>${dt(f.data)} · ${esc(assuntoDe(f))}</small><span class="ut">${esc(f.titulo)}</span></span>`).join("")}</a>`:
-    `<a class="mc z" href="#m-${encodeURIComponent(m)}"><div class="hd"><h3>${esc(m)}</h3></div><span class="f">Nada novo</span></a>`).join("")}</div>`;
+    `<a class="mc" href="#m-${encodeURIComponent(m)}"><div class="hd"><h3>${esc(m)}</h3><span class="n">${plural(it.length,"ficha","fichas")} em 30 dias</span></div>${it.slice(0,2).map(f=>`<span class="u"><small>${dt(f.data)} · ${esc(assuntoDe(f))}</small><span class="ut">${esc(f.titulo)}</span></span>`).join("")}</a>`:
+    `<a class="mc z" href="#m-${encodeURIComponent(m)}"><div class="hd"><h3>${esc(m)}</h3></div><span class="f">Nada novo em 30 dias</span></a>`).join("")}</div>`;
 }
 const abas=s=>`<div class="tabs" role="group" aria-label="Assuntos">${ASS.map(([k,n])=>`<a href="#a-${k}" aria-pressed="${k===s}">${n} <span class="ct">${doAss(F,n).length}</span></a>`).join("")}</div>`;
 function assunto(slug){
@@ -414,6 +415,7 @@ function assunto(slug){
   ${it.length?lista(it.slice(0,mostrar))+(it.length>mostrar?`<div style="text-align:center;margin-top:12px"><button class="btn o" id="mais">Mostrar mais ${Math.min(40,it.length-mostrar)} de ${it.length-mostrar}</button></div>`:""):'<div class="list"><p class="vazio">Nada neste assunto ainda.</p></div>'}`;
 }
 function municipio(m){
+  m=MUN.find(x=>sa(x)===sa(m))||m;
   const it=F.filter(f=>cita(f,m));
   return `<button class="back" data-back>← Voltar</button>
   <div class="ph"><div><h1>${esc(m)}</h1><p>${it.length?plural(it.length,"ficha cita","fichas citam")+" este município, separadas por assunto.":"Nenhuma ficha cita este município até agora."}</p></div>${it.length?`<button class="btn o" id="pdfMun">PDF do município</button>`:""}</div>
@@ -425,6 +427,7 @@ function hoje(){
   const novas=ord(F.filter(f=>f.coletado===dia));
   const byNv=a=>[...a].sort((x,y)=>(NV[y.analise?.nivel]||0)-(NV[x.analise?.nivel]||0));
   const nAb=F.filter(aberto).length;
+  const quando=dia===HOJE?"hoje":"em "+dt(dia);
   const hr=new Date().getHours(),sau=hr<12?"Bom dia":hr<18?"Boa tarde":"Boa noite";
   const dd=x=>x.split("-").reverse().slice(0,2).join("/"),falta=x=>Math.round((new Date(x+"T12:00")-new Date(HOJE+"T12:00"))/864e5);
   const alto=byNv(novas).filter(f=>f.analise?.nivel==="Alto");
@@ -450,8 +453,8 @@ function hoje(){
   ${ult?.analise?`<details class="rs"><summary>Resumo completo do dia</summary><p>${esc(ult.analise)}</p></details>`:""}
   </section>
   <div class="kpis">
-    <div class="kpi"><span>Novidades</span><b>${novas.length}</b></div>
-    <div class="kpi m"><span>Citam municípios</span><b>${novas.filter(temMun).length}</b></div>
+    <div class="kpi"><span>Chegaram ${quando}</span><b>${novas.length}</b></div>
+    <div class="kpi m"><span>Citam seus municípios ${quando}</span><b>${novas.filter(temMun).length}</b></div>
     <a class="kpi p" href="#prazos"><span>Prazos em aberto</span><b>${nAb}</b></a>
     <div class="kpi"><span>Fontes conferidas</span><b>${ult?esc(ult.conferidas):0}</b></div>
   </div>
@@ -549,10 +552,10 @@ function busca(){
   return `<div class="ph"><div><h1>Busca</h1><p>Procura no resumo e no texto completo de todas as fichas.</p></div></div>
   <label class="sbox"><input id="q" type="search" placeholder="Palavra, município ou nº da portaria" aria-label="Buscar"></label><div id="res"></div>`;
 }
-const textoTodo=f=>[f.numero,f.titulo,f.resumo,f.impacto,f.altera,f.tipo,f.tema,f.orgao,fonte(f.fonte).nome,...(f.municipios||[]),...(f.pontos||[]),
-  ...(f.integra||[]).map(b=>b.texto||(b.itens||[]).join(" ")||[...(b.cabecalho||[]),...(b.linhas||[]).flat()].join(" "))].join(" ").toLowerCase();
+const textoTodo=f=>sa([f.numero,f.titulo,f.resumo,f.impacto,f.altera,f.tipo,f.tema,f.orgao,fonte(f.fonte).nome,...(f.municipios||[]),...(f.pontos||[]),
+  ...(f.integra||[]).map(b=>b.texto||(b.itens||[]).join(" ")||[...(b.cabecalho||[]),...(b.linhas||[]).flat()].join(" "))].join(" "));
 function filtra(q){
-  const r=document.getElementById("res");const t=q.trim().toLowerCase();
+  const r=document.getElementById("res");const t=sa(q);
   if(!t){r.innerHTML="";return}
   const a=ord(F.filter(f=>textoTodo(f).includes(t)));
   r.innerHTML=`<div class="sec">${plural(a.length,"resultado","resultados")}</div>`+(a.length?lista(a,q.trim()):'<div class="list"><p class="vazio">Nada encontrado.</p></div>');
@@ -610,7 +613,7 @@ function pdf(titulo,itens,extra){
   <div class="mt">${esc(f.orgao||fonte(f.fonte).nome)} · ${esc(f.tipo)} · ${dt(f.data)}${f.prazo?` · Prazo: ${dt(f.prazo)}`:""}</div>
   <p>${esc(f.resumo)}</p>${(f.pontos||[]).length?`<ul>${f.pontos.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
   ${f.impacto?`<p><b>O que muda para os municípios:</b> ${esc(f.impacto)}</p>`:""}
-  ${f.analise?`<p><b>Impacto ${esc(f.analise.nivel.toLowerCase())}.</b> ${esc(f.analise.financeiro||"")}${f.analise.riscos?` <b>Riscos:</b> ${esc(f.analise.riscos)}`:""}</p>${(f.analise.acoes||[]).length?`<p><b>O que fazer:</b></p><ol>${f.analise.acoes.map(a=>`<li>${esc(a)}</li>`).join("")}</ol>`:""}`:""}
+  ${f.analise?`<p>${f.analise.nivel?`<b>Impacto ${esc(String(f.analise.nivel).toLowerCase())}.</b> `:""}${esc(f.analise.financeiro||"")}${f.analise.riscos?` <b>Riscos:</b> ${esc(f.analise.riscos)}`:""}</p>${(f.analise.acoes||[]).length?`<p><b>O que fazer:</b></p><ol>${f.analise.acoes.map(a=>`<li>${esc(a)}</li>`).join("")}</ol>`:""}`:""}
   ${itens.length===1&&(f.integra||[]).length?`<h3 style="margin-top:14px">Texto completo</h3>${integra(f.integra)}`:""}
   <p style="font-size:8.5pt;color:#555">Fonte: ${esc(f.link)}</p></div>`).join("")+
   `<div class="pa"><b>Arthur Ramos</b><br>Biomédico • Especialista em Gestão Financeira do SUS<br>CC Assessoria e Consultoria em Saúde Pública</div>
@@ -618,7 +621,7 @@ function pdf(titulo,itens,extra){
   setTimeout(()=>window.print(),150);
 }
 function rota(){
-  const h=decodeURIComponent(location.hash.slice(1))||"hoje";let v=h,html;
+  let h=location.hash.slice(1);try{h=decodeURIComponent(h)}catch(e){}h=h||"hoje";let v=h,html;
   if(h!==rota.ult){mostrar=40;tema="Todos";rota.ult=h}
   if(h.startsWith("f-")){html=ficha(h.slice(2));v=""}
   else if(h.startsWith("p-")){html=pasta(h.slice(2));v="pastas"}
@@ -648,7 +651,8 @@ const j=u=>fetch(u+"?t="+Date.now()).then(r=>r.ok?r.json():[]).catch(()=>[]);
 const mun=Promise.race([fetch(API_MUN).then(r=>r.ok?r.json():null),new Promise(r=>setTimeout(()=>r(null),4000))]).catch(()=>null)
   .then(l=>{const n=Array.isArray(l)?l.map(x=>x&&x.nome).filter(x=>typeof x==="string"&&x.trim()):[];if(n.length)MUN=n});
 Promise.all([j("data/fichas.json"),j("data/fontes.json"),j("data/execucoes.json"),mun]).then(([a,b,c])=>{
-  F=a;FON=b;EX=[...c].sort((x,y)=>(y.data+y.hora).localeCompare(x.data+x.hora));
+  const lst=x=>Array.isArray(x)?x.filter(o=>o&&typeof o==="object"):[];
+  F=lst(a);FON=lst(b);EX=lst(c).sort((x,y)=>(y.data+y.hora).localeCompare(x.data+x.hora));
   const ult=EX[0];const at=ult?`Atualizado em ${dt(ult.data)} às ${ult.hora}`:"";
   document.getElementById("ftAt").textContent=at;document.getElementById("topAt").textContent=ult?dt(ult.data):"";
   document.getElementById("cHoje").textContent=ult?F.filter(f=>f.coletado===ult.data).length:"";
