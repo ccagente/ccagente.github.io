@@ -363,7 +363,7 @@ const dt=s=>{if(!s)return"";const[a,m,d]=s.split("-");return`${d}/${m}/${a}`};
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
 const HOJE=iso(new Date());
 const dias=s=>Math.round((new Date(s+"T12:00")-new Date(HOJE+"T12:00"))/864e5);
-let F=[],FON=[],EX=[],mostrar=40;
+let F=[],FON=[],EX=[],mostrar=40,tema="Todos";
 const fonte=id=>FON.find(f=>f.id===id)||{nome:id,id};
 const temMun=f=>(f.municipios||[]).some(ehMun);
 const aberto=f=>f.prazo&&f.prazo>=HOJE;
@@ -401,12 +401,14 @@ function seusMun(base){
 const abas=s=>`<div class="tabs" role="group" aria-label="Assuntos">${ASS.map(([k,n])=>`<a href="#a-${k}" aria-pressed="${k===s}">${n} <span class="ct">${doAss(F,n).length}</span></a>`).join("")}</div>`;
 function assunto(slug){
   const [k,n,d]=ASS.find(a=>a[0]===slug)||ASS[0];localStorage.setItem("ultAssunto",k);
-  const it=ordAss(doAss(F,n));
+  const todas=ordAss(doAss(F,n)),it=tema==="Todos"?todas:todas.filter(f=>f.tema===tema);
+  const temas=[...new Set(todas.map(f=>f.tema).filter(Boolean))].sort((a,b)=>todas.filter(f=>f.tema===b).length-todas.filter(f=>f.tema===a).length);
   return `<div class="ph"><div><h1>${n}</h1><p>${esc(d)} · ${plural(it.length,"ficha","fichas")}</p></div>${it.length?`<button class="btn o" id="pdfAss">PDF de ${n}</button>`:""}</div>
   ${abas(k)}
   ${k==="redes"?`<div class="nota">O agente não procura posts no Instagram sozinho. Só entra aqui o post que alguém da equipe enviar em <a href="#fontes">Fontes, no quadro Enviar post do Instagram</a>.</div>`:""}
   ${seusMun(it)}
   <div class="sec">Todas as fichas <span class="ct">primeiro as que citam seus municípios</span></div>
+  ${temas.length>1?`<div class="tabs" role="group" aria-label="Filtrar por tema">${["Todos",...temas].map(t=>`<button aria-pressed="${t===tema}" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>`:""}
   ${it.length?lista(it.slice(0,mostrar))+(it.length>mostrar?`<div style="text-align:center;margin-top:12px"><button class="btn o" id="mais">Mostrar mais ${Math.min(40,it.length-mostrar)} de ${it.length-mostrar}</button></div>`:""):'<div class="list"><p class="vazio">Nada neste assunto ainda.</p></div>'}`;
 }
 function municipio(m){
@@ -615,15 +617,16 @@ function pdf(titulo,itens,extra){
 }
 function rota(){
   const h=decodeURIComponent(location.hash.slice(1))||"hoje";let v=h,html;
-  if(h!==rota.ult){mostrar=40;rota.ult=h}
+  if(h!==rota.ult){mostrar=40;tema="Todos";rota.ult=h}
   if(h.startsWith("f-")){html=ficha(h.slice(2));v=""}
   else if(h.startsWith("p-")){html=pasta(h.slice(2));v="pastas"}
   else if(h.startsWith("m-")){html=municipio(h.slice(2));v=""}
-  else if(h.startsWith("a-")){const k=(ASS.find(a=>a[0]===h.slice(2))||ASS[0])[0];html=assunto(k);v="a-"+k}
+  else if(h.startsWith("a-")){const k=(ASS.find(a=>a[0]===h.slice(2))||ASS[0])[0];html=assunto(k);v="a-"+k;if(h!=="a-"+k)rota.ult="a-"+k}
   else{v={hoje:1,pastas:1,prazos:1,busca:1,fontes:1}[h]?h:"hoje";html=({hoje,pastas,prazos,busca,fontes})[v]()}
   app.innerHTML=html;if(!rota.manter)window.scrollTo(0,0);
   document.querySelectorAll("[data-v]").forEach(b=>{const on=b.dataset.v===v||(b.dataset.v==="assuntos"&&v.startsWith("a-"));b.classList.toggle("on",on);on?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current")});
   app.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>history.length>1?history.back():location.hash="hoje");
+  app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{tema=b.dataset.t;mostrar=40;rota.manter=1;rota();rota.manter=0});
   const ms=document.getElementById("mais");if(ms)ms.onclick=()=>{mostrar+=40;rota.manter=1;rota();rota.manter=0};
   const pa=document.getElementById("pdfAss");if(pa)pa.onclick=()=>{const n=(ASS.find(a=>"a-"+a[0]===v)||ASS[0])[1];pdf(n,ordAss(doAss(F,n)))};
   const pm=document.getElementById("pdfMun");if(pm)pm.onclick=()=>{const m=h.slice(2);pdf("Município: "+m,ordAss(F.filter(f=>cita(f,m))))};
