@@ -367,6 +367,10 @@ const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${Str
 const HOJE=iso(new Date());
 const dias=s=>Math.round((new Date(s+"T12:00")-new Date(HOJE+"T12:00"))/864e5);
 let F=[],FON=[],EX=[],mostrar=40,tema="Todos";
+// Dia da última coleta. O que chegou nele fica em Hoje; o resto fica arquivado na pasta do assunto.
+const DIA=()=>EX[0]?EX[0].data:HOJE;
+const doDia=f=>f.coletado===DIA();
+const quandoDia=()=>DIA()===HOJE?"hoje":"em "+dt(DIA());
 const fonte=id=>FON.find(f=>f.id===id)||{nome:id,id};
 const temMun=f=>(f.municipios||[]).some(ehMun);
 const aberto=f=>ehData(f.prazo)&&f.prazo>=HOJE;
@@ -401,18 +405,22 @@ function seusMun(base){
     `<a class="mc" href="#m-${encodeURIComponent(m)}"><div class="hd"><h3>${esc(m)}</h3><span class="n">${plural(it.length,"ficha","fichas")} em 30 dias</span></div>${it.slice(0,2).map(f=>`<span class="u"><small>${dt(f.data)} · ${esc(assuntoDe(f))}</small><span class="ut">${esc(f.titulo)}</span></span>`).join("")}</a>`:
     `<a class="mc z" href="#m-${encodeURIComponent(m)}"><div class="hd"><h3>${esc(m)}</h3></div><span class="f">Nada novo em 30 dias</span></a>`).join("")}</div>`;
 }
-const abas=s=>`<div class="tabs" role="group" aria-label="Assuntos">${ASS.map(([k,n])=>`<a href="#a-${k}" aria-pressed="${k===s}">${n} <span class="ct">${doAss(F,n).length}</span></a>`).join("")}</div>`;
+// a contagem das abas e da barra lateral é só do que está arquivado na pasta (o do dia está em Hoje)
+const arq=n=>doAss(F,n).filter(f=>!doDia(f));
+const abas=s=>`<div class="tabs" role="group" aria-label="Assuntos">${ASS.map(([k,n])=>`<a href="#a-${k}" aria-pressed="${k===s}">${n} <span class="ct">${arq(n).length}</span></a>`).join("")}</div>`;
 function assunto(slug){
   const [k,n,d]=ASS.find(a=>a[0]===slug)||ASS[0];localStorage.setItem("ultAssunto",k);
-  const todas=ordAss(doAss(F,n)),it=tema==="Todos"?todas:todas.filter(f=>f.tema===tema);
+  const tudo=ordAss(doAss(F,n)),todas=tudo.filter(f=>!doDia(f)),it=tema==="Todos"?todas:todas.filter(f=>f.tema===tema);
+  const nDia=tudo.length-todas.length;
   const temas=[...new Set(todas.map(f=>f.tema).filter(Boolean))].sort((a,b)=>todas.filter(f=>f.tema===b).length-todas.filter(f=>f.tema===a).length);
-  return `<div class="ph"><div><h1>${n}</h1><p>${esc(d)} · ${plural(it.length,"ficha","fichas")}</p></div>${it.length?`<button class="btn o" id="pdfAss">PDF de ${n}</button>`:""}</div>
+  return `<div class="ph"><div><h1>${n}</h1><p>${esc(d)} · ${plural(it.length,"ficha arquivada","fichas arquivadas")}</p></div>${it.length?`<button class="btn o" id="pdfAss">PDF de ${n}</button>`:""}</div>
   ${abas(k)}
+  ${nDia?`<div class="nota"><a href="#hoje">${nDia===1?"1 chegou":nDia+" chegaram"} ${quandoDia()}: ver em Hoje</a></div>`:""}
   ${k==="redes"?`<div class="nota">O agente não procura posts no Instagram sozinho. Só entra aqui o post que alguém da equipe enviar em <a href="#fontes">Fontes, no quadro Enviar post do Instagram</a>.</div>`:""}
-  ${seusMun(it)}
-  <div class="sec">Todas as fichas <span class="ct">primeiro as que citam seus municípios</span></div>
+  ${seusMun(tema==="Todos"?tudo:tudo.filter(f=>f.tema===tema))}
+  <div class="sec">Fichas arquivadas <span class="ct">o que chegou antes da última coleta; primeiro as que citam seus municípios</span></div>
   ${temas.length>1?`<div class="tabs" role="group" aria-label="Filtrar por tema">${["Todos",...temas].map(t=>`<button aria-pressed="${t===tema}" data-t="${esc(t)}">${esc(t)}</button>`).join("")}</div>`:""}
-  ${it.length?lista(it.slice(0,mostrar))+(it.length>mostrar?`<div style="text-align:center;margin-top:12px"><button class="btn o" id="mais">Mostrar mais ${Math.min(40,it.length-mostrar)} de ${it.length-mostrar}</button></div>`:""):'<div class="list"><p class="vazio">Nada neste assunto ainda.</p></div>'}`;
+  ${it.length?lista(it.slice(0,mostrar))+(it.length>mostrar?`<div style="text-align:center;margin-top:12px"><button class="btn o" id="mais">Mostrar mais ${Math.min(40,it.length-mostrar)} de ${it.length-mostrar}</button></div>`:""):`<div class="list"><p class="vazio">${tudo.length?"Nada arquivado ainda. O que chegou nesta coleta está em Hoje.":"Nada neste assunto ainda."}</p></div>`}`;
 }
 function municipio(m){
   m=MUN.find(x=>sa(x)===sa(m))||m;
@@ -423,8 +431,8 @@ function municipio(m){
 }
 
 function hoje(){
-  const ult=EX[0];const dia=ult?ult.data:HOJE;const d=new Date(dia+"T12:00");
-  const novas=ord(F.filter(f=>f.coletado===dia));
+  const ult=EX[0];const dia=DIA();const d=new Date(dia+"T12:00");
+  const novas=ordAss(F.filter(doDia));
   const byNv=a=>[...a].sort((x,y)=>(NV[y.analise?.nivel]||0)-(NV[x.analise?.nivel]||0));
   const nAb=F.filter(aberto).length;
   const quando=dia===HOJE?"hoje":"em "+dt(dia);
@@ -440,11 +448,20 @@ function hoje(){
     ...dest.map(f=>`<li class="pm"><span class="pl">Seus municípios</span>${lk(f)}<small>${esc(f.analise?.financeiro||f.impacto||"")}</small></li>`),
     ...(leia.length?[`<li><span class="pl">Leia hoje</span>${leia.map(f=>`<span class="lr">${lk(f)} <em>${esc((FON.find(o=>o.id===f.fonte)||{}).nome||"")}</em></span>`).join("")}</li>`]:[]),
     ...pzs.map(f=>{const n=falta(f.prazo);return `<li class="pp"><span class="pl">Prazo · ${dd(f.prazo)}</span>${lk(f)}<small>${n===0?"Vence hoje":n===1?"Falta 1 dia":`Faltam ${n} dias`}</small></li>`}),
-    ...(semEf?[`<li class="ps"><span class="pl">Para conhecimento</span>${plural(semEf,"publicação","publicações")} sem efeito para seus municípios. Estão separadas mais abaixo.</li>`]:[])];
+    ...(semEf?[`<li class="ps"><span class="pl">Para conhecimento</span>${plural(semEf,"publicação","publicações")} sem efeito para seus municípios. Estão em Chegou ${quando}, em Para conhecimento.</li>`]:[])];
+  // Primeiro bloco da tela: o que chegou na última coleta, separado por assunto (só os assuntos que têm algo)
+  const chegou=`<div class="sec">${quando==="hoje"?"Chegou hoje":"Chegou "+quando} <span class="ct">${novas.length?plural(novas.length,"ficha","fichas")+"; primeiro as que citam seus municípios":""}</span></div>
+  ${!novas.length?`<div class="list"><p class="vazio">Nada novo nesta coleta.<br><a class="btn o" style="margin-top:12px" href="#a-${esc(localStorage.getItem("ultAssunto")||"legislacao")}">Ver as pastas</a></p></div>`:ASS.map(([k,n,d])=>{const g=novas.filter(f=>assuntoDe(f)===n);if(!g.length)return"";
+    const cor=g.some(f=>lv(f)==="Alto")?"Alto":g.some(f=>lv(f)==="Médio")?"Médio":"Baixo";
+    const fortes=g.filter(f=>temMun(f)||lv(f)!=="Baixo"),fracas=g.filter(f=>!fortes.includes(f));
+    return `<details class="pst c-${cor}" open><summary><span class="pt"><b>${n}</b><span class="pn">${g.length}</span></span><span class="pd">${esc(d)}${g.some(temMun)?" · cita seus municípios":""}</span></summary>
+    ${fortes.length?lista(fortes):""}${fracas.length?`<div class="vt"><b style="font-size:13px;color:var(--mut)">Para conhecimento</b></div>${compacta(fracas)}`:""}
+    <div class="vt"><a href="#a-${k}">Abrir a pasta de ${n} (dias anteriores)</a></div></details>`}).join("")}`;
   const tar=[...(ult?.acoes||[])].sort((a,b)=>(NV[b.nivel]||0)-(NV[a.nivel]||0));
   return `<section class="ola"><div class="ola-t"><div><p class="ola-d">${SEM[d.getDay()]}, ${d.getDate()} de ${MES[d.getMonth()]} de ${d.getFullYear()}${ult?` · fontes lidas às ${esc(ult.hora)}`:""}</p>
   <h1>${sau}, Arthur. Seja bem-vindo.</h1></div>
   ${novas.length?`<button class="btn o" id="pdfDia">Gerar PDF do dia</button>`:""}</div></section>
+  <div id="chegou">${chegou}</div>
   ${seusMun(F)}
   <section class="ola" style="margin-top:20px"><p class="ola-l" style="margin:0">O que tem para hoje:</p>
   ${pauta.length?`<ol class="pauta">${pauta.join("")}</ol>`:`<p class="ola-l">Nada novo nas fontes hoje. Pode seguir com a agenda.</p>`}
@@ -458,14 +475,6 @@ function hoje(){
     <a class="kpi p" href="#prazos"><span>Prazos em aberto</span><b>${nAb}</b></a>
     <div class="kpi"><span>Fontes conferidas</span><b>${ult?esc(ult.conferidas):0}</b></div>
   </div>
-  <div class="sec">Tudo o que chegou hoje, por assunto</div>
-  ${!novas.length?'<div class="list"><p class="vazio">Sem novidades relevantes hoje.</p></div>':""}
-  ${!novas.length?"":ASS.map(([k,n,d])=>{const g=ordAss(doAss(novas,n));
-    const cor=!g.length?"av":g.some(f=>lv(f)==="Alto")?"Alto":g.some(f=>lv(f)==="Médio")?"Médio":"Baixo";
-    const fortes=g.filter(f=>temMun(f)||lv(f)!=="Baixo"),fracas=g.filter(f=>!fortes.includes(f));
-    return `<details class="pst c-${cor}"${g.some(temMun)?" open":""}><summary><span class="pt"><b>${n}</b><span class="pn">${g.length}</span></span><span class="pd">${g.length?esc(d):"Nada novo hoje"}${g.some(temMun)?" · cita seus municípios":""}</span></summary>
-    ${fortes.length?lista(fortes):""}${fracas.length?`<div class="vt"><b style="font-size:13px;color:var(--mut)">Para conhecimento</b></div>${compacta(fracas)}`:""}
-    <div class="vt"><a href="#a-${k}">Ver tudo de ${n}</a></div></details>`}).join("")}
   ${ult&&ult.avisos&&ult.avisos.length?`<details class="pst c-av"><summary><span class="pt"><b>Avisos da coleta</b><span class="pn">${ult.avisos.length}</span></span><span class="pd">Fontes que falharam ou mudaram</span></summary><div class="avisos"><ul>${ult.avisos.map(a=>`<li>${esc(a)}</li>`).join("")}</ul></div></details>`:""}`;
 }
 function pzRow(f){
@@ -633,10 +642,10 @@ function rota(){
   app.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>history.length>1?history.back():location.hash="hoje");
   app.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{tema=b.dataset.t;mostrar=40;rota.manter=1;rota();rota.manter=0});
   const ms=document.getElementById("mais");if(ms)ms.onclick=()=>{mostrar+=40;rota.manter=1;rota();rota.manter=0};
-  const pa=document.getElementById("pdfAss");if(pa)pa.onclick=()=>{const n=(ASS.find(a=>"a-"+a[0]===v)||ASS[0])[1];pdf(n,ordAss(doAss(F,n)))};
+  const pa=document.getElementById("pdfAss");if(pa)pa.onclick=()=>{const n=(ASS.find(a=>"a-"+a[0]===v)||ASS[0])[1];pdf(n,ordAss(arq(n)))};
   const pm=document.getElementById("pdfMun");if(pm)pm.onclick=()=>{const m=h.slice(2);pdf("Município: "+m,ordAss(F.filter(f=>cita(f,m))))};
   const q=document.getElementById("q");if(q){q.oninput=()=>filtra(q.value);q.focus()}
-  const pd=document.getElementById("pdfDia");if(pd)pd.onclick=()=>{const u=EX[0];const dia=u?.data;pdf("Relatório do dia "+dt(dia),ord(F.filter(f=>f.coletado===dia)),u&&u.analise?`<p><b>Análise do dia.</b> ${esc(u.analise)}</p>${(u.acoes||[]).length?`<ol>${u.acoes.map(a=>`<li>[${esc(a.nivel)}] ${esc(a.texto)}</li>`).join("")}</ol>`:""}<hr>`:"")};
+  const pd=document.getElementById("pdfDia");if(pd)pd.onclick=()=>{const u=EX[0];const dia=DIA();pdf("Relatório do dia "+dt(dia),ordAss(F.filter(doDia)),u&&u.analise?`<p><b>Análise do dia.</b> ${esc(u.analise)}</p>${(u.acoes||[]).length?`<ol>${u.acoes.map(a=>`<li>[${esc(a.nivel)}] ${esc(a.texto)}</li>`).join("")}</ol>`:""}<hr>`:"")};
   const pp=document.getElementById("pdfPasta");if(pp)pp.onclick=()=>{const id=h.slice(2);pdf("Pasta: "+fonte(id).nome,ord(F.filter(f=>f.fonte===id)))};
   const fm=document.getElementById("frmF");if(fm)fm.onsubmit=novaFonte;
   const fi=document.getElementById("frmIg");if(fi)fi.onsubmit=e=>{e.preventDefault();const u=document.getElementById("igUrl").value.trim();
@@ -655,10 +664,10 @@ Promise.all([j("data/fichas.json"),j("data/fontes.json"),j("data/execucoes.json"
   F=lst(a);FON=lst(b);EX=lst(c).sort((x,y)=>(y.data+y.hora).localeCompare(x.data+x.hora));
   const ult=EX[0];const at=ult?`Atualizado em ${dt(ult.data)} às ${ult.hora}`:"";
   document.getElementById("ftAt").textContent=at;document.getElementById("topAt").textContent=ult?dt(ult.data):"";
-  document.getElementById("cHoje").textContent=ult?F.filter(f=>f.coletado===ult.data).length:"";
+  document.getElementById("cHoje").textContent=F.filter(doDia).length||"";
   document.getElementById("cPastas").textContent=new Set(F.map(f=>f.fonte)).size;
   document.getElementById("cPrazos").textContent=F.filter(aberto).length;
-  ASS.forEach(([k,n])=>document.getElementById("c-"+k).textContent=doAss(F,n).length);
+  ASS.forEach(([k,n])=>document.getElementById("c-"+k).textContent=arq(n).length);
   document.getElementById("cFontes").textContent=FON.filter(f=>f.ativo).length;
   rota()});
 if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
