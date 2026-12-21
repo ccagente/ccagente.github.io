@@ -46,6 +46,7 @@ Nunca some valores de municípios diferentes: cada município tem a sua linha e 
 ### Fontes dos municípios (categoria `Municípios` em `data/fontes.json`)
 
 Todas foram testadas em 21/12/2026 e abrem sem login. Leia só as que estão com `ativo: true`.
+Use um User-Agent de navegador completo (ex.: `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36`): com `Mozilla/5.0` curto, o RSS de Itacaré responde erro 406.
 Cada edição do diário vira uma ficha por ato que interessa à saúde, ao dinheiro do município ou a prazos
 (portaria da Secretaria de Saúde, decreto de orçamento, convênio, edital, chamamento, processo seletivo da saúde).
 Atos só de pessoal (nomeação, férias de uma pessoa) e licitações comuns ficam de fora.
