@@ -1,5 +1,49 @@
 [
  {
+  "data": "2026-12-21",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
+  },
+  "analise": "Segunda-feira com a Legislação Diária de 21/12 cheia: 37 atos, a maioria repasses de emendas e incremento temporário de custeio. Nenhum município atendido aparece em portaria, anexo ou notícia nova. A Bahia entra com Milagres (R$ 500.000,00), Morpará (R$ 767.000,00) e Planaltino (R$ 500.000,00) na Portaria 12.781; Caculé (R$ 495.000,00) na 12.782; Cachoeira e Lapão (R$ 800.000,00 cada) na 12.783; Anagé, Cândido Sales e Fátima na 12.785; e Itubera (R$ 238.941,00) na 12.795. O destaque é a vacina contra mpox: o Ministério mudou a orientação de aplicação (subcutânea para HIV com CD4 abaixo de 200) e distribui 25 mil doses a 18 estados, sem confirmar a Bahia. A SESAB inaugurou a UPA 24h de Valença (R$ 6,8 milhões), modelo de parceria estado-município. A CIB-BA segue na Resolução nº 330. Prazos abertos: Mais Médicos até 26/12 e Censo de mamografia até 16/01/2027. Pode ficar de lado: CEBAS de Pereira Barreto (SP), ajustes de SIGTAP e as 13 retificações da SAES.",
+  "acoes": [
+   {
+    "texto": "Perguntar à SESAB quando a Bahia recebe doses da vacina contra mpox e repassar a nova orientação (via subcutânea e grupos) a Serrinha, Ilhéus e São Sebastião do Passé.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Seguir cobrando a notificação de mpox em até 24 horas nos municípios atendidos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Conferir no InvestSUS se os municípios atendidos têm proposta de emenda pendente (hoje nenhum aparece nas portarias de equipamentos e custeio).",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Lembrar os gestores do Censo de mamografia (até 16/01/2027) e do Mais Médicos (inscrições até 26/12).",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Divulgar às equipes de vigilância o curso gratuito de mudanças climáticas e saúde (5 mil vagas).",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "IG: nenhuma issue aberta com label instagram-post ou nova-fonte.",
+   "FNS e COSEMS-BA: sem item novo desde 16/12.",
+   "CIB-BA: página lista até a Resolução nº 330.",
+   "As 13 retificações da SAES/MS (DOU 21/12, p. 123) não vieram com o texto corrigido; ficha resumida."
+  ]
+ },
+ {
   "data": "2026-12-20",
   "hora": "10:07",
   "conferidas": 8,
