@@ -52,14 +52,15 @@ Cada edição do diário vira uma ficha por ato que interessa à saúde, ao dinh
 Atos só de pessoal (nomeação, férias de uma pessoa) e licitações comuns ficam de fora.
 Toda ficha de diário municipal tem `municipios` = [o município] e nível "Alto".
 `tipo` = Decreto, Lei, Portaria, Edital etc. (o tipo do ato); `orgao` = "Prefeitura de <município>"; `link` = o PDF da edição.
+Grave `link` e `anexos[].url` sempre com `https://`: o app não abre endereço `http://`. Os diários de Serrinha e Buritirama dão o PDF com `http://`; troque por `https://` (testado em 21/12/2026: os dois abrem).
 
 | id | Como ler |
 |---|---|
 | `do-itirucu`, `do-ubata`, `do-itacare`, `do-urucuca`, `do-sspasse` | Portal IMAP. `POST https://diof.io.org.br/api/diario-oficial/edicoes-anteriores` com JSON `{"cod_cliente":N,"dat_envio_ini":"AAAA-MM-DDT03:00:00.000Z","dat_envio_fim":"AAAA-MM-DDT23:59:00.000Z","des_observacao":null}` (o `N` está no campo `cod_cliente` da fonte: Itiruçu 399, Ubatã 795, Itacaré 355, Uruçuca 806, São Sebastião do Passé 725). Cada edição traz `dat_envio`, `cod_documento` e `des_observacao` (o sumário, separado por `<br />`). PDF: `https://sai.io.org.br/Handler.ashx?f=diario&query=<cod_documento>&c=<cod_cliente>&m=0`. Leia o texto com `pypdf`. |
-| `do-serrinha` | RSS `https://pmserrinhaba.imprensaoficial.org/feed/` (uma entrada por edição). A página da edição tem o link do PDF (`www.imprensaoficial.org/pdf/baixar.php?arquivo=...pdf`). |
+| `do-serrinha` | RSS `https://pmserrinhaba.imprensaoficial.org/feed/` (uma entrada por edição). A página da edição (o `<link>` do item) tem o link do PDF (`http://www.imprensaoficial.org/pdf/baixar.php?arquivo=...pdf`; grave com `https://`). |
 | `do-serrapreta` | `https://pmserrapreta.transparenciaoficialba.com/diariooficial/?ano=AAAA&mes=MM` lista os PDFs do mês (`../arquivos/publicacoes/AAAA/PM_SERRA_PRETA_DD_MM_AA_NN.pdf`, um por ato, com título na página). |
-| `do-buritirama` | JSON `https://buritirama.ba.gov.br/diario-oficial/dados/calendario/?ano=AAAA&mes=M`: em `dias`, cada edição tem `data`, `edicao`, `resumo` (o sumário) e `parte1` (link do PDF; troque espaços por `%20`). |
-| `noticias-municipios` | Para cada município da lista: Google Notícias `https://news.google.com/rss/search?q="<município>"+saúde+Bahia+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419` (use o nome com acento, entre aspas). Também os RSS das prefeituras que têm: `https://conceicaodocoite.ba.gov.br/feed/`, `https://www.serrinha.ba.gov.br/feed/`, `https://itacare.ba.gov.br/feed/`, `https://urucuca.ba.gov.br/feed/`. Só entra notícia de saúde, dinheiro ou prazo do município; confira que o município citado é o da Bahia. Ficha com `tipo` = "Notícia", `link` = o endereço da notícia (abra o link para ler o texto; se não abrir, use o título e o trecho do RSS e diga "texto completo não disponível"). |
+| `do-buritirama` | JSON `https://buritirama.ba.gov.br/diario-oficial/dados/calendario/?ano=AAAA&mes=M`: em `dias`, cada edição tem `data`, `edicao`, `resumo` (o sumário) e `parte1` (link do PDF; troque espaços por `%20` e `http://` por `https://`). |
+| `noticias-municipios` | Para cada município da lista: Google Notícias `https://news.google.com/rss/search?q="<município>"+saúde+Bahia+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419` (use o nome com acento, entre aspas). Também os RSS das prefeituras que têm: `https://conceicaodocoite.ba.gov.br/feed/`, `https://www.serrinha.ba.gov.br/feed/`, `https://itacare.ba.gov.br/feed/`, `https://urucuca.ba.gov.br/feed/`. Só entra notícia de saúde, dinheiro ou prazo do município; confira que o município citado é o da Bahia. Ficha com `tipo` = "Notícia", `link` = o endereço da notícia no site que publicou. Atenção: o `<link>` do Google Notícias (`news.google.com/rss/articles/<id>`) abre uma página do Google, não a notícia. Para achar o endereço de verdade: (1) baixe `https://news.google.com/rss/articles/<id>` e tire da página os atributos `data-n-a-sg` e `data-n-a-ts`; (2) faça `POST https://news.google.com/_/DotsSplashUi/data/batchexecute` com `Content-Type: application/x-www-form-urlencoded` e corpo `f.req=` + o JSON `[[["Fbv4je","[\"garturlreq\",[[\"X\",\"X\",[\"X\",\"X\"],null,null,1,1,\"US:en\",null,1,null,null,null,null,null,0,1],\"X\",\"X\",1,[1,1,1],1,1,null,0,0,null,0],\"<id>\",<ts>,\"<sg>\"]"]]]` (codificado para URL); (3) a resposta tem, depois da primeira linha em branco, um JSON; o endereço está em `json.loads(json.loads(bloco)[0][2])[1]` (testado em 21/12/2026 com 3 notícias de Serrinha). Abra esse endereço para ler o texto. Se não der, use o site do campo `<source url>` do item, o título e o trecho do RSS, deixe `link` = o link do Google e diga "texto completo não disponível". O nome do município aparece também em outros estados (ex.: bairro Serrinha em Campos, RJ): só entra se for o município da Bahia. |
 
 Não têm diário legível: Conceição do Coité (o portal diario.indap.org.br devolve lista vazia) e Ilhéus (o site da prefeitura bloqueia leitura automática, erro 403).
 Estão em `fontes.json` com `ativo: false`. Não tente contornar bloqueio. Esses dois municípios ficam cobertos só por `noticias-municipios` e pelas outras fontes.
@@ -107,17 +108,17 @@ Nunca grave link externo de imagem: vários sites bloqueiam.
 ```json
 {
   "id": "fonte-identificador-estavel",
-  "fonte": "legis|ms|fns|conasems|cosemsba|sesab|cib|ig|<nova>",
+  "fonte": "legis|ms|fns|conasems|cosemsba|sesab|cib|ig|do-<município>|noticias-municipios|<nova>",
   "data": "AAAA-MM-DD (publicação)",
   "coletado": "AAAA-MM-DD (hoje)",
-  "tipo": "Portaria|Resolução CIB|Notícia|Nota técnica|Publicação|Post|Vídeo",
+  "tipo": "Portaria|Resolução CIB|Decreto|Lei|Edital|Chamamento|Consulta pública|Notícia|Nota técnica|Publicação|Post|Vídeo",
   "numero": "Portaria GM/MS nº 12.645 (ou vazio)",
   "orgao": "Ministério da Saúde",
   "titulo": "título claro, sem o número",
   "tema": "Financiamento|Atenção primária|Vigilância|Regulação|Gestão de pessoas|Emendas|Sistemas de informação|Investimento|Regionalização|Gestão",
   "assunto": "Legislação|Dinheiro e prazos|Notícias|Redes sociais",
   "municipios": ["municípios atendidos citados"],
-  "prazo": "AAAA-MM-DD ou vazio",
+  "prazo": "AAAA-MM-DD ou vazio (nunca DD/MM/AAAA)",
   "resumo": "2-3 frases",
   "pontos": ["pontos principais"],
   "impacto": "1-2 frases: o que muda para os municípios atendidos",
