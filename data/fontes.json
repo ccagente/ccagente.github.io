@@ -78,5 +78,122 @@
    "regulacaodeaaz",
    "taisconsultorasaude"
   ]
+ },
+ {
+  "id": "do-itirucu",
+  "nome": "Diário Oficial de Itiruçu",
+  "tipo": "diario-imap",
+  "url": "https://diario.itirucu.ba.gov.br",
+  "foco": "Atos da prefeitura de Itiruçu (decretos, portarias, saúde, licitações)",
+  "ativo": true,
+  "categoria": "Municípios",
+  "municipio": "Itiruçu",
+  "cod_cliente": 399
+ },
+ {
+  "id": "do-ubata",
+  "nome": "Diário Oficial de Ubatã",
+  "tipo": "diario-imap",
+  "url": "https://diario.ubata.ba.gov.br",
+  "foco": "Atos da prefeitura de Ubatã",
+  "ativo": true,
+  "categoria": "Municípios",
+  "municipio": "Ubatã",
+  "cod_cliente": 795
+ },
+ {
+  "id": "do-itacare",
+  "nome": "Diário Oficial de Itacaré",
+  "tipo": "diario-imap",
+  "url": "https://sai.io.org.br/ba/itacare/Site/DiarioOficial",
+  "foco": "Atos da prefeitura de Itacaré",
+  "ativo": true,
+  "categoria": "Municípios",
+  "municipio": "Itacaré",
+  "cod_cliente": 355
+ },
+ {
+  "id": "do-urucuca",
+  "nome": "Diário Oficial de Uruçuca",
+  "tipo": "diario-imap",
+  "url": "https://sai.io.org.br/ba/urucuca/Site/DiarioOficial",
+  "foco": "Atos da prefeitura de Uruçuca",
+  "ativo": true,
+  "categoria": "Municípios",
+  "municipio": "Uruçuca",
+  "cod_cliente": 806
+ },
+ {
+  "id": "do-sspasse",
+  "nome": "Diário Oficial de São Sebastião do Passé",
+  "tipo": "diario-imap",
+  "url": "https://sai.io.org.br/ba/saosebastiaodopasse/site/diariooficial",
+  "foco": "Atos da prefeitura de São Sebastião do Passé",
+  "ativo": true,
+  "categoria": "Municípios",
+  "municipio": "São Sebastião do Passé",
+  "cod_cliente": 725
+ },
+ {
+  "id": "do-serrinha",
+  "nome": "Diário Oficial de Serrinha",
+  "tipo": "rss",
+  "url": "https://pmserrinhaba.imprensaoficial.org/",
+  "foco": "Atos da prefeitura de Serrinha",
+  "ativo": true,
+  "categoria": "Municípios",
+  "municipio": "Serrinha",
+  "rss": "https://pmserrinhaba.imprensaoficial.org/feed/"
+ },
+ {
+  "id": "do-serrapreta",
+  "nome": "Diário Oficial de Serra Preta",
+  "tipo": "site",
+  "url": "https://pmserrapreta.transparenciaoficialba.com/diariooficial/",
+  "foco": "Atos da prefeitura de Serra Preta",
+  "ativo": true,
+  "categoria": "Municípios",
+  "municipio": "Serra Preta"
+ },
+ {
+  "id": "do-buritirama",
+  "nome": "Diário Oficial de Buritirama",
+  "tipo": "site",
+  "url": "https://buritirama.ba.gov.br/diario-oficial/",
+  "foco": "Atos da prefeitura de Buritirama",
+  "ativo": true,
+  "categoria": "Municípios",
+  "municipio": "Buritirama"
+ },
+ {
+  "id": "do-coite",
+  "nome": "Diário Oficial de Conceição do Coité",
+  "tipo": "site",
+  "url": "https://conceicaodocoite.ba.gov.br/diario-oficial/",
+  "foco": "Atos da prefeitura de Conceição do Coité",
+  "ativo": false,
+  "categoria": "Municípios",
+  "municipio": "Conceição do Coité",
+  "obs": "Não deu para ler: o portal do diário (diario.indap.org.br) não devolve as edições de Coité."
+ },
+ {
+  "id": "do-ilheus",
+  "nome": "Diário Oficial de Ilhéus",
+  "tipo": "site",
+  "url": "https://www.ilheus.ba.gov.br/",
+  "foco": "Atos da prefeitura de Ilhéus",
+  "ativo": false,
+  "categoria": "Municípios",
+  "municipio": "Ilhéus",
+  "obs": "Não deu para ler: o site da prefeitura bloqueia leitura automática (erro 403)."
+ },
+ {
+  "id": "noticias-municipios",
+  "nome": "Notícias dos municípios",
+  "tipo": "rss",
+  "url": "https://news.google.com/",
+  "foco": "Notícias de saúde que citam os municípios atendidos (Google Notícias e sites das prefeituras de Coité, Serrinha, Itacaré e Uruçuca)",
+  "ativo": true,
+  "categoria": "Municípios"
  }
 ]

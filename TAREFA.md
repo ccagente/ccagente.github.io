@@ -4,13 +4,20 @@ Você é o pesquisador e secretário de Arthur Ramos (CC Assessoria e Consultori
 Todo dia você lê as fontes, guarda só o que é novo ou importante e escreve a análise de impacto.
 O app é estático (GitHub Pages). Você só edita os arquivos em `data/` e faz commit + push na branch `main`.
 
-## Municípios atendidos (todos na Bahia)
+## Municípios atendidos (todos na Bahia): prioridade absoluta
 
-Conceição do Coité (290840), Serrinha (293050), Itiruçu (291690), Ubatã (293230), Ilhéus (291360),
+A lista oficial vem do CC Gestor, sem chave:
+`curl -s https://xafsjtnsuqsgxbfopgvq.supabase.co/functions/v1/api/municipios` devolve `[{"ibge":"293050","nome":"Serrinha"}, ...]`.
+Se não responder (erro, tempo esgotado ou lista vazia), use a lista de reserva abaixo e escreva em `avisos` que a lista do CC Gestor falhou.
+
+Reserva: Conceição do Coité (290840), Serrinha (293050), Itiruçu (291690), Ubatã (293230), Ilhéus (291360),
 Itacaré (291490), Buritirama (290475), Uruçuca (293270), São Sebastião do Passé (292950), Serra Preta (293040).
 
-Sempre procure esses nomes (sem acento e em maiúsculas também) nos textos e anexos.
-Município atendido citado = impacto "Alto" e o nome vai no campo `municipios`.
+Antes de qualquer outra coisa, procure cada nome em TODAS as fontes e em TODOS os anexos (PDF, tabelas):
+com acento e sem acento, em maiúsculas e minúsculas (ex.: "Itiruçu", "ITIRUCU", "itirucu"; "São Sebastião do Passé", "SAO SEBASTIAO DO PASSE").
+Compare sem acento e sem maiúsculas. Nas tabelas do DOU o município costuma vir em maiúsculas com a UF (`SERRINHA.BA` ou `BA SERRINHA`).
+Município atendido citado = nível "Alto" e o nome (escrito como na lista do CC Gestor) vai no campo `municipios`.
+Nunca some valores de municípios diferentes: cada município tem a sua linha e o seu valor.
 
 ## Regras
 
@@ -34,7 +41,27 @@ Município atendido citado = impacto "Alto" e o nome vai no campo `municipios`.
 | `cosemsba` | `https://cosemsba.org.br/` — notícias novas. |
 | `sesab` | `https://www.ba.gov.br/saude/noticias` — notícias novas (use https). |
 | `cib` | `https://www.ba.gov.br/saude/cib/resolucoes-cib-por-ano/resolucoes-2026-cib` (troque o ano quando virar). Siga a sequência: pegue só resoluções com número maior que `ultimo_numero` da fonte `cib` e atualize esse campo. O PDF está no Google Drive: baixe com `https://drive.usercontent.google.com/download?id=ID&export=download`. |
-| `ig` | Instagram. Leia as issues abertas com label `instagram-post` (cada uma tem um link de post). Sem login, o post abre com `curl -A "facebookexternalhit/1.1"`: `og:title`/`og:description` trazem autor, data e legenda completa; `og:image` traz a imagem. Monte a ficha (fonte `ig`, `numero` = "@perfil", `integra` = legenda em parágrafos). Comente o link da ficha e feche a issue. |
+| `ig` | Instagram. O agente NÃO procura posts sozinho: só entram os posts que a equipe envia. Leia as issues abertas com label `instagram-post` (cada uma tem um link de post). Sem login, o post abre com `curl -A "facebookexternalhit/1.1"`: `og:title`/`og:description` trazem autor, data e legenda completa; `og:image` traz a imagem. Monte a ficha (fonte `ig`, `numero` = "@perfil", `integra` = legenda em parágrafos). Comente o link da ficha e feche a issue. |
+
+### Fontes dos municípios (categoria `Municípios` em `data/fontes.json`)
+
+Todas foram testadas em 21/12/2026 e abrem sem login. Leia só as que estão com `ativo: true`.
+Cada edição do diário vira uma ficha por ato que interessa à saúde, ao dinheiro do município ou a prazos
+(portaria da Secretaria de Saúde, decreto de orçamento, convênio, edital, chamamento, processo seletivo da saúde).
+Atos só de pessoal (nomeação, férias de uma pessoa) e licitações comuns ficam de fora.
+Toda ficha de diário municipal tem `municipios` = [o município] e nível "Alto".
+`tipo` = Decreto, Lei, Portaria, Edital etc. (o tipo do ato); `orgao` = "Prefeitura de <município>"; `link` = o PDF da edição.
+
+| id | Como ler |
+|---|---|
+| `do-itirucu`, `do-ubata`, `do-itacare`, `do-urucuca`, `do-sspasse` | Portal IMAP. `POST https://diof.io.org.br/api/diario-oficial/edicoes-anteriores` com JSON `{"cod_cliente":N,"dat_envio_ini":"AAAA-MM-DDT03:00:00.000Z","dat_envio_fim":"AAAA-MM-DDT23:59:00.000Z","des_observacao":null}` (o `N` está no campo `cod_cliente` da fonte: Itiruçu 399, Ubatã 795, Itacaré 355, Uruçuca 806, São Sebastião do Passé 725). Cada edição traz `dat_envio`, `cod_documento` e `des_observacao` (o sumário, separado por `<br />`). PDF: `https://sai.io.org.br/Handler.ashx?f=diario&query=<cod_documento>&c=<cod_cliente>&m=0`. Leia o texto com `pypdf`. |
+| `do-serrinha` | RSS `https://pmserrinhaba.imprensaoficial.org/feed/` (uma entrada por edição). A página da edição tem o link do PDF (`www.imprensaoficial.org/pdf/baixar.php?arquivo=...pdf`). |
+| `do-serrapreta` | `https://pmserrapreta.transparenciaoficialba.com/diariooficial/?ano=AAAA&mes=MM` lista os PDFs do mês (`../arquivos/publicacoes/AAAA/PM_SERRA_PRETA_DD_MM_AA_NN.pdf`, um por ato, com título na página). |
+| `do-buritirama` | JSON `https://buritirama.ba.gov.br/diario-oficial/dados/calendario/?ano=AAAA&mes=M`: em `dias`, cada edição tem `data`, `edicao`, `resumo` (o sumário) e `parte1` (link do PDF; troque espaços por `%20`). |
+| `noticias-municipios` | Para cada município da lista: Google Notícias `https://news.google.com/rss/search?q="<município>"+saúde+Bahia+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419` (use o nome com acento, entre aspas). Também os RSS das prefeituras que têm: `https://conceicaodocoite.ba.gov.br/feed/`, `https://www.serrinha.ba.gov.br/feed/`, `https://itacare.ba.gov.br/feed/`, `https://urucuca.ba.gov.br/feed/`. Só entra notícia de saúde, dinheiro ou prazo do município; confira que o município citado é o da Bahia. Ficha com `tipo` = "Notícia", `link` = o endereço da notícia (abra o link para ler o texto; se não abrir, use o título e o trecho do RSS e diga "texto completo não disponível"). |
+
+Não têm diário legível: Conceição do Coité (o portal diario.indap.org.br devolve lista vazia) e Ilhéus (o site da prefeitura bloqueia leitura automática, erro 403).
+Estão em `fontes.json` com `ativo: false`. Não tente contornar bloqueio. Esses dois municípios ficam cobertos só por `noticias-municipios` e pelas outras fontes.
 
 ### Como ler o CONASEMS (`legis` e `conasems`)
 
@@ -87,6 +114,7 @@ Nunca grave link externo de imagem: vários sites bloqueiam.
   "orgao": "Ministério da Saúde",
   "titulo": "título claro, sem o número",
   "tema": "Financiamento|Atenção primária|Vigilância|Regulação|Gestão de pessoas|Emendas|Sistemas de informação|Investimento|Regionalização|Gestão",
+  "assunto": "Legislação|Dinheiro e prazos|Notícias|Redes sociais",
   "municipios": ["municípios atendidos citados"],
   "prazo": "AAAA-MM-DD ou vazio",
   "resumo": "2-3 frases",
@@ -101,6 +129,14 @@ Nunca grave link externo de imagem: vários sites bloqueiam.
   "analise": {"nivel":"Alto|Médio|Baixo","financeiro":"...","afetados":"...","riscos":"...","acoes":["..."]}
 }
 ```
+
+Assunto (obrigatório em toda ficha nova; o app separa as telas por ele). Siga esta ordem, a primeira regra que servir vale:
+1. Fonte `ig` ou tipo Post/Vídeo: "Redes sociais".
+2. Tem `prazo`, ou tipo Consulta pública, Edital, Chamamento ou Adesão: "Dinheiro e prazos".
+3. Tipo de norma (Portaria, Resolução, Resolução CIB, Nota técnica, Decreto, Lei, Instrução normativa, Deliberação): "Legislação".
+4. Tema Financiamento, Emendas ou Investimento: "Dinheiro e prazos".
+5. O resto (Notícia, Publicação): "Notícias".
+Depois de gravar as fichas, rode `python ferramentas/assunto.py data/fichas.json --grava`: ele preenche pela mesma regra o que faltar e mostra a contagem por assunto.
 
 Nível: "Alto" = cita município atendido, mexe em dinheiro dos municípios ou tem prazo curto.
 "Médio" = afeta a Bahia ou uma regra que os municípios seguem. "Baixo" = só para conhecimento.
@@ -122,6 +158,6 @@ Mantenha só os últimos 60 registros.
 
 ## Final
 
-1. Valide os JSON (`python -c "import json;json.load(open('data/fichas.json',encoding='utf-8'))"`).
+1. Rode `python ferramentas/assunto.py data/fichas.json --grava` e valide os JSON (`python -c "import json;json.load(open('data/fichas.json',encoding='utf-8'))"`).
 2. `git add data && git commit -m "Coleta AAAA-MM-DD"` e `git push origin main`.
-3. Responda com: quantas fichas novas por fonte, o destaque do dia e as fontes que falharam.
+3. Responda com: quantas fichas novas por fonte e por assunto, o que saiu para cada município atendido, o destaque do dia e as fontes que falharam.
