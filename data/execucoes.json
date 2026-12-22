@@ -1,5 +1,78 @@
 [
  {
+  "data": "2026-12-22",
+  "hora": "10:23",
+  "conferidas": 17,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "ok",
+   "do-ubata": "sem novidade",
+   "do-itacare": "ok",
+   "do-urucuca": "ok",
+   "do-sspasse": "ok",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "ok",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "ok"
+  },
+  "analise": "Terça-feira com dois prazos de dinheiro na semana: o ciclo de Dezembro do InvestSUS para parcela suplementar fecha hoje (22/12), e o Transferegov fecha a indicação de beneficiário hoje e o envio de propostas e plano de trabalho de emendas em 26/12. A Legislação Diária de 22/12 trouxe 22 atos novos; nenhum cita município atendido em anexo. A Portaria 12.727 (parcelas suplementares da Atenção Primária) foi republicada com asterisco; a Bahia segue igual e Serra Preta continua com R$ 600.000,00. Outras linhas da Bahia hoje: Barreiras (R$ 500.000,00), Boninal (R$ 768.007,00), Nova Itarana (R$ 1.000.000,00) e Santa Luz (R$ 500.000,00) na Portaria 12.807; Alcobaça e Gandu na 12.816; Salvador (R$ 1.000.000,00) na 12.819; e o Hospital Santa Izabel, em Salvador, como Hospital de Ensino na Portaria Conjunta 121. Nos diários municipais, o destaque é Serra Preta: Pregão 018/2026 para terceirizar serviços de saúde complementares ao SUS, com custo estimado de R$ 10.349.828,92 e disputa em 21/12. Itiruçu habilitou o hospital municipal no PMAE/PATE, São Sebastião do Passé convocou a 10ª Conferência de Saúde para 25/02/2027, Itacaré publicou o resultado do credenciamento de médicos (duas empresas aptas) e a LOA 2027 (saúde R$ 58.689.393,84), e Uruçuca publicou a LOA 2027 (receita de R$ 170.840.335,00). Coité recebeu o Prêmio Santa Dulce dos Pobres com o trabalho de gestão financeira da SMS, e Ilhéus entrou na primeira etapa da vacina contra mpox. Pode ficar de lado: PDTIC do Ministério, sanção à Helimarte, Pronon e as portarias de outros estados.",
+  "acoes": [
+   {
+    "texto": "Hoje (22/12): conferir no InvestSUS se algum município atendido ainda precisa cadastrar proposta de parcela suplementar, porque o ciclo de Dezembro fecha hoje. Serra Preta já está na Portaria 12.727 com R$ 600.000,00.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Transferegov: confirmar com os municípios atendidos as emendas pendentes. Indicação de beneficiário até 22/12; envio de proposta e plano de trabalho até 26/12; aprovação até 28/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Serra Preta: acompanhar o resultado do Pregão Eletrônico 018/2026 (R$ 10.349.828,92) e o recurso da Helpmed; confirmar o recebimento dos R$ 600.000,00 da Portaria 12.727.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Itiruçu: conferir se o CNES do Hospital Pedro Pimentel Ribeiro já recebeu o código 38.01 e pedir correção da data da Portaria SESAD-002/2026 (título de 17/12, fecho de 23/11).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "São Sebastião do Passé: oferecer apoio à comissão organizadora e ao regimento da 10ª Conferência Municipal de Saúde (25/02/2027, Câmara Municipal).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Itacaré: perguntar se há prazo de recurso no credenciamento de médicos (só uma empresa apta no lote de atenção primária) e checar o decreto financeiro de R$ 13.494.792,94 publicado 7 semanas depois da data.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus: confirmar o serviço de referência e as doses de mpox. Repassar a regra de prioridade (HIV com CD4 abaixo de 100) às demais secretarias.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Serrinha: o diário oficial bloqueou a leitura automática (403). Pedir à prefeitura o PDF das últimas edições ou tentar de novo amanhã.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Coité: parabenizar a equipe pelo Prêmio Santa Dulce dos Pobres e reaproveitar o trabalho de gestão financeira como referência para os outros municípios.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Serrinha (do-serrinha): o RSS https://pmserrinhaba.imprensaoficial.org/feed/ e a página inicial responderam 403 (bloqueio Cloudflare). Sem tentativa de contornar. Recuperar as edições perdidas quando voltar.",
+   "Conceição do Coité e Ilhéus seguem sem diário legível (ativo: false); cobertos só por notícias e demais fontes.",
+   "IG: nenhuma issue aberta com label instagram-post ou nova-fonte.",
+   "CIB-BA: a página lista até a Resolução nº 330; nada novo. COSEMS-BA: sem item novo desde 16/12 (os demais itens da página são de novembro).",
+   "Primeira coleta dos diários municipais: li as edições de 15 a 22/12 e guardei só atos de saúde, dinheiro e prazo. Decretos de crédito suplementar de rotina (Itiruçu 219-240, Ubatã 175-182, Serra Preta 211-227 e 230) ficaram sem ficha; só os de saúde com valor relevante entraram.",
+   "O PDF do diário de São Sebastião do Passé (edição 5685) é digitalizado (imagem); li o Decreto 103/2026 nas páginas 55 a 57. Na LOA 2027 de Uruçuca, o valor da função Saúde (R$ 25.575.000,00) foi lido do quadro 'Total função' e vale conferir no PDF.",
+   "Datas do cronograma do Transferegov (22, 26, 27 e 28/12) vêm sem ano na notícia do FNS; tratei como 2026.",
+   "SESAB: as páginas por http deram erro 500; usei https. Municípios atendidos pesquisados com e sem acento em todas as páginas do DOU de 22/12 (278 a 300): só Serra Preta aparece, na Portaria 12.727."
+  ]
+ },
+ {
   "data": "2026-12-21",
   "hora": "10:30",
   "conferidas": 8,
