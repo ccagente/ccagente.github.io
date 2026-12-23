@@ -1,5 +1,80 @@
 [
  {
+  "data": "2026-12-23",
+  "hora": "10:29",
+  "conferidas": 17,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "sem novidade",
+   "do-itacare": "ok",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "sem novidade",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "ok",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "ok"
+  },
+  "analise": "Quarta-feira com dinheiro novo para os municípios atendidos na Legislação Diária de 23/12 (43 atos, todos lidos nos PDFs do DOU). A Portaria 12.862 (parcelas suplementares de Média e Alta Complexidade) autoriza R$ 3.000.000,00 para Serrinha, R$ 2.400.000,00 para São Sebastião do Passé, R$ 600.000,00 para Serra Preta e R$ 184.822,00 para Buritirama (total de R$ 6.184.822,00); o pagamento depende da resolução CIB aprovando os valores (art. 6º). A Portaria 12.842 traz a parcela de dezembro da assistência financeira complementar (piso da enfermagem): nove municípios atendidos somam R$ 1.924.458,97 transferidos (Uruçuca não aparece), com desconto de saldo em conta em Coité (R$ 8.974,09), Serrinha (R$ 6.493,06) e Ubatã (R$ 7.914,83). A Portaria 12.844 fixa o Componente Básico da Assistência Farmacêutica de 2027: os dez municípios somam R$ 364.581,89 por mês e R$ 4.374.982,68 por ano (Ilhéus R$ 134.768,70 por mês, Serrinha R$ 60.341,60, Coité R$ 51.015,70). As demais portarias de emenda e parcela suplementar têm linhas da Bahia (Gentio do Ouro, Dário Meira, Pintadas, Medeiros Neto, Itabuna, Candeal, Alagoinhas e 66 municípios nas portarias 12.821, 12.836 e 12.861), mas nenhum município atendido. Na saúde, a Sesab confirma casos de mpox em São Sebastião do Passé (2) e Conceição do Coité (1), e o Ministério abriu inscrições até 04/01/2027 para a 2ª turma do curso de Coordenação do Cuidado na APS. Nos diários municipais, Serra Preta publicou a LOA 2027 (Fundo Municipal de Saúde R$ 25.550.712,00) e o Decreto 231 (R$ 137.967,60 para a saúde), e Itacaré criou o Comitê da Crise Hídrica, que deve ser instalado até 31/12. Pode ficar de lado: Comissão do Bloco G, certificação de hospitais de ensino (PE e CE), cartilhas de formação e as portarias de outros estados.",
+  "acoes": [
+   {
+    "texto": "Portaria 12.862: confirmar com Serrinha (R$ 3.000.000,00), São Sebastião do Passé (R$ 2.400.000,00), Serra Preta (R$ 600.000,00) e Buritirama (R$ 184.822,00) se a resolução CIB aprovando os valores já foi enviada e quando o FNS paga.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Portaria 12.842 (piso da enfermagem, dezembro): conferir o crédito nos fundos de Buritirama, Coité, Ilhéus, Itacaré, Itiruçu, São Sebastião do Passé, Serra Preta, Serrinha e Ubatã (R$ 1.924.458,97 no total) e pedir explicação do desconto de saldo em Coité, Serrinha e Ubatã.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Portaria 12.844 (Assistência Farmacêutica 2027): lançar os valores mensais dos dez municípios no planejamento de 2027 e conferir a contrapartida na LOA de cada um.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Prazo curto: inscrições até 04/01/2027 no curso gratuito de Coordenação do Cuidado na APS (2ª turma). Avisar hoje as secretarias de saúde; a Mostra de experiências fecha em 28/02/2027.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Transferegov: seguem abertos o envio de propostas e plano de trabalho das emendas (até 26/12) e a aprovação (até 28/12), conforme a coleta de 22/12. Confirmar o que ainda falta em cada município atendido.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Mpox: ligar para as vigilâncias de São Sebastião do Passé (2 casos) e Conceição do Coité (1 caso) para checar notificação e contatos; repassar os critérios de vacina às demais secretarias antes do Carnaval.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Itacaré: acompanhar a instalação do Comitê da Crise Hídrica até 31/12/2026 e o plano de contingência; perguntar se a Secretaria de Saúde já indicou representante e se há plano de água para as unidades de saúde.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Serrinha: ler o edital do concurso (286 vagas, inscrições de 11/01 a 28/02/2027) para ver vagas de saúde e impacto na folha; pedir o boletim semanal do Gripário (208 atendimentos e 23 casos de Covid-19 de 14 a 20/12).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Serra Preta: comparar a dotação do Fundo Municipal de Saúde na LOA 2027 (R$ 25.550.712,00) com o Pregão 018/2026 (R$ 10.349.828,92) e conferir o remanejamento de R$ 73.137,97 do Decreto 231.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Serrinha: o diário oficial segue bloqueado (403). Pedir à prefeitura as edições recentes em PDF ou tentar de novo amanhã.",
+    "nivel": "Médio"
+   }
+  ],
+  "avisos": [
+   "Serrinha (do-serrinha): o RSS https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403 (bloqueio Cloudflare), igual a ontem. Sem tentativa de contornar. Recuperar as edições perdidas quando voltar.",
+   "Conceição do Coité e Ilhéus seguem sem diário legível (ativo: false); cobertos só por notícias e demais fontes.",
+   "São Sebastião do Passé: o PDF da edição 5695 (22/12, Decretos Financeiros 57, 59 e 62/2026) é digitalizado e não tem texto legível; sem ficha. Ubatã (Chamamento Aldir Blanc), Uruçuca (concorrência de escola e decretos de cultura) e Buritirama (recesso de fim de ano, cestas básicas) só trouxeram atos fora de saúde.",
+   "IG: nenhuma issue aberta com label instagram-post ou nova-fonte.",
+   "CIB-BA: a página lista até a Resolução nº 330; nada novo. COSEMS-BA: sem item novo desde 16/12. FNS: os itens da página são de 19/11 a 03/12 (antigos); Conasems: último item de 18/12 (já guardado).",
+   "Legislação Diária de 23/12: li as páginas 418 a 536 e 673 do DOU. A Portaria 12.842 ocupa 40 páginas; as linhas da Bahia (393) estão completas. A Portaria Conjunta 124 não traz hospital da Bahia."
+  ]
+ },
+ {
   "data": "2026-12-22",
   "hora": "10:23",
   "conferidas": 17,
