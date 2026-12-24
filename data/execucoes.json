@@ -1,5 +1,76 @@
 [
  {
+  "data": "2026-12-24",
+  "hora": "10:40",
+  "conferidas": 17,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "ok",
+   "do-itacare": "sem novidade",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "ok",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "ok",
+   "do-buritirama": "ok",
+   "noticias-municipios": "ok"
+  },
+  "analise": "Quinta-feira com a Legislação Diária de 24/12 (49 atos, todos lidos nos PDFs do DOU): só um ato cita município atendido. A Portaria SAES 5.583 habilita a clínica de hemodiálise Centro de Assistência Integral ao Paciente Renal, de Ilhéus, no Agora Tem Especialistas, com limite de R$ 1.465.575,87 por ano em créditos financeiros (CVCF); não é repasse ao Fundo Municipal. O resto é de outros estados: 8 renovações de UPA 24h (R$ 1.500.000,00 a R$ 3.900.000,00 por ano cada), emendas de equipamentos só para o Distrito Federal, habilitações de hemodiálise e CEBAS. A Portaria Conjunta 120 aprova o novo PCDT do Transtorno Bipolar, regra nacional que a regulação e a saúde mental dos municípios devem seguir. A maior notícia para os municípios está nos diários: Serra Preta abriu crédito suplementar de R$ 985.000,00 na Atenção Primária com recursos federais do SUS (Decreto 234) e remanejou R$ 463.680,00 (Decreto 233, com R$ 323.700,00 para a saúde). São Sebastião do Passé publicou três decretos financeiros assinados em 09/11 (o maior: R$ 402.000,00 para a Média Complexidade). Buritirama republicou o credenciamento de serviços complementares do SUS, com entrega de documentos a partir de 07/01/2027. O FNS divulgou a planilha por CNES do piso da enfermagem de dezembro (R$ 1.924.458,97 para nove municípios atendidos, já na Portaria 12.842). Em Ilhéus, a prefeitura não pagará 13º aos contratados e recebeu 6 pulverizadores contra o Aedes (infestação de 6,1%). Pode ficar de lado: portarias de UPA e hemodiálise de outros estados, CEBAS, Pronon/Pronas e PET-Saúde.",
+  "acoes": [
+   {
+    "texto": "Serra Preta, Decretos 234 e 233: confirmar com a contabilidade o empenho dos R$ 985.000,00 federais (ESF/AP, material de consumo) e a sobra de material de consumo depois de R$ 259.000,00 remanejados, antes de 31/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus, Portaria SAES 5.583: avisar a Secretaria de Saúde da habilitação da clínica de hemodiálise (R$ 1.465.575,87 por ano em CVCF) e conferir a produção homologada.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Buritirama: pedir o edital do Credenciamento 009/2025 e avisar prestadores locais; documentos de 07/01/2027 a 07/01/2028.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Piso da enfermagem (Portaria 12.842): baixar a planilha por CNES do FNS e conferir o crédito nos nove municípios; cobrar a explicação do desconto em Coité, Serrinha e Ubatã.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus: acompanhar a crise de caixa (sem 13º para contratados) e o risco de dengue (infestação de 6,1%); perguntar se há contratados da saúde atingidos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Mpox: repassar às equipes de Coité e São Sebastião do Passé as vias subcutânea e intradérmica de vacinação e checar a chegada de doses com a Sesab.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "São Sebastião do Passé, Decretos 57, 59 e 62: conferir o empenho dos R$ 402.000,00 da Média Complexidade antes do fim do exercício (decretos assinados em 09/11 e publicados em 22/12).",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "PCDT do Transtorno Bipolar (Portaria Conjunta 120): repassar à saúde mental e à regulação dos municípios atendidos.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Ubatã: chamamento cultural da Aldir Blanc fecha em 19/01/2027 (expediente suspenso de 24/12 a 03/01); só repassar ao setor de cultura, se for caso.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Diário Oficial de Serrinha (imprensaoficial.org): o RSS devolve erro 403 (Cloudflare) mesmo com User-Agent de navegador completo; falhou também em 23/12. Serrinha ficou coberta só pela Legislação Diária e pelas notícias da prefeitura.",
+   "Diário de São Sebastião do Passé: os PDFs das edições 5695 e 5697 não têm texto digital; os Decretos 57, 59 e 62 foram lidos nas imagens das páginas. A edição 5697 (Decreto 105/2026, pontos facultativos de fim de ano) não foi lida.",
+   "Itiruçu: nenhuma edição publicada de 22 a 24/12. Itacaré, Ubatã e Uruçuca publicaram edições sem ato de saúde (contratos, LOA já registrada, credenciamentos de refeições e frota).",
+   "Fabamed/Hospital Costa do Cacau (Ilhéus, 13º e ameaça de greve): o site costasulfm.com.br bloqueou a leitura (403); a notícia não entrou.",
+   "CIB-BA: última resolução continua a 330/2026. Instagram: nenhuma issue aberta com label instagram-post ou nova-fonte.",
+   "Notícia do FNS sobre o piso da enfermagem cita \"parcelas de Novembro\" no corpo do texto; título, planilha e Portaria 12.842 são de dezembro."
+  ]
+ },
+ {
   "data": "2026-12-23",
   "hora": "10:29",
   "conferidas": 17,
