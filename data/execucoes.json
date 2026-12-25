@@ -1,5 +1,54 @@
 [
  {
+  "data": "2026-12-25",
+  "hora": "10:30",
+  "conferidas": 17,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "sem novidade",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "sem novidade",
+   "do-itacare": "sem novidade",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "sem novidade",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "sem novidade",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "ok"
+  },
+  "analise": "Dia de Natal, coleta curta. A Legislação Diária do CONASEMS de 25/12 traz só um aviso: o DOU está indisponível e as portarias serão publicadas depois. Não há portaria nova hoje. O destaque é Ilhéus: trabalhadores do Hospital Costa do Cacau anunciaram greve a partir de 28/12 por salários e 13º atrasados, e a Fabamed prometeu pagar a segunda parcela do 13º. Os valores não foram informados. O Ministério da Saúde alertou para o avanço da covid-19 em 23 estados (mais de 95% dos idosos e gestantes sem vacina em dia) e articulou ações contra a mpox. Nenhum diário municipal teve ato novo de saúde ou dinheiro. A CIB-BA segue na resolução 330. Pode ficar de lado: notícias festivas da Sesab e do COSEMS-BA.",
+  "acoes": [
+   {
+    "texto": "Ilhéus: confirmar com a Sesau se o Hospital Costa do Cacau manterá serviços essenciais na greve que começa em 28/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Rodar de novo a Legislação Diária assim que o CONASEMS publicar as portarias de 25/12 (DOU indisponível hoje).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Reforçar a vacinação de idosos, gestantes e crianças contra a covid-19 nos municípios atendidos.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Acompanhar a nota da Anvisa sobre mpox e a vacinação em Ilhéus.",
+    "nivel": "Médio"
+   }
+  ],
+  "avisos": [
+   "do-serrinha: o feed https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403 (página 'Attention Required! | Cloudflare'), mesmo com User-Agent de navegador. Não contornado.",
+   "legis: edição de 25/12 só com aviso de DOU indisponível; nenhuma portaria publicada.",
+   "noticias-municipios: o endereço real das notícias do Google Notícias não pôde ser resolvido (batchexecute sem resposta válida); a ficha de Ilhéus ficou com o link do Google e 'texto completo não disponível'.",
+   "Lista de municípios do CC Gestor respondeu normalmente (10 municípios)."
+  ]
+ },
+ {
   "data": "2026-12-24",
   "hora": "10:40",
   "conferidas": 17,

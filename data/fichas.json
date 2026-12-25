@@ -51162,5 +51162,166 @@
     "Verificar se o município pode pedir mais equipamentos ou veículos de fumacê ao Ministério e à Sesab."
    ]
   }
+ },
+ {
+  "id": "ms-covid-vacinacao-festas-2026-12-24",
+  "fonte": "ms",
+  "data": "2026-12-24",
+  "coletado": "2026-12-25",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Covid-19 avança em 23 estados; Ministério alerta que mais de 95% de idosos e gestantes estão sem vacina em dia",
+  "tema": "Vigilância",
+  "assunto": "Notícias",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Análise do Ministério da Saúde mostra que mais de 95% dos idosos e das gestantes não estão com a vacinação contra a covid-19 em dia. Entre crianças menores de 2 anos, mais de 90% não receberam nenhuma dose. Os casos de síndrome gripal crescem em 23 unidades da Federação.",
+  "pontos": [
+   "Mais de 95% dos idosos e das gestantes sem vacinação em dia; mais de 90% das crianças menores de 2 anos sem nenhuma dose.",
+   "Casos de síndrome gripal por covid-19 crescem em 23 UFs e em todas as faixas etárias nas últimas seis semanas (semana epidemiológica 50).",
+   "Até 21/12, o país somou 412,3 mil casos em 2026.",
+   "Em 21/12 o Ministério atualizou o Guia de Orientações para Profissionais de Saúde sobre síndrome gripal e SRAG."
+  ],
+  "impacto": "Sem valor novo para os municípios. Vale reforçar a busca ativa de idosos, gestantes e crianças nas unidades de saúde dos municípios atendidos durante as festas.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Mesmo com o avanço da covid-19 no país, a maior parte dos públicos mais vulneráveis ainda não está protegida. Nova análise do Ministério da Saúde feita nesta semana mostra que mais de 95% dos idosos e das gestantes não estão com a vacinação em dia. Entre as crianças menores de 2 anos, mais de 90% não receberam nenhuma dose."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com Natal e Ano Novo, a pasta pede que pais e responsáveis confiram a caderneta das crianças e atualizem as doses, e que idosos e gestantes procurem uma unidade de saúde. A vacina é oferecida gratuitamente pelo SUS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Dados até a semana epidemiológica 50 (13 a 19 de dezembro) mostram crescimento dos casos de síndrome gripal por covid-19 em 23 unidades da Federação. Até 21 de dezembro, o país contabilizou 412,3 mil casos em 2026. O InfoGripe/Fiocruz aponta seis estados em alerta ou risco para SRAG: Maranhão, Mato Grosso do Sul, Minas Gerais, Pará, Rio de Janeiro e Santa Catarina."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A pasta também recomenda lavar as mãos, manter ambientes ventilados e usar máscara em caso de sintomas gripais."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/0160c0eb493a.jpg"
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/covid-19-ministerio-da-saude-alerta-para-importancia-da-vacinacao-antes-das-festas-de-fim-de-ano",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem efeito financeiro direto. Valor não informado.",
+   "afetados": "Secretarias municipais de saúde, equipes de vacinação e atenção primária; idosos, gestantes e crianças pequenas.",
+   "riscos": "Aumento de casos e internações no verão; baixa cobertura vacinal; pressão sobre UPAs e hospitais municipais no fim de ano.",
+   "acoes": [
+    "Reforçar a vacinação de idosos, gestantes e crianças menores de 2 anos nas unidades dos municípios atendidos.",
+    "Divulgar a orientação do Ministério nas redes das secretarias.",
+    "Conferir se as equipes conhecem o Guia atualizado de síndrome gripal e SRAG."
+   ]
+  }
+ },
+ {
+  "id": "ms-mpox-anvisa-aeroportos-grindr-2026-12-24",
+  "fonte": "ms",
+  "data": "2026-12-24",
+  "coletado": "2026-12-25",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Ministério da Saúde articula Anvisa, aeroportos e aplicativo de encontros para reforçar prevenção à mpox",
+  "tema": "Vigilância",
+  "assunto": "Notícias",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "O Ministério da Saúde reuniu Anvisa, vigilâncias sanitárias estaduais e parceiros para reforçar a prevenção à mpox nas festas de fim de ano e no Carnaval. Uma nota informativa da Anvisa terá recomendações para saunas, hotéis e outros espaços. Parceria com o Grindr vai divulgar mensagens oficiais segmentadas por cidade.",
+  "pontos": [
+   "Reuniões em 23/12 com organizadores de eventos, bares e vigilâncias sanitárias.",
+   "Nota informativa da Anvisa com recomendações para estabelecimentos de socialização.",
+   "Aeroportos vão divulgar mensagens de orientação.",
+   "Parceria firmada em 22/12 com o Grindr: mensagens curtas segmentadas por cidades e regiões, para maiores de 18 anos."
+  ],
+  "impacto": "Sem repasse novo. A vigilância sanitária municipal deve esperar orientação da Anvisa para estabelecimentos e se preparar para o Carnaval.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde se reuniu nesta semana com a Anvisa, as vigilâncias sanitárias estaduais e parceiros de diferentes setores para reforçar a prevenção à mpox. As ações incluem uma nota informativa com recomendações para estabelecimentos e reuniões com aeroportos, organizadores de eventos, bares e plataformas digitais, especialmente para as festas de fim de ano e o Carnaval."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na quarta-feira (23) houve reuniões com organizadores de eventos, representantes de bares e vigilâncias sanitárias. O Ministério participa da elaboração da nota informativa da Anvisa, que trará recomendações para saunas, hotéis e outros espaços de socialização."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na terça-feira (22), o Ministério firmou parceria com o aplicativo Grindr para divulgar informações oficiais sobre transmissão, prevenção, sintomas e busca por atendimento no SUS. As mensagens serão segmentadas por cidades e regiões e dirigidas a maiores de 18 anos. A primeira campanha será veiculada durante as festas de fim de ano."
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-articula-acoes-com-anvisa-aeroportos-e-aplicativo-de-encontros-para-reforcar-prevencao-a-mpox",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "Sem efeito financeiro direto. Valor não informado.",
+   "afetados": "Vigilâncias sanitárias e epidemiológicas municipais; estabelecimentos como saunas e hotéis; Ilhéus está na primeira etapa de vacinação contra mpox na Bahia.",
+   "riscos": "Casos de mpox em alta na Bahia (97 confirmados em 2026) e grande circulação de pessoas no verão e no Carnaval.",
+   "acoes": [
+    "Acompanhar a nota informativa da Anvisa e repassar à vigilância sanitária municipal.",
+    "Em Ilhéus, conferir a logística da vacinação contra mpox."
+   ]
+  }
+ },
+ {
+  "id": "noticias-municipios-ilheus-greve-hospital-costa-do-cacau-2026-12-23",
+  "fonte": "noticias-municipios",
+  "data": "2026-12-23",
+  "coletado": "2026-12-25",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Notícias (Rádio Costa Sul, PNBA, Giro Ipiaú, O Eco Jornal, SulBahia1)",
+  "titulo": "Ilhéus: funcionários do Hospital Costa do Cacau anunciam greve a partir de 28/12 por salários e 13º atrasados",
+  "tema": "Gestão de pessoas",
+  "assunto": "Notícias",
+  "municipios": [
+   "Ilhéus"
+  ],
+  "prazo": "2026-12-28",
+  "resumo": "Trabalhadores do Hospital Costa do Cacau, em Ilhéus, anunciaram greve a partir de segunda-feira (28/12) por atrasos de pagamento. Em 24/12 a Fabamed prometeu pagar a segunda parcela do 13º para evitar a paralisação. O Cremeb cobrou o Governo do Estado pelos atrasos.",
+  "pontos": [
+   "Greve anunciada para começar em 28/12/2026.",
+   "Motivo: salários, férias e 13º atrasados.",
+   "Em 24/12 a Fabamed prometeu pagar a segunda parcela do 13º após a ameaça.",
+   "O Cremeb cobrou o governador pelos atrasos salariais.",
+   "Valores e detalhes: não informados nos resumos lidos."
+  ],
+  "impacto": "Uma paralisação no hospital pode sobrecarregar a rede de urgência e a regulação de Ilhéus e da região. Texto completo das notícias não disponível: só títulos e fontes foram lidos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Texto completo não disponível"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Resumo montado a partir das manchetes do Google Notícias de 23 e 24/12/2026: \"Funcionários do Hospital Costa do Cacau anunciam greve a partir de segunda-feira por atrasos nos pagamentos\" (Rádio Costa Sul); \"Hospital Costa do Cacau: greve a partir do dia 28\" (PNBA); \"Cremeb cobra Jerônimo por atrasos nos salários; trabalhadores de hospital anunciam greve\" (SulBahia1); \"Fabamed promete pagar segunda parcela do 13º no Hospital Costa do Cacau após ameaça de greve\" (Rádio Costa Sul)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Não foi possível abrir o texto das matérias (o link do Google Notícias não pôde ser resolvido). Valores, número de trabalhadores e serviços afetados: não informados."
+   }
+  ],
+  "anexos": [],
+  "imagens": [],
+  "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeVJ5UGZkY040TG1yZkVUMkppSFU3ekFNODc0eEFpUUpTVVFETkRXdEZFLVhURENBSC1RVlZ1YTBHNk1QS2FHUHgtcGNpY013YkV5dWs0Nk1WYTlJNlpYbWlEUmV0RFNGNnVDSEp0Wl9HdTFSM29HQ1dVbTd5NHl5QnlMUkZKaWxmdE5PM1hZUkJSRWNjTThqdG9xblJ1ODFCYjRxNTRqNUZlbEJEQW5wQ2lOVjJMVW9nZ1p5Snd1V1M4YmNaMUpucWlWZXY2UzdqaktFREpwOUNSWDJqcWdvZklnTGgwU3N5cUhwNWdkRWRYVHAw?oc=5",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Valores de salários atrasados: não informados.",
+   "afetados": "Pacientes de Ilhéus e região atendidos no Hospital Costa do Cacau; Secretaria Municipal de Saúde de Ilhéus (regulação e urgência); trabalhadores do hospital.",
+   "riscos": "Greve a partir de 28/12 pode reduzir atendimentos e pressionar UPAs e hospitais vizinhos em pleno verão e período de arboviroses.",
+   "acoes": [
+    "Confirmar com a Sesau de Ilhéus se o hospital manterá serviços essenciais durante a greve.",
+    "Acompanhar se a Fabamed paga o 13º antes de 28/12.",
+    "Verificar planos de contingência da regulação para o fim de ano."
+   ]
+  }
  }
 ]
