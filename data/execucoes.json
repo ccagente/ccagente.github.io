@@ -1,5 +1,54 @@
 [
  {
+  "data": "2026-12-26",
+  "hora": "10:15",
+  "conferidas": 17,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "sem novidade",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "sem novidade",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "sem novidade",
+   "do-itacare": "sem novidade",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "sem novidade",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "sem novidade",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "ok"
+  },
+  "analise": "Sábado pós-Natal, coleta curta. A Legislação Diária do CONASEMS ainda não tem a edição de 26/12, e a de 25/12 segue só com o aviso de que o DOU está indisponível. O DOU também não devolveu o PDF nem a lista do dia (302 e lista vazia), então as portarias de 25 e 26/12 continuam pendentes. Nenhum município atendido apareceu em ato novo. Única ficha nova: reparos na UPA 24h de Ilhéus (valor e prazo não informados). Em Ilhéus, a greve no Hospital Costa do Cacau começa em 28/12, e a Prefeitura não pagará o 13º aos contratados; as duas fichas já estão no app. A CIB-BA segue na resolução 330. Ministério da Saúde, FNS, COSEMS-BA e Sesab só tiveram conteúdo já registrado ou festivo. Pode ficar de lado: notícias de Natal e réveillon.",
+  "acoes": [
+   {
+    "texto": "Ilhéus: confirmar com a SESAU se o Hospital Costa do Cacau manterá serviços essenciais na greve que começa em 28/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus: pedir à SESAU valor, prazo e empresa da obra na UPA 24h.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Rodar de novo a Legislação Diária assim que o CONASEMS publicar as portarias de 25 e 26/12 e procurar os municípios atendidos nos anexos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ler o diário de Serrinha pelo navegador: a leitura automática está bloqueada (403) e há dias sem conferência.",
+    "nivel": "Médio"
+   }
+  ],
+  "avisos": [
+   "do-serrinha: https://pmserrinhaba.imprensaoficial.org/feed/ e a página inicial responderam 403.",
+   "legis: edição de 25/12 sem portarias (DOU indisponível) e edição de 26/12 ainda não publicada; DOU INPDFViewer respondeu 302 sem corpo e in.gov.br/leiturajornal veio vazio.",
+   "noticias-municipios: o blog do Gusmão (Consultório na Rua de Ilhéus, 21/12) bloqueou a leitura (Cloudflare); notícia não registrada.",
+   "Instagram e nova-fonte: nenhuma issue aberta."
+  ]
+ },
+ {
   "data": "2026-12-25",
   "hora": "10:30",
   "conferidas": 17,

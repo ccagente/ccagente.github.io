@@ -51323,5 +51323,76 @@
     "Verificar planos de contingência da regulação para o fim de ano."
    ]
   }
+ },
+ {
+  "id": "noticias-municipios-ilheus-upa-24h-reparos-2026-12-21",
+  "fonte": "noticias-municipios",
+  "data": "2026-12-21",
+  "coletado": "2026-12-26",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Prefeitura de Ilhéus (SESAU)",
+  "titulo": "Ilhéus inicia reparos na UPA 24h da Avenida Esperança",
+  "tema": "Gestão",
+  "assunto": "Notícias",
+  "municipios": [
+   "Ilhéus"
+  ],
+  "prazo": "",
+  "resumo": "A Prefeitura de Ilhéus, pela Secretaria Municipal de Saúde (SESAU), começou obras de reparo na UPA 24h da Avenida Esperança. O foco são infiltrações e gotejamentos que prejudicavam o trabalho e o atendimento. A unidade segue atendendo normalmente.",
+  "pontos": [
+   "Manutenção do telhado, com manta impermeabilizante contra a água da chuva.",
+   "Colocação e adequação de batentes.",
+   "Ajuste das tubulações e conexões dos aparelhos de ar-condicionado, que pingavam e danificaram o forro de gesso.",
+   "Recuperação e pintura das áreas afetadas.",
+   "Valor da obra e prazo de conclusão: não informados."
+  ],
+  "impacto": "Melhora as condições da UPA 24h de Ilhéus, sem parar o atendimento. A notícia não traz valor nem prazo da obra.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A Prefeitura de Ilhéus, por meio da Secretaria Municipal de Saúde (SESAU), iniciou serviços de reparo na UPA 24h da Avenida Esperança, com o objetivo de melhorar as condições estruturais do espaço e proporcionar mais conforto, segurança e bem-estar aos servidores e à população que utiliza a unidade."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os serviços buscam amenizar os transtornos causados por infiltrações e gotejamentos, garantindo melhores condições de trabalho e atendimento."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os reparos incluem a manutenção do telhado, com aplicação de mantas impermeabilizantes para impedir a entrada de água da chuva, além da colocação e adequação de batentes. Também serão realizadas adequações nas tubulações e conexões dos aparelhos de ar-condicionado, que apresentavam problemas de condensação, provocando gotejamentos, manchas e danos ao forro de gesso."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O serviço contempla ainda a recuperação e pintura das áreas afetadas, restabelecendo as condições de conservação do imóvel."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Com as intervenções, a gestão municipal busca minimizar os problemas estruturais, preservar as instalações e proporcionar um ambiente mais saudável e adequado aos profissionais de saúde e à população assistida pela UPA 24h."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os atendimentos seguem normalmente durante a execução dos serviços. Para isso, os setores passaram por adequações, garantindo a continuidade da assistência à população."
+   },
+   {
+    "tipo": "assinatura",
+    "texto": "Por ASCOM SESAU, publicado no Ilhéus.Net em 21/12/2026."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/12128381d299.jpg"
+  ],
+  "link": "https://www.ilheus.net/2026/12/prefeitura-de-ilheus-inicia-reparos-na-upa-24h.html",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Não informado. A notícia não cita valor da obra nem a origem do recurso.",
+   "afetados": "Pacientes e profissionais da UPA 24h da Avenida Esperança, em Ilhéus.",
+   "riscos": "Obra sem prazo informado pode atrapalhar áreas da unidade. Infiltração e gotejamento perto de equipamentos é risco sanitário.",
+   "acoes": [
+    "Pedir à SESAU o valor, o prazo e a empresa da obra.",
+    "Conferir se há registro do gasto no portal da transparência."
+   ]
+  }
  }
 ]
