@@ -51394,5 +51394,59 @@
     "Conferir se há registro do gasto no portal da transparência."
    ]
   }
+ },
+ {
+  "id": "noticias-municipios-ilheus-alerta-mpox-2026-12-26",
+  "fonte": "noticias-municipios",
+  "data": "2026-12-26",
+  "coletado": "2026-12-27",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Prefeitura de Ilhéus (SESAU)",
+  "titulo": "Ilhéus reforça alerta sobre a mpox diante do aumento de casos na Bahia",
+  "tema": "Vigilância",
+  "assunto": "Notícias",
+  "municipios": [
+   "Ilhéus"
+  ],
+  "prazo": "",
+  "resumo": "A Secretaria Municipal de Saúde de Ilhéus reforça as orientações do Ministério da Saúde contra a mpox, por causa do aumento de casos na Bahia e das festas de fim de ano e do Carnaval. A vacina não é para a população geral: vai para públicos prioritários, a começar por pessoas vivendo com HIV em maior vulnerabilidade.",
+  "pontos": [
+   "Sintomas: lesões na pele (bolhas e crostas), febre e ínguas.",
+   "Prevenção: lavar as mãos, evitar contato com lesões e não dividir objetos pessoais.",
+   "Com sintomas, procurar uma unidade de saúde e evitar contato próximo até a avaliação.",
+   "Primeira remessa do Estado: pessoas vivendo com HIV em maior vulnerabilidade, acompanhadas em Ilhéus pelo Centro de Testagem (texto do site cortado nesse ponto)."
+  ],
+  "impacto": "Ilhéus está na primeira etapa de vacinação contra mpox na Bahia. A rede municipal precisa orientar a população e organizar a vacina dos públicos prioritários antes do Carnaval.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "A Prefeitura de Ilhéus, por meio da Secretaria Municipal de Saúde (SESAU), reforça as orientações do Ministério da Saúde para a prevenção da Mpox, diante do aumento de registros na Bahia e da proximidade das festas de fim de ano e do Carnaval."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os principais sintomas da doença incluem lesões na pele (como bolhas e crostas), febre e ínguas. Para se prevenir, a recomendação é higienizar as mãos com frequência, evitar o contato com lesões e não compartilhar objetos de uso pessoal. Ao apresentar sintomas, a orientação é procurar uma unidade de saúde e evitar contato próximo com outras pessoas até receber avaliação profissional."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "De acordo com os critérios do Ministério da Saúde, a vacina contra a Mpox não é aplicada na população em geral, mas direcionada a públicos prioritários. Na primeira remessa enviada pelo Estado, serão contempladas pessoas vivendo com HIV em situação de maior vulnerabilidade, acompanhadas em Ilhéus pelo Centro de Testagem… (texto completo não disponível: o restante não foi lido)."
+   }
+  ],
+  "anexos": [],
+  "imagens": [
+   "data/img/9ae8434bb303.jpg"
+  ],
+  "link": "https://ilheus.com.br/ilheus-reforca-alerta-sobre-a-mpox-diante-do-aumento-de-casos-na-bahia/",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Não informado.",
+   "afetados": "SESAU de Ilhéus, serviço de testagem/HIV e população em geral durante festas e Carnaval.",
+   "riscos": "Aumento de casos na Bahia (97 em 2026) com festas de fim de ano e Carnaval; vacina limitada a públicos prioritários pode gerar procura fora do critério.",
+   "acoes": [
+    "Confirmar com a SESAU quantas doses Ilhéus recebeu e o cronograma de vacinação.",
+    "Reforçar a comunicação sobre quem pode se vacinar."
+   ]
+  }
  }
 ]
