@@ -1,968 +1,1022 @@
 [
-  {
-    "data": "2026-12-27",
-    "hora": "10:30",
-    "conferidas": 17,
-    "status": {
-      "legis": "falhou",
-      "ms": "sem novidade",
-      "fns": "sem novidade",
-      "conasems": "sem novidade",
-      "cosemsba": "sem novidade",
-      "sesab": "sem novidade",
-      "cib": "sem novidade",
-      "ig": "sem novidade",
-      "do-itirucu": "sem novidade",
-      "do-ubata": "sem novidade",
-      "do-itacare": "sem novidade",
-      "do-urucuca": "sem novidade",
-      "do-sspasse": "sem novidade",
-      "do-serrinha": "falhou",
-      "do-serrapreta": "sem novidade",
-      "do-buritirama": "sem novidade",
-      "noticias-municipios": "ok"
-    },
-    "analise": "Domingo, coleta curta. A Legislação Diária do CONASEMS segue sem edições novas: a de 25/12 só traz o aviso de que o DOU está indisponível, e o PDF do DOU volta a dar redirecionamento (302), então as portarias de 25 e 26/12 continuam pendentes. Nenhum município atendido apareceu em ato novo nos diários de Itiruçu, Ubatã, Itacaré, Uruçuca, São Sebastião do Passé, Serra Preta e Buritirama. A CIB-BA segue na resolução 330. O diário de Serrinha respondeu 403 e ficou sem leitura. Única ficha nova: Ilhéus reforça o alerta de mpox, com vacina só para públicos prioritários na primeira remessa, antes do Carnaval. Em Ilhéus, a greve no Hospital Costa do Cacau começa amanhã (28/12) e a Fabamed prometeu pagar a segunda parcela do 13º. Pode ficar de lado: notícias de Natal, réveillon e eventos internos de hospitais da Sesab.",
-    "acoes": [
-      {
-        "texto": "Ilhéus: confirmar com a SESAU se o Hospital Costa do Cacau manterá os serviços essenciais na greve que começa em 28/12 e se a Fabamed pagou a segunda parcela do 13º.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Ilhéus: pedir à SESAU o número de doses de mpox recebidas e o cronograma de vacinação antes do Carnaval.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Conferir no DOU as portarias do Ministério da Saúde de 25 e 26/12 (CONASEMS ainda não publicou) e ver se citam municípios atendidos.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Serrinha: abrir o diário oficial manualmente (RSS bloqueado, 403) e checar atos de saúde.",
-        "nivel": "Médio"
-      }
-    ],
-    "avisos": [
-      "legis: sem edição nova no CONASEMS desde 25/12 (só o aviso de DOU indisponível); pesquisa.in.gov.br/imprensa/servlet/INPDFViewer devolveu 302 sem corpo para 25/12 e 26/12.",
-      "do-serrinha: https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403.",
-      "Ilhéus: texto da notícia de mpox ficou parcial (o HTML do site cortou o último parágrafo)."
-    ]
+ {
+  "data": "2026-12-28",
+  "hora": "10:14",
+  "conferidas": 17,
+  "status": {
+   "legis": "ok",
+   "ms": "sem novidade",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "sem novidade",
+   "do-itacare": "sem novidade",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "ok",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "sem novidade",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "sem novidade"
   },
-  {
-    "data": "2026-12-26",
-    "hora": "10:15",
-    "conferidas": 17,
-    "status": {
-      "legis": "sem novidade",
-      "ms": "sem novidade",
-      "fns": "sem novidade",
-      "conasems": "sem novidade",
-      "cosemsba": "sem novidade",
-      "sesab": "sem novidade",
-      "cib": "sem novidade",
-      "ig": "sem novidade",
-      "do-itirucu": "sem novidade",
-      "do-ubata": "sem novidade",
-      "do-itacare": "sem novidade",
-      "do-urucuca": "sem novidade",
-      "do-sspasse": "sem novidade",
-      "do-serrinha": "falhou",
-      "do-serrapreta": "sem novidade",
-      "do-buritirama": "sem novidade",
-      "noticias-municipios": "ok"
-    },
-    "analise": "Sábado pós-Natal, coleta curta. A Legislação Diária do CONASEMS ainda não tem a edição de 26/12, e a de 25/12 segue só com o aviso de que o DOU está indisponível. O DOU também não devolveu o PDF nem a lista do dia (302 e lista vazia), então as portarias de 25 e 26/12 continuam pendentes. Nenhum município atendido apareceu em ato novo. Única ficha nova: reparos na UPA 24h de Ilhéus (valor e prazo não informados). Em Ilhéus, a greve no Hospital Costa do Cacau começa em 28/12, e a Prefeitura não pagará o 13º aos contratados; as duas fichas já estão no app. A CIB-BA segue na resolução 330. Ministério da Saúde, FNS, COSEMS-BA e Sesab só tiveram conteúdo já registrado ou festivo. Pode ficar de lado: notícias de Natal e réveillon.",
-    "acoes": [
-      {
-        "texto": "Ilhéus: confirmar com a SESAU se o Hospital Costa do Cacau manterá serviços essenciais na greve que começa em 28/12.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Ilhéus: pedir à SESAU valor, prazo e empresa da obra na UPA 24h.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Rodar de novo a Legislação Diária assim que o CONASEMS publicar as portarias de 25 e 26/12 e procurar os municípios atendidos nos anexos.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Ler o diário de Serrinha pelo navegador: a leitura automática está bloqueada (403) e há dias sem conferência.",
-        "nivel": "Médio"
-      }
-    ],
-    "avisos": [
-      "do-serrinha: https://pmserrinhaba.imprensaoficial.org/feed/ e a página inicial responderam 403.",
-      "legis: edição de 25/12 sem portarias (DOU indisponível) e edição de 26/12 ainda não publicada; DOU INPDFViewer respondeu 302 sem corpo e in.gov.br/leiturajornal veio vazio.",
-      "noticias-municipios: o blog do Gusmão (Consultório na Rua de Ilhéus, 21/12) bloqueou a leitura (Cloudflare); notícia não registrada.",
-      "Instagram e nova-fonte: nenhuma issue aberta."
-    ]
+  "analise": "Destaque do dia: a Portaria GM/MS 12.895 (DOU de 28/12) libera parcelas suplementares da Atenção Primária e Serrinha recebe R$ 528.000,00, todos para busca ativa de vacinação e controle de doenças transmissíveis. A portaria não traz prazo e exige prestação de contas no RAG. O total do anexo é R$ 84.093.211,00 para 62 municípios; da Bahia entram também Caatiba, Canudos, Caturama, Euclides da Cunha, Guaratinga, Lauro de Freitas e Quixabeira, que não são atendidos. A Legislação Diária voltou a ter edição: foram 52 atos, a maioria renovação de UPA e SAMU, repasses de emendas e habilitações do Agora Tem Especialistas, sem outro município atendido. Na Bahia, vale notar o SAMU de Esplanada (CRU de Alagoinhas), com R$ 137.186,40 por ano mantidos. Em São Sebastião do Passé, o diário traz contrato de serviços médicos para a atenção primária (R$ 183.000,00) e locação de analisador hematológico (R$ 27.333,24). A Sesab confirma a secretária Roberta Santana no cargo, com foco em regulação e tempo de espera. Pode ficar de lado: CEBAS de entidades de outros estados e as decisões da Conitec, que não tocam os municípios atendidos.",
+  "acoes": [
+   {
+    "texto": "Serrinha: confirmar no FNS/InvestSUS o crédito de R$ 528.000,00 (Portaria GM/MS 12.895) e alinhar com a Secretaria de Saúde o uso em busca ativa de vacinação e controle de doenças transmissíveis; registrar no RAG.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus: confirmar se o Hospital Costa do Cacau mantém os serviços essenciais na greve iniciada hoje (28/12).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "São Sebastião do Passé: conferir os contratos 069/2026 (serviços médicos, R$ 183.000,00) e 070/2026 (analisador hematológico, R$ 27.333,24) publicados hoje.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Alinhar com os municípios atendidos a campanha e a vacinação contra mpox antes do Carnaval.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Acompanhar as pautas da CIB-BA em janeiro (última resolução lida: 330).",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Diário Oficial de Serrinha: o RSS https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403 (bloqueio); sem leitura hoje.",
+   "PDFs do DOU de 25/12 e 26/12 seguem indisponíveis (302 no INPDFViewer); a Legislação Diária de 25/12 só traz o aviso de DOU fora do ar. Os atos de 23 e 24/12 saíram no DOU de 28/12 e foram coletados hoje. Lacunas de numeração nas portarias GM/MS (ex.: 12.868 a 12.874) podem sair em edições posteriores.",
+   "Diário de Uruçuca de 28/12 (Decisão Administrativa 028/2026, área de preservação ambiental) e o de Buritirama (última edição 2470, 23/12) sem ato novo de saúde.",
+   "Sem issues abertas com labels nova-fonte ou instagram-post.",
+   "Notícias do COSEMS-BA (retomada de reuniões e entrega de vans do TFD) ficaram de fora por falta de data confiável na página."
+  ]
+ },
+ {
+  "data": "2026-12-27",
+  "hora": "10:30",
+  "conferidas": 17,
+  "status": {
+   "legis": "falhou",
+   "ms": "sem novidade",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "sem novidade",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "sem novidade",
+   "do-itacare": "sem novidade",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "sem novidade",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "sem novidade",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "ok"
   },
-  {
-    "data": "2026-12-25",
-    "hora": "10:30",
-    "conferidas": 17,
-    "status": {
-      "legis": "sem novidade",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "sem novidade",
-      "cosemsba": "sem novidade",
-      "sesab": "sem novidade",
-      "cib": "sem novidade",
-      "ig": "sem novidade",
-      "do-itirucu": "sem novidade",
-      "do-ubata": "sem novidade",
-      "do-itacare": "sem novidade",
-      "do-urucuca": "sem novidade",
-      "do-sspasse": "sem novidade",
-      "do-serrinha": "falhou",
-      "do-serrapreta": "sem novidade",
-      "do-buritirama": "sem novidade",
-      "noticias-municipios": "ok"
-    },
-    "analise": "Dia de Natal, coleta curta. A Legislação Diária do CONASEMS de 25/12 traz só um aviso: o DOU está indisponível e as portarias serão publicadas depois. Não há portaria nova hoje. O destaque é Ilhéus: trabalhadores do Hospital Costa do Cacau anunciaram greve a partir de 28/12 por salários e 13º atrasados, e a Fabamed prometeu pagar a segunda parcela do 13º. Os valores não foram informados. O Ministério da Saúde alertou para o avanço da covid-19 em 23 estados (mais de 95% dos idosos e gestantes sem vacina em dia) e articulou ações contra a mpox. Nenhum diário municipal teve ato novo de saúde ou dinheiro. A CIB-BA segue na resolução 330. Pode ficar de lado: notícias festivas da Sesab e do COSEMS-BA.",
-    "acoes": [
-      {
-        "texto": "Ilhéus: confirmar com a Sesau se o Hospital Costa do Cacau manterá serviços essenciais na greve que começa em 28/12.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Rodar de novo a Legislação Diária assim que o CONASEMS publicar as portarias de 25/12 (DOU indisponível hoje).",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Reforçar a vacinação de idosos, gestantes e crianças contra a covid-19 nos municípios atendidos.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Acompanhar a nota da Anvisa sobre mpox e a vacinação em Ilhéus.",
-        "nivel": "Médio"
-      }
-    ],
-    "avisos": [
-      "do-serrinha: o feed https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403 (página 'Attention Required! | Cloudflare'), mesmo com User-Agent de navegador. Não contornado.",
-      "legis: edição de 25/12 só com aviso de DOU indisponível; nenhuma portaria publicada.",
-      "noticias-municipios: o endereço real das notícias do Google Notícias não pôde ser resolvido (batchexecute sem resposta válida); a ficha de Ilhéus ficou com o link do Google e 'texto completo não disponível'.",
-      "Lista de municípios do CC Gestor respondeu normalmente (10 municípios)."
-    ]
+  "analise": "Domingo, coleta curta. A Legislação Diária do CONASEMS segue sem edições novas: a de 25/12 só traz o aviso de que o DOU está indisponível, e o PDF do DOU volta a dar redirecionamento (302), então as portarias de 25 e 26/12 continuam pendentes. Nenhum município atendido apareceu em ato novo nos diários de Itiruçu, Ubatã, Itacaré, Uruçuca, São Sebastião do Passé, Serra Preta e Buritirama. A CIB-BA segue na resolução 330. O diário de Serrinha respondeu 403 e ficou sem leitura. Única ficha nova: Ilhéus reforça o alerta de mpox, com vacina só para públicos prioritários na primeira remessa, antes do Carnaval. Em Ilhéus, a greve no Hospital Costa do Cacau começa amanhã (28/12) e a Fabamed prometeu pagar a segunda parcela do 13º. Pode ficar de lado: notícias de Natal, réveillon e eventos internos de hospitais da Sesab.",
+  "acoes": [
+   {
+    "texto": "Ilhéus: confirmar com a SESAU se o Hospital Costa do Cacau manterá os serviços essenciais na greve que começa em 28/12 e se a Fabamed pagou a segunda parcela do 13º.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus: pedir à SESAU o número de doses de mpox recebidas e o cronograma de vacinação antes do Carnaval.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Conferir no DOU as portarias do Ministério da Saúde de 25 e 26/12 (CONASEMS ainda não publicou) e ver se citam municípios atendidos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Serrinha: abrir o diário oficial manualmente (RSS bloqueado, 403) e checar atos de saúde.",
+    "nivel": "Médio"
+   }
+  ],
+  "avisos": [
+   "legis: sem edição nova no CONASEMS desde 25/12 (só o aviso de DOU indisponível); pesquisa.in.gov.br/imprensa/servlet/INPDFViewer devolveu 302 sem corpo para 25/12 e 26/12.",
+   "do-serrinha: https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403.",
+   "Ilhéus: texto da notícia de mpox ficou parcial (o HTML do site cortou o último parágrafo)."
+  ]
+ },
+ {
+  "data": "2026-12-26",
+  "hora": "10:15",
+  "conferidas": 17,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "sem novidade",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "sem novidade",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "sem novidade",
+   "do-itacare": "sem novidade",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "sem novidade",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "sem novidade",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "ok"
   },
-  {
-    "data": "2026-12-24",
-    "hora": "10:40",
-    "conferidas": 17,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "ok",
-      "conasems": "ok",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade",
-      "do-itirucu": "sem novidade",
-      "do-ubata": "ok",
-      "do-itacare": "sem novidade",
-      "do-urucuca": "sem novidade",
-      "do-sspasse": "ok",
-      "do-serrinha": "falhou",
-      "do-serrapreta": "ok",
-      "do-buritirama": "ok",
-      "noticias-municipios": "ok"
-    },
-    "analise": "Quinta-feira com a Legislação Diária de 24/12 (49 atos, todos lidos nos PDFs do DOU): só um ato cita município atendido. A Portaria SAES 5.583 habilita a clínica de hemodiálise Centro de Assistência Integral ao Paciente Renal, de Ilhéus, no Agora Tem Especialistas, com limite de R$ 1.465.575,87 por ano em créditos financeiros (CVCF); não é repasse ao Fundo Municipal. O resto é de outros estados: 8 renovações de UPA 24h (R$ 1.500.000,00 a R$ 3.900.000,00 por ano cada), emendas de equipamentos só para o Distrito Federal, habilitações de hemodiálise e CEBAS. A Portaria Conjunta 120 aprova o novo PCDT do Transtorno Bipolar, regra nacional que a regulação e a saúde mental dos municípios devem seguir. A maior notícia para os municípios está nos diários: Serra Preta abriu crédito suplementar de R$ 985.000,00 na Atenção Primária com recursos federais do SUS (Decreto 234) e remanejou R$ 463.680,00 (Decreto 233, com R$ 323.700,00 para a saúde). São Sebastião do Passé publicou três decretos financeiros assinados em 09/11 (o maior: R$ 402.000,00 para a Média Complexidade). Buritirama republicou o credenciamento de serviços complementares do SUS, com entrega de documentos a partir de 07/01/2027. O FNS divulgou a planilha por CNES do piso da enfermagem de dezembro (R$ 1.924.458,97 para nove municípios atendidos, já na Portaria 12.842). Em Ilhéus, a prefeitura não pagará 13º aos contratados e recebeu 6 pulverizadores contra o Aedes (infestação de 6,1%). Pode ficar de lado: portarias de UPA e hemodiálise de outros estados, CEBAS, Pronon/Pronas e PET-Saúde.",
-    "acoes": [
-      {
-        "texto": "Serra Preta, Decretos 234 e 233: confirmar com a contabilidade o empenho dos R$ 985.000,00 federais (ESF/AP, material de consumo) e a sobra de material de consumo depois de R$ 259.000,00 remanejados, antes de 31/12.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Ilhéus, Portaria SAES 5.583: avisar a Secretaria de Saúde da habilitação da clínica de hemodiálise (R$ 1.465.575,87 por ano em CVCF) e conferir a produção homologada.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Buritirama: pedir o edital do Credenciamento 009/2025 e avisar prestadores locais; documentos de 07/01/2027 a 07/01/2028.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Piso da enfermagem (Portaria 12.842): baixar a planilha por CNES do FNS e conferir o crédito nos nove municípios; cobrar a explicação do desconto em Coité, Serrinha e Ubatã.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Ilhéus: acompanhar a crise de caixa (sem 13º para contratados) e o risco de dengue (infestação de 6,1%); perguntar se há contratados da saúde atingidos.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Mpox: repassar às equipes de Coité e São Sebastião do Passé as vias subcutânea e intradérmica de vacinação e checar a chegada de doses com a Sesab.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "São Sebastião do Passé, Decretos 57, 59 e 62: conferir o empenho dos R$ 402.000,00 da Média Complexidade antes do fim do exercício (decretos assinados em 09/11 e publicados em 22/12).",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "PCDT do Transtorno Bipolar (Portaria Conjunta 120): repassar à saúde mental e à regulação dos municípios atendidos.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Ubatã: chamamento cultural da Aldir Blanc fecha em 19/01/2027 (expediente suspenso de 24/12 a 03/01); só repassar ao setor de cultura, se for caso.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Diário Oficial de Serrinha (imprensaoficial.org): o RSS devolve erro 403 (Cloudflare) mesmo com User-Agent de navegador completo; falhou também em 23/12. Serrinha ficou coberta só pela Legislação Diária e pelas notícias da prefeitura.",
-      "Diário de São Sebastião do Passé: os PDFs das edições 5695 e 5697 não têm texto digital; os Decretos 57, 59 e 62 foram lidos nas imagens das páginas. A edição 5697 (Decreto 105/2026, pontos facultativos de fim de ano) não foi lida.",
-      "Itiruçu: nenhuma edição publicada de 22 a 24/12. Itacaré, Ubatã e Uruçuca publicaram edições sem ato de saúde (contratos, LOA já registrada, credenciamentos de refeições e frota).",
-      "Fabamed/Hospital Costa do Cacau (Ilhéus, 13º e ameaça de greve): o site costasulfm.com.br bloqueou a leitura (403); a notícia não entrou.",
-      "CIB-BA: última resolução continua a 330/2026. Instagram: nenhuma issue aberta com label instagram-post ou nova-fonte.",
-      "Notícia do FNS sobre o piso da enfermagem cita \"parcelas de Novembro\" no corpo do texto; título, planilha e Portaria 12.842 são de dezembro."
-    ]
+  "analise": "Sábado pós-Natal, coleta curta. A Legislação Diária do CONASEMS ainda não tem a edição de 26/12, e a de 25/12 segue só com o aviso de que o DOU está indisponível. O DOU também não devolveu o PDF nem a lista do dia (302 e lista vazia), então as portarias de 25 e 26/12 continuam pendentes. Nenhum município atendido apareceu em ato novo. Única ficha nova: reparos na UPA 24h de Ilhéus (valor e prazo não informados). Em Ilhéus, a greve no Hospital Costa do Cacau começa em 28/12, e a Prefeitura não pagará o 13º aos contratados; as duas fichas já estão no app. A CIB-BA segue na resolução 330. Ministério da Saúde, FNS, COSEMS-BA e Sesab só tiveram conteúdo já registrado ou festivo. Pode ficar de lado: notícias de Natal e réveillon.",
+  "acoes": [
+   {
+    "texto": "Ilhéus: confirmar com a SESAU se o Hospital Costa do Cacau manterá serviços essenciais na greve que começa em 28/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus: pedir à SESAU valor, prazo e empresa da obra na UPA 24h.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Rodar de novo a Legislação Diária assim que o CONASEMS publicar as portarias de 25 e 26/12 e procurar os municípios atendidos nos anexos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ler o diário de Serrinha pelo navegador: a leitura automática está bloqueada (403) e há dias sem conferência.",
+    "nivel": "Médio"
+   }
+  ],
+  "avisos": [
+   "do-serrinha: https://pmserrinhaba.imprensaoficial.org/feed/ e a página inicial responderam 403.",
+   "legis: edição de 25/12 sem portarias (DOU indisponível) e edição de 26/12 ainda não publicada; DOU INPDFViewer respondeu 302 sem corpo e in.gov.br/leiturajornal veio vazio.",
+   "noticias-municipios: o blog do Gusmão (Consultório na Rua de Ilhéus, 21/12) bloqueou a leitura (Cloudflare); notícia não registrada.",
+   "Instagram e nova-fonte: nenhuma issue aberta."
+  ]
+ },
+ {
+  "data": "2026-12-25",
+  "hora": "10:30",
+  "conferidas": 17,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "sem novidade",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "sem novidade",
+   "do-itacare": "sem novidade",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "sem novidade",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "sem novidade",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "ok"
   },
-  {
-    "data": "2026-12-23",
-    "hora": "10:29",
-    "conferidas": 17,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "sem novidade",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade",
-      "do-itirucu": "sem novidade",
-      "do-ubata": "sem novidade",
-      "do-itacare": "ok",
-      "do-urucuca": "sem novidade",
-      "do-sspasse": "sem novidade",
-      "do-serrinha": "falhou",
-      "do-serrapreta": "ok",
-      "do-buritirama": "sem novidade",
-      "noticias-municipios": "ok"
-    },
-    "analise": "Quarta-feira com dinheiro novo para os municípios atendidos na Legislação Diária de 23/12 (43 atos, todos lidos nos PDFs do DOU). A Portaria 12.862 (parcelas suplementares de Média e Alta Complexidade) autoriza R$ 3.000.000,00 para Serrinha, R$ 2.400.000,00 para São Sebastião do Passé, R$ 600.000,00 para Serra Preta e R$ 184.822,00 para Buritirama (total de R$ 6.184.822,00); o pagamento depende da resolução CIB aprovando os valores (art. 6º). A Portaria 12.842 traz a parcela de dezembro da assistência financeira complementar (piso da enfermagem): nove municípios atendidos somam R$ 1.924.458,97 transferidos (Uruçuca não aparece), com desconto de saldo em conta em Coité (R$ 8.974,09), Serrinha (R$ 6.493,06) e Ubatã (R$ 7.914,83). A Portaria 12.844 fixa o Componente Básico da Assistência Farmacêutica de 2027: os dez municípios somam R$ 364.581,89 por mês e R$ 4.374.982,68 por ano (Ilhéus R$ 134.768,70 por mês, Serrinha R$ 60.341,60, Coité R$ 51.015,70). As demais portarias de emenda e parcela suplementar têm linhas da Bahia (Gentio do Ouro, Dário Meira, Pintadas, Medeiros Neto, Itabuna, Candeal, Alagoinhas e 66 municípios nas portarias 12.821, 12.836 e 12.861), mas nenhum município atendido. Na saúde, a Sesab confirma casos de mpox em São Sebastião do Passé (2) e Conceição do Coité (1), e o Ministério abriu inscrições até 04/01/2027 para a 2ª turma do curso de Coordenação do Cuidado na APS. Nos diários municipais, Serra Preta publicou a LOA 2027 (Fundo Municipal de Saúde R$ 25.550.712,00) e o Decreto 231 (R$ 137.967,60 para a saúde), e Itacaré criou o Comitê da Crise Hídrica, que deve ser instalado até 31/12. Pode ficar de lado: Comissão do Bloco G, certificação de hospitais de ensino (PE e CE), cartilhas de formação e as portarias de outros estados.",
-    "acoes": [
-      {
-        "texto": "Portaria 12.862: confirmar com Serrinha (R$ 3.000.000,00), São Sebastião do Passé (R$ 2.400.000,00), Serra Preta (R$ 600.000,00) e Buritirama (R$ 184.822,00) se a resolução CIB aprovando os valores já foi enviada e quando o FNS paga.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Portaria 12.842 (piso da enfermagem, dezembro): conferir o crédito nos fundos de Buritirama, Coité, Ilhéus, Itacaré, Itiruçu, São Sebastião do Passé, Serra Preta, Serrinha e Ubatã (R$ 1.924.458,97 no total) e pedir explicação do desconto de saldo em Coité, Serrinha e Ubatã.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Portaria 12.844 (Assistência Farmacêutica 2027): lançar os valores mensais dos dez municípios no planejamento de 2027 e conferir a contrapartida na LOA de cada um.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Prazo curto: inscrições até 04/01/2027 no curso gratuito de Coordenação do Cuidado na APS (2ª turma). Avisar hoje as secretarias de saúde; a Mostra de experiências fecha em 28/02/2027.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Transferegov: seguem abertos o envio de propostas e plano de trabalho das emendas (até 26/12) e a aprovação (até 28/12), conforme a coleta de 22/12. Confirmar o que ainda falta em cada município atendido.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Mpox: ligar para as vigilâncias de São Sebastião do Passé (2 casos) e Conceição do Coité (1 caso) para checar notificação e contatos; repassar os critérios de vacina às demais secretarias antes do Carnaval.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Itacaré: acompanhar a instalação do Comitê da Crise Hídrica até 31/12/2026 e o plano de contingência; perguntar se a Secretaria de Saúde já indicou representante e se há plano de água para as unidades de saúde.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Serrinha: ler o edital do concurso (286 vagas, inscrições de 11/01 a 28/02/2027) para ver vagas de saúde e impacto na folha; pedir o boletim semanal do Gripário (208 atendimentos e 23 casos de Covid-19 de 14 a 20/12).",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Serra Preta: comparar a dotação do Fundo Municipal de Saúde na LOA 2027 (R$ 25.550.712,00) com o Pregão 018/2026 (R$ 10.349.828,92) e conferir o remanejamento de R$ 73.137,97 do Decreto 231.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Serrinha: o diário oficial segue bloqueado (403). Pedir à prefeitura as edições recentes em PDF ou tentar de novo amanhã.",
-        "nivel": "Médio"
-      }
-    ],
-    "avisos": [
-      "Serrinha (do-serrinha): o RSS https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403 (bloqueio Cloudflare), igual a ontem. Sem tentativa de contornar. Recuperar as edições perdidas quando voltar.",
-      "Conceição do Coité e Ilhéus seguem sem diário legível (ativo: false); cobertos só por notícias e demais fontes.",
-      "São Sebastião do Passé: o PDF da edição 5695 (22/12, Decretos Financeiros 57, 59 e 62/2026) é digitalizado e não tem texto legível; sem ficha. Ubatã (Chamamento Aldir Blanc), Uruçuca (concorrência de escola e decretos de cultura) e Buritirama (recesso de fim de ano, cestas básicas) só trouxeram atos fora de saúde.",
-      "IG: nenhuma issue aberta com label instagram-post ou nova-fonte.",
-      "CIB-BA: a página lista até a Resolução nº 330; nada novo. COSEMS-BA: sem item novo desde 16/12. FNS: os itens da página são de 19/11 a 03/12 (antigos); Conasems: último item de 18/12 (já guardado).",
-      "Legislação Diária de 23/12: li as páginas 418 a 536 e 673 do DOU. A Portaria 12.842 ocupa 40 páginas; as linhas da Bahia (393) estão completas. A Portaria Conjunta 124 não traz hospital da Bahia."
-    ]
+  "analise": "Dia de Natal, coleta curta. A Legislação Diária do CONASEMS de 25/12 traz só um aviso: o DOU está indisponível e as portarias serão publicadas depois. Não há portaria nova hoje. O destaque é Ilhéus: trabalhadores do Hospital Costa do Cacau anunciaram greve a partir de 28/12 por salários e 13º atrasados, e a Fabamed prometeu pagar a segunda parcela do 13º. Os valores não foram informados. O Ministério da Saúde alertou para o avanço da covid-19 em 23 estados (mais de 95% dos idosos e gestantes sem vacina em dia) e articulou ações contra a mpox. Nenhum diário municipal teve ato novo de saúde ou dinheiro. A CIB-BA segue na resolução 330. Pode ficar de lado: notícias festivas da Sesab e do COSEMS-BA.",
+  "acoes": [
+   {
+    "texto": "Ilhéus: confirmar com a Sesau se o Hospital Costa do Cacau manterá serviços essenciais na greve que começa em 28/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Rodar de novo a Legislação Diária assim que o CONASEMS publicar as portarias de 25/12 (DOU indisponível hoje).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Reforçar a vacinação de idosos, gestantes e crianças contra a covid-19 nos municípios atendidos.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Acompanhar a nota da Anvisa sobre mpox e a vacinação em Ilhéus.",
+    "nivel": "Médio"
+   }
+  ],
+  "avisos": [
+   "do-serrinha: o feed https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403 (página 'Attention Required! | Cloudflare'), mesmo com User-Agent de navegador. Não contornado.",
+   "legis: edição de 25/12 só com aviso de DOU indisponível; nenhuma portaria publicada.",
+   "noticias-municipios: o endereço real das notícias do Google Notícias não pôde ser resolvido (batchexecute sem resposta válida); a ficha de Ilhéus ficou com o link do Google e 'texto completo não disponível'.",
+   "Lista de municípios do CC Gestor respondeu normalmente (10 municípios)."
+  ]
+ },
+ {
+  "data": "2026-12-24",
+  "hora": "10:40",
+  "conferidas": 17,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "ok",
+   "do-itacare": "sem novidade",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "ok",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "ok",
+   "do-buritirama": "ok",
+   "noticias-municipios": "ok"
   },
-  {
-    "data": "2026-12-22",
-    "hora": "10:23",
-    "conferidas": 17,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "ok",
-      "conasems": "ok",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade",
-      "do-itirucu": "ok",
-      "do-ubata": "sem novidade",
-      "do-itacare": "ok",
-      "do-urucuca": "ok",
-      "do-sspasse": "ok",
-      "do-serrinha": "falhou",
-      "do-serrapreta": "ok",
-      "do-buritirama": "sem novidade",
-      "noticias-municipios": "ok"
-    },
-    "analise": "Terça-feira com dois prazos de dinheiro na semana: o ciclo de Dezembro do InvestSUS para parcela suplementar fecha hoje (22/12), e o Transferegov fecha a indicação de beneficiário hoje e o envio de propostas e plano de trabalho de emendas em 26/12. A Legislação Diária de 22/12 trouxe 22 atos novos; nenhum cita município atendido em anexo. A Portaria 12.727 (parcelas suplementares da Atenção Primária) foi republicada com asterisco; a Bahia segue igual e Serra Preta continua com R$ 600.000,00. Outras linhas da Bahia hoje: Barreiras (R$ 500.000,00), Boninal (R$ 768.007,00), Nova Itarana (R$ 1.000.000,00) e Santa Luz (R$ 500.000,00) na Portaria 12.807; Alcobaça e Gandu na 12.816; Salvador (R$ 1.000.000,00) na 12.819; e o Hospital Santa Izabel, em Salvador, como Hospital de Ensino na Portaria Conjunta 121. Nos diários municipais, o destaque é Serra Preta: Pregão 018/2026 para terceirizar serviços de saúde complementares ao SUS, com custo estimado de R$ 10.349.828,92 e disputa em 21/12. Itiruçu habilitou o hospital municipal no PMAE/PATE, São Sebastião do Passé convocou a 10ª Conferência de Saúde para 25/02/2027, Itacaré publicou o resultado do credenciamento de médicos (duas empresas aptas) e a LOA 2027 (saúde R$ 58.689.393,84), e Uruçuca publicou a LOA 2027 (receita de R$ 170.840.335,00). Coité recebeu o Prêmio Santa Dulce dos Pobres com o trabalho de gestão financeira da SMS, e Ilhéus entrou na primeira etapa da vacina contra mpox. Pode ficar de lado: PDTIC do Ministério, sanção à Helimarte, Pronon e as portarias de outros estados.",
-    "acoes": [
-      {
-        "texto": "Hoje (22/12): conferir no InvestSUS se algum município atendido ainda precisa cadastrar proposta de parcela suplementar, porque o ciclo de Dezembro fecha hoje. Serra Preta já está na Portaria 12.727 com R$ 600.000,00.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Transferegov: confirmar com os municípios atendidos as emendas pendentes. Indicação de beneficiário até 22/12; envio de proposta e plano de trabalho até 26/12; aprovação até 28/12.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Serra Preta: acompanhar o resultado do Pregão Eletrônico 018/2026 (R$ 10.349.828,92) e o recurso da Helpmed; confirmar o recebimento dos R$ 600.000,00 da Portaria 12.727.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Itiruçu: conferir se o CNES do Hospital Pedro Pimentel Ribeiro já recebeu o código 38.01 e pedir correção da data da Portaria SESAD-002/2026 (título de 17/12, fecho de 23/11).",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "São Sebastião do Passé: oferecer apoio à comissão organizadora e ao regimento da 10ª Conferência Municipal de Saúde (25/02/2027, Câmara Municipal).",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Itacaré: perguntar se há prazo de recurso no credenciamento de médicos (só uma empresa apta no lote de atenção primária) e checar o decreto financeiro de R$ 13.494.792,94 publicado 7 semanas depois da data.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Ilhéus: confirmar o serviço de referência e as doses de mpox. Repassar a regra de prioridade (HIV com CD4 abaixo de 100) às demais secretarias.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Serrinha: o diário oficial bloqueou a leitura automática (403). Pedir à prefeitura o PDF das últimas edições ou tentar de novo amanhã.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Coité: parabenizar a equipe pelo Prêmio Santa Dulce dos Pobres e reaproveitar o trabalho de gestão financeira como referência para os outros municípios.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Serrinha (do-serrinha): o RSS https://pmserrinhaba.imprensaoficial.org/feed/ e a página inicial responderam 403 (bloqueio Cloudflare). Sem tentativa de contornar. Recuperar as edições perdidas quando voltar.",
-      "Conceição do Coité e Ilhéus seguem sem diário legível (ativo: false); cobertos só por notícias e demais fontes.",
-      "IG: nenhuma issue aberta com label instagram-post ou nova-fonte.",
-      "CIB-BA: a página lista até a Resolução nº 330; nada novo. COSEMS-BA: sem item novo desde 16/12 (os demais itens da página são de novembro).",
-      "Primeira coleta dos diários municipais: li as edições de 15 a 22/12 e guardei só atos de saúde, dinheiro e prazo. Decretos de crédito suplementar de rotina (Itiruçu 219-240, Ubatã 175-182, Serra Preta 211-227 e 230) ficaram sem ficha; só os de saúde com valor relevante entraram.",
-      "O PDF do diário de São Sebastião do Passé (edição 5685) é digitalizado (imagem); li o Decreto 103/2026 nas páginas 55 a 57. Na LOA 2027 de Uruçuca, o valor da função Saúde (R$ 25.575.000,00) foi lido do quadro 'Total função' e vale conferir no PDF.",
-      "Datas do cronograma do Transferegov (22, 26, 27 e 28/12) vêm sem ano na notícia do FNS; tratei como 2026.",
-      "SESAB: as páginas por http deram erro 500; usei https. Municípios atendidos pesquisados com e sem acento em todas as páginas do DOU de 22/12 (278 a 300): só Serra Preta aparece, na Portaria 12.727."
-    ]
+  "analise": "Quinta-feira com a Legislação Diária de 24/12 (49 atos, todos lidos nos PDFs do DOU): só um ato cita município atendido. A Portaria SAES 5.583 habilita a clínica de hemodiálise Centro de Assistência Integral ao Paciente Renal, de Ilhéus, no Agora Tem Especialistas, com limite de R$ 1.465.575,87 por ano em créditos financeiros (CVCF); não é repasse ao Fundo Municipal. O resto é de outros estados: 8 renovações de UPA 24h (R$ 1.500.000,00 a R$ 3.900.000,00 por ano cada), emendas de equipamentos só para o Distrito Federal, habilitações de hemodiálise e CEBAS. A Portaria Conjunta 120 aprova o novo PCDT do Transtorno Bipolar, regra nacional que a regulação e a saúde mental dos municípios devem seguir. A maior notícia para os municípios está nos diários: Serra Preta abriu crédito suplementar de R$ 985.000,00 na Atenção Primária com recursos federais do SUS (Decreto 234) e remanejou R$ 463.680,00 (Decreto 233, com R$ 323.700,00 para a saúde). São Sebastião do Passé publicou três decretos financeiros assinados em 09/11 (o maior: R$ 402.000,00 para a Média Complexidade). Buritirama republicou o credenciamento de serviços complementares do SUS, com entrega de documentos a partir de 07/01/2027. O FNS divulgou a planilha por CNES do piso da enfermagem de dezembro (R$ 1.924.458,97 para nove municípios atendidos, já na Portaria 12.842). Em Ilhéus, a prefeitura não pagará 13º aos contratados e recebeu 6 pulverizadores contra o Aedes (infestação de 6,1%). Pode ficar de lado: portarias de UPA e hemodiálise de outros estados, CEBAS, Pronon/Pronas e PET-Saúde.",
+  "acoes": [
+   {
+    "texto": "Serra Preta, Decretos 234 e 233: confirmar com a contabilidade o empenho dos R$ 985.000,00 federais (ESF/AP, material de consumo) e a sobra de material de consumo depois de R$ 259.000,00 remanejados, antes de 31/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus, Portaria SAES 5.583: avisar a Secretaria de Saúde da habilitação da clínica de hemodiálise (R$ 1.465.575,87 por ano em CVCF) e conferir a produção homologada.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Buritirama: pedir o edital do Credenciamento 009/2025 e avisar prestadores locais; documentos de 07/01/2027 a 07/01/2028.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Piso da enfermagem (Portaria 12.842): baixar a planilha por CNES do FNS e conferir o crédito nos nove municípios; cobrar a explicação do desconto em Coité, Serrinha e Ubatã.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus: acompanhar a crise de caixa (sem 13º para contratados) e o risco de dengue (infestação de 6,1%); perguntar se há contratados da saúde atingidos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Mpox: repassar às equipes de Coité e São Sebastião do Passé as vias subcutânea e intradérmica de vacinação e checar a chegada de doses com a Sesab.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "São Sebastião do Passé, Decretos 57, 59 e 62: conferir o empenho dos R$ 402.000,00 da Média Complexidade antes do fim do exercício (decretos assinados em 09/11 e publicados em 22/12).",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "PCDT do Transtorno Bipolar (Portaria Conjunta 120): repassar à saúde mental e à regulação dos municípios atendidos.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Ubatã: chamamento cultural da Aldir Blanc fecha em 19/01/2027 (expediente suspenso de 24/12 a 03/01); só repassar ao setor de cultura, se for caso.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Diário Oficial de Serrinha (imprensaoficial.org): o RSS devolve erro 403 (Cloudflare) mesmo com User-Agent de navegador completo; falhou também em 23/12. Serrinha ficou coberta só pela Legislação Diária e pelas notícias da prefeitura.",
+   "Diário de São Sebastião do Passé: os PDFs das edições 5695 e 5697 não têm texto digital; os Decretos 57, 59 e 62 foram lidos nas imagens das páginas. A edição 5697 (Decreto 105/2026, pontos facultativos de fim de ano) não foi lida.",
+   "Itiruçu: nenhuma edição publicada de 22 a 24/12. Itacaré, Ubatã e Uruçuca publicaram edições sem ato de saúde (contratos, LOA já registrada, credenciamentos de refeições e frota).",
+   "Fabamed/Hospital Costa do Cacau (Ilhéus, 13º e ameaça de greve): o site costasulfm.com.br bloqueou a leitura (403); a notícia não entrou.",
+   "CIB-BA: última resolução continua a 330/2026. Instagram: nenhuma issue aberta com label instagram-post ou nova-fonte.",
+   "Notícia do FNS sobre o piso da enfermagem cita \"parcelas de Novembro\" no corpo do texto; título, planilha e Portaria 12.842 são de dezembro."
+  ]
+ },
+ {
+  "data": "2026-12-23",
+  "hora": "10:29",
+  "conferidas": 17,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "sem novidade",
+   "do-itacare": "ok",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "sem novidade",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "ok",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "ok"
   },
-  {
-    "data": "2026-12-21",
-    "hora": "10:30",
-    "conferidas": 8,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "ok",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "Segunda-feira com a Legislação Diária de 21/12 cheia: 37 atos, a maioria repasses de emendas e incremento temporário de custeio. Nenhum município atendido aparece em portaria, anexo ou notícia nova. A Bahia entra com Milagres (R$ 500.000,00), Morpará (R$ 767.000,00) e Planaltino (R$ 500.000,00) na Portaria 12.781; Caculé (R$ 495.000,00) na 12.782; Cachoeira e Lapão (R$ 800.000,00 cada) na 12.783; Anagé, Cândido Sales e Fátima na 12.785; e Itubera (R$ 238.941,00) na 12.795. O destaque é a vacina contra mpox: o Ministério mudou a orientação de aplicação (subcutânea para HIV com CD4 abaixo de 200) e distribui 25 mil doses a 18 estados, sem confirmar a Bahia. A SESAB inaugurou a UPA 24h de Valença (R$ 6,8 milhões), modelo de parceria estado-município. A CIB-BA segue na Resolução nº 330. Prazos abertos: Mais Médicos até 26/12 e Censo de mamografia até 16/01/2027. Pode ficar de lado: CEBAS de Pereira Barreto (SP), ajustes de SIGTAP e as 13 retificações da SAES.",
-    "acoes": [
-      {
-        "texto": "Perguntar à SESAB quando a Bahia recebe doses da vacina contra mpox e repassar a nova orientação (via subcutânea e grupos) a Serrinha, Ilhéus e São Sebastião do Passé.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Seguir cobrando a notificação de mpox em até 24 horas nos municípios atendidos.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Conferir no InvestSUS se os municípios atendidos têm proposta de emenda pendente (hoje nenhum aparece nas portarias de equipamentos e custeio).",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Lembrar os gestores do Censo de mamografia (até 16/01/2027) e do Mais Médicos (inscrições até 26/12).",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Divulgar às equipes de vigilância o curso gratuito de mudanças climáticas e saúde (5 mil vagas).",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "IG: nenhuma issue aberta com label instagram-post ou nova-fonte.",
-      "FNS e COSEMS-BA: sem item novo desde 16/12.",
-      "CIB-BA: página lista até a Resolução nº 330.",
-      "As 13 retificações da SAES/MS (DOU 21/12, p. 123) não vieram com o texto corrigido; ficha resumida."
-    ]
+  "analise": "Quarta-feira com dinheiro novo para os municípios atendidos na Legislação Diária de 23/12 (43 atos, todos lidos nos PDFs do DOU). A Portaria 12.862 (parcelas suplementares de Média e Alta Complexidade) autoriza R$ 3.000.000,00 para Serrinha, R$ 2.400.000,00 para São Sebastião do Passé, R$ 600.000,00 para Serra Preta e R$ 184.822,00 para Buritirama (total de R$ 6.184.822,00); o pagamento depende da resolução CIB aprovando os valores (art. 6º). A Portaria 12.842 traz a parcela de dezembro da assistência financeira complementar (piso da enfermagem): nove municípios atendidos somam R$ 1.924.458,97 transferidos (Uruçuca não aparece), com desconto de saldo em conta em Coité (R$ 8.974,09), Serrinha (R$ 6.493,06) e Ubatã (R$ 7.914,83). A Portaria 12.844 fixa o Componente Básico da Assistência Farmacêutica de 2027: os dez municípios somam R$ 364.581,89 por mês e R$ 4.374.982,68 por ano (Ilhéus R$ 134.768,70 por mês, Serrinha R$ 60.341,60, Coité R$ 51.015,70). As demais portarias de emenda e parcela suplementar têm linhas da Bahia (Gentio do Ouro, Dário Meira, Pintadas, Medeiros Neto, Itabuna, Candeal, Alagoinhas e 66 municípios nas portarias 12.821, 12.836 e 12.861), mas nenhum município atendido. Na saúde, a Sesab confirma casos de mpox em São Sebastião do Passé (2) e Conceição do Coité (1), e o Ministério abriu inscrições até 04/01/2027 para a 2ª turma do curso de Coordenação do Cuidado na APS. Nos diários municipais, Serra Preta publicou a LOA 2027 (Fundo Municipal de Saúde R$ 25.550.712,00) e o Decreto 231 (R$ 137.967,60 para a saúde), e Itacaré criou o Comitê da Crise Hídrica, que deve ser instalado até 31/12. Pode ficar de lado: Comissão do Bloco G, certificação de hospitais de ensino (PE e CE), cartilhas de formação e as portarias de outros estados.",
+  "acoes": [
+   {
+    "texto": "Portaria 12.862: confirmar com Serrinha (R$ 3.000.000,00), São Sebastião do Passé (R$ 2.400.000,00), Serra Preta (R$ 600.000,00) e Buritirama (R$ 184.822,00) se a resolução CIB aprovando os valores já foi enviada e quando o FNS paga.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Portaria 12.842 (piso da enfermagem, dezembro): conferir o crédito nos fundos de Buritirama, Coité, Ilhéus, Itacaré, Itiruçu, São Sebastião do Passé, Serra Preta, Serrinha e Ubatã (R$ 1.924.458,97 no total) e pedir explicação do desconto de saldo em Coité, Serrinha e Ubatã.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Portaria 12.844 (Assistência Farmacêutica 2027): lançar os valores mensais dos dez municípios no planejamento de 2027 e conferir a contrapartida na LOA de cada um.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Prazo curto: inscrições até 04/01/2027 no curso gratuito de Coordenação do Cuidado na APS (2ª turma). Avisar hoje as secretarias de saúde; a Mostra de experiências fecha em 28/02/2027.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Transferegov: seguem abertos o envio de propostas e plano de trabalho das emendas (até 26/12) e a aprovação (até 28/12), conforme a coleta de 22/12. Confirmar o que ainda falta em cada município atendido.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Mpox: ligar para as vigilâncias de São Sebastião do Passé (2 casos) e Conceição do Coité (1 caso) para checar notificação e contatos; repassar os critérios de vacina às demais secretarias antes do Carnaval.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Itacaré: acompanhar a instalação do Comitê da Crise Hídrica até 31/12/2026 e o plano de contingência; perguntar se a Secretaria de Saúde já indicou representante e se há plano de água para as unidades de saúde.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Serrinha: ler o edital do concurso (286 vagas, inscrições de 11/01 a 28/02/2027) para ver vagas de saúde e impacto na folha; pedir o boletim semanal do Gripário (208 atendimentos e 23 casos de Covid-19 de 14 a 20/12).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Serra Preta: comparar a dotação do Fundo Municipal de Saúde na LOA 2027 (R$ 25.550.712,00) com o Pregão 018/2026 (R$ 10.349.828,92) e conferir o remanejamento de R$ 73.137,97 do Decreto 231.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Serrinha: o diário oficial segue bloqueado (403). Pedir à prefeitura as edições recentes em PDF ou tentar de novo amanhã.",
+    "nivel": "Médio"
+   }
+  ],
+  "avisos": [
+   "Serrinha (do-serrinha): o RSS https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403 (bloqueio Cloudflare), igual a ontem. Sem tentativa de contornar. Recuperar as edições perdidas quando voltar.",
+   "Conceição do Coité e Ilhéus seguem sem diário legível (ativo: false); cobertos só por notícias e demais fontes.",
+   "São Sebastião do Passé: o PDF da edição 5695 (22/12, Decretos Financeiros 57, 59 e 62/2026) é digitalizado e não tem texto legível; sem ficha. Ubatã (Chamamento Aldir Blanc), Uruçuca (concorrência de escola e decretos de cultura) e Buritirama (recesso de fim de ano, cestas básicas) só trouxeram atos fora de saúde.",
+   "IG: nenhuma issue aberta com label instagram-post ou nova-fonte.",
+   "CIB-BA: a página lista até a Resolução nº 330; nada novo. COSEMS-BA: sem item novo desde 16/12. FNS: os itens da página são de 19/11 a 03/12 (antigos); Conasems: último item de 18/12 (já guardado).",
+   "Legislação Diária de 23/12: li as páginas 418 a 536 e 673 do DOU. A Portaria 12.842 ocupa 40 páginas; as linhas da Bahia (393) estão completas. A Portaria Conjunta 124 não traz hospital da Bahia."
+  ]
+ },
+ {
+  "data": "2026-12-22",
+  "hora": "10:23",
+  "conferidas": 17,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "ok",
+   "do-ubata": "sem novidade",
+   "do-itacare": "ok",
+   "do-urucuca": "ok",
+   "do-sspasse": "ok",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "ok",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "ok"
   },
-  {
-    "data": "2026-12-20",
-    "hora": "10:07",
-    "conferidas": 8,
-    "status": {
-      "legis": "sem novidade",
-      "ms": "sem novidade",
-      "fns": "sem novidade",
-      "conasems": "sem novidade",
-      "cosemsba": "sem novidade",
-      "sesab": "sem novidade",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "Domingo sem publicação nova. A Legislação Diária do CONASEMS continua na edição de 18/12, já registrada, e não há edição de 19 ou 20/12. A CIB-BA segue na Resolução nº 330. As demais fontes (Ministério da Saúde, FNS, CONASEMS, COSEMS-BA e SESAB) não trazem nada além do que já está nas fichas de 18/12. Nenhum município atendido aparece em item novo. Os prazos abertos continuam os mesmos: inscrições do Mais Médicos até 26/12, Censo de mamografia até 16/01/2027 e notificação de mpox em até 24 horas. O destaque segue sendo a entrega de 641 veículos do Novo PAC Saúde (R$ 206,1 milhões), ainda sem lista de municípios.",
-    "acoes": [
-      {
-        "texto": "Perguntar à SESAB ou na CIB se algum município atendido está na lista dos 641 veículos (SAMU, Caminhos da Saúde, UOM) e conferir pedidos em andamento.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Seguir cobrando mpox (notificação em 24 horas) em São Sebastião do Passé, Serrinha e Ilhéus.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Lembrar os gestores do Censo de mamografia, com resposta até 16/01/2027, e do Mais Médicos, com inscrições dos médicos até 26/12.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Pedir busca ativa de menores de 2 anos e idosos sem vacina de covid-19 em dia.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Sem issues abertas com labels nova-fonte ou instagram-post.",
-      "Itens menores do MS (3 mil doses de mpox para São Paulo, curso de clima e saúde) e notícias institucionais de hospitais da SESAB de 18/12 ficaram de fora por não afetarem os municípios atendidos."
-    ]
+  "analise": "Terça-feira com dois prazos de dinheiro na semana: o ciclo de Dezembro do InvestSUS para parcela suplementar fecha hoje (22/12), e o Transferegov fecha a indicação de beneficiário hoje e o envio de propostas e plano de trabalho de emendas em 26/12. A Legislação Diária de 22/12 trouxe 22 atos novos; nenhum cita município atendido em anexo. A Portaria 12.727 (parcelas suplementares da Atenção Primária) foi republicada com asterisco; a Bahia segue igual e Serra Preta continua com R$ 600.000,00. Outras linhas da Bahia hoje: Barreiras (R$ 500.000,00), Boninal (R$ 768.007,00), Nova Itarana (R$ 1.000.000,00) e Santa Luz (R$ 500.000,00) na Portaria 12.807; Alcobaça e Gandu na 12.816; Salvador (R$ 1.000.000,00) na 12.819; e o Hospital Santa Izabel, em Salvador, como Hospital de Ensino na Portaria Conjunta 121. Nos diários municipais, o destaque é Serra Preta: Pregão 018/2026 para terceirizar serviços de saúde complementares ao SUS, com custo estimado de R$ 10.349.828,92 e disputa em 21/12. Itiruçu habilitou o hospital municipal no PMAE/PATE, São Sebastião do Passé convocou a 10ª Conferência de Saúde para 25/02/2027, Itacaré publicou o resultado do credenciamento de médicos (duas empresas aptas) e a LOA 2027 (saúde R$ 58.689.393,84), e Uruçuca publicou a LOA 2027 (receita de R$ 170.840.335,00). Coité recebeu o Prêmio Santa Dulce dos Pobres com o trabalho de gestão financeira da SMS, e Ilhéus entrou na primeira etapa da vacina contra mpox. Pode ficar de lado: PDTIC do Ministério, sanção à Helimarte, Pronon e as portarias de outros estados.",
+  "acoes": [
+   {
+    "texto": "Hoje (22/12): conferir no InvestSUS se algum município atendido ainda precisa cadastrar proposta de parcela suplementar, porque o ciclo de Dezembro fecha hoje. Serra Preta já está na Portaria 12.727 com R$ 600.000,00.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Transferegov: confirmar com os municípios atendidos as emendas pendentes. Indicação de beneficiário até 22/12; envio de proposta e plano de trabalho até 26/12; aprovação até 28/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Serra Preta: acompanhar o resultado do Pregão Eletrônico 018/2026 (R$ 10.349.828,92) e o recurso da Helpmed; confirmar o recebimento dos R$ 600.000,00 da Portaria 12.727.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Itiruçu: conferir se o CNES do Hospital Pedro Pimentel Ribeiro já recebeu o código 38.01 e pedir correção da data da Portaria SESAD-002/2026 (título de 17/12, fecho de 23/11).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "São Sebastião do Passé: oferecer apoio à comissão organizadora e ao regimento da 10ª Conferência Municipal de Saúde (25/02/2027, Câmara Municipal).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Itacaré: perguntar se há prazo de recurso no credenciamento de médicos (só uma empresa apta no lote de atenção primária) e checar o decreto financeiro de R$ 13.494.792,94 publicado 7 semanas depois da data.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus: confirmar o serviço de referência e as doses de mpox. Repassar a regra de prioridade (HIV com CD4 abaixo de 100) às demais secretarias.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Serrinha: o diário oficial bloqueou a leitura automática (403). Pedir à prefeitura o PDF das últimas edições ou tentar de novo amanhã.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Coité: parabenizar a equipe pelo Prêmio Santa Dulce dos Pobres e reaproveitar o trabalho de gestão financeira como referência para os outros municípios.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Serrinha (do-serrinha): o RSS https://pmserrinhaba.imprensaoficial.org/feed/ e a página inicial responderam 403 (bloqueio Cloudflare). Sem tentativa de contornar. Recuperar as edições perdidas quando voltar.",
+   "Conceição do Coité e Ilhéus seguem sem diário legível (ativo: false); cobertos só por notícias e demais fontes.",
+   "IG: nenhuma issue aberta com label instagram-post ou nova-fonte.",
+   "CIB-BA: a página lista até a Resolução nº 330; nada novo. COSEMS-BA: sem item novo desde 16/12 (os demais itens da página são de novembro).",
+   "Primeira coleta dos diários municipais: li as edições de 15 a 22/12 e guardei só atos de saúde, dinheiro e prazo. Decretos de crédito suplementar de rotina (Itiruçu 219-240, Ubatã 175-182, Serra Preta 211-227 e 230) ficaram sem ficha; só os de saúde com valor relevante entraram.",
+   "O PDF do diário de São Sebastião do Passé (edição 5685) é digitalizado (imagem); li o Decreto 103/2026 nas páginas 55 a 57. Na LOA 2027 de Uruçuca, o valor da função Saúde (R$ 25.575.000,00) foi lido do quadro 'Total função' e vale conferir no PDF.",
+   "Datas do cronograma do Transferegov (22, 26, 27 e 28/12) vêm sem ano na notícia do FNS; tratei como 2026.",
+   "SESAB: as páginas por http deram erro 500; usei https. Municípios atendidos pesquisados com e sem acento em todas as páginas do DOU de 22/12 (278 a 300): só Serra Preta aparece, na Portaria 12.727."
+  ]
+ },
+ {
+  "data": "2026-12-21",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-19",
-    "hora": "10:15",
-    "conferidas": 8,
-    "status": {
-      "legis": "sem novidade",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "sem novidade",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "Sábado de pouco movimento. Não há edição nova da Legislação Diária (a última é a de 18/12, já registrada) e a CIB segue na Resolução nº 330. O destaque é a entrega de 641 veículos do Novo PAC Saúde (R$ 206,1 milhões): 227 ambulâncias do SAMU 192 (R$ 69,7 milhões), 394 veículos do Caminhos da Saúde e 20 unidades odontológicas móveis. A notícia não traz a lista de municípios, então não dá para dizer se Serrinha, Ilhéus ou outro município atendido recebe algo. Ilhéus aparece na SESAB como ponto de saída de duas UTIs aéreas com gêmeos prematuros do Hospital Materno-Infantil, sem efeito financeiro para o município. Os prazos abertos continuam os de ontem: mpox (notificação em até 24 horas), Censo de mamografia até 16/01/2027 e inscrições do Mais Médicos até 26/12. O resto (agrotóxicos, guia de IA da Auditoria, covid, doulas) pode ficar de lado.",
-    "acoes": [
-      {
-        "texto": "Perguntar à SESAB ou na CIB se algum município atendido está na lista dos 641 veículos (SAMU, Caminhos da Saúde, UOM) e conferir pedidos em andamento.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Seguir cobrando mpox (notificação em 24 horas) em São Sebastião do Passé, Serrinha e Ilhéus.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Lembrar os gestores do Censo de mamografia, com resposta até 16/01/2027, e do Mais Médicos, com inscrições dos médicos até 26/12.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Pedir busca ativa de menores de 2 anos e idosos sem vacina de covid-19 em dia.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Sem issues abertas com labels nova-fonte ou instagram-post.",
-      "COSEMS-BA: última notícia em 16/12 (Prêmio Santa Dulce), já registrada.",
-      "FNS: sem notícia nova desde a Cartilha de Emendas 2027."
-    ]
+  "analise": "Segunda-feira com a Legislação Diária de 21/12 cheia: 37 atos, a maioria repasses de emendas e incremento temporário de custeio. Nenhum município atendido aparece em portaria, anexo ou notícia nova. A Bahia entra com Milagres (R$ 500.000,00), Morpará (R$ 767.000,00) e Planaltino (R$ 500.000,00) na Portaria 12.781; Caculé (R$ 495.000,00) na 12.782; Cachoeira e Lapão (R$ 800.000,00 cada) na 12.783; Anagé, Cândido Sales e Fátima na 12.785; e Itubera (R$ 238.941,00) na 12.795. O destaque é a vacina contra mpox: o Ministério mudou a orientação de aplicação (subcutânea para HIV com CD4 abaixo de 200) e distribui 25 mil doses a 18 estados, sem confirmar a Bahia. A SESAB inaugurou a UPA 24h de Valença (R$ 6,8 milhões), modelo de parceria estado-município. A CIB-BA segue na Resolução nº 330. Prazos abertos: Mais Médicos até 26/12 e Censo de mamografia até 16/01/2027. Pode ficar de lado: CEBAS de Pereira Barreto (SP), ajustes de SIGTAP e as 13 retificações da SAES.",
+  "acoes": [
+   {
+    "texto": "Perguntar à SESAB quando a Bahia recebe doses da vacina contra mpox e repassar a nova orientação (via subcutânea e grupos) a Serrinha, Ilhéus e São Sebastião do Passé.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Seguir cobrando a notificação de mpox em até 24 horas nos municípios atendidos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Conferir no InvestSUS se os municípios atendidos têm proposta de emenda pendente (hoje nenhum aparece nas portarias de equipamentos e custeio).",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Lembrar os gestores do Censo de mamografia (até 16/01/2027) e do Mais Médicos (inscrições até 26/12).",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Divulgar às equipes de vigilância o curso gratuito de mudanças climáticas e saúde (5 mil vagas).",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "IG: nenhuma issue aberta com label instagram-post ou nova-fonte.",
+   "FNS e COSEMS-BA: sem item novo desde 16/12.",
+   "CIB-BA: página lista até a Resolução nº 330.",
+   "As 13 retificações da SAES/MS (DOU 21/12, p. 123) não vieram com o texto corrigido; ficha resumida."
+  ]
+ },
+ {
+  "data": "2026-12-20",
+  "hora": "10:07",
+  "conferidas": 8,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "sem novidade",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "sem novidade",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-18",
-    "hora": "10:30",
-    "conferidas": 8,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "ok",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "O destaque do dia é a mpox na Bahia. A SESAB informa 79 casos confirmados até 16/12 (eram 25 no mesmo período de 2025) e São Sebastião do Passé aparece com 2 casos. Serrinha e Ilhéus estão entre os 36 municípios que recebem as primeiras doses da vacina; a Bahia recebe 1.000 doses e o público ainda é restrito (pessoas com HIV e imunossupressão grave). Os serviços devem notificar suspeitas em até 24 horas. Outro prazo é o Censo Nacional de Equipamentos Oncológicos (mamografia): gestores municipais devem responder até 16/01/2027, mesmo sem mamógrafo. O Mais Médicos abriu o 46º ciclo, com inscrições dos médicos até 26/12 e lista de municípios não informada. A CIT pactuou a Estratégia Lilás (R$ 36 mil por mês por serviço de referência 24 horas) e o e-SUS AF para medicamentos do câncer. Na Legislação Diária de 18/12 há só a Portaria INC nº 526 (lista de concluintes de mestrado), sem efeito nos municípios atendidos. O restante pode ficar de lado: malária, medula óssea, residências, Padilha e Medalha Oswaldo Cruz.",
-    "acoes": [
-      {
-        "texto": "Falar com a vigilância de São Sebastião do Passé, Serrinha e Ilhéus sobre mpox: notificação em até 24 horas e, em Serrinha e Ilhéus, o serviço que recebe as doses.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Até 19/12: seguir cobrando dos 10 municípios atendidos o envio da proposta e do plano de trabalho das emendas 2026 (cronograma prorrogado pelo FNS; decisão final até 28/12).",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Até 16/01/2027: avisar os 10 municípios sobre o Censo Nacional de Equipamentos Oncológicos e definir quem responde por cada um.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Até 26/12: conferir no edital do 46º ciclo do Mais Médicos se algum município atendido tem vaga e divulgar aos médicos.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Verificar a versão do prontuário e-SUS APS usada em cada município (versão 6.0 já saiu) e acompanhar a portaria da Estratégia Lilás.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Nenhuma fonte falhou. A API do CONASEMS respondeu normalmente. A edição da Legislação Diária de 18/12 tinha só 1 ato no momento da coleta (10h); o restante do DOU pode entrar depois.",
-      "Sem resolução CIB nova (última segue a nº 330). Sem issues abertas com labels nova-fonte ou instagram-post. COSEMS-BA e FNS sem notícia nova."
-    ]
+  "analise": "Domingo sem publicação nova. A Legislação Diária do CONASEMS continua na edição de 18/12, já registrada, e não há edição de 19 ou 20/12. A CIB-BA segue na Resolução nº 330. As demais fontes (Ministério da Saúde, FNS, CONASEMS, COSEMS-BA e SESAB) não trazem nada além do que já está nas fichas de 18/12. Nenhum município atendido aparece em item novo. Os prazos abertos continuam os mesmos: inscrições do Mais Médicos até 26/12, Censo de mamografia até 16/01/2027 e notificação de mpox em até 24 horas. O destaque segue sendo a entrega de 641 veículos do Novo PAC Saúde (R$ 206,1 milhões), ainda sem lista de municípios.",
+  "acoes": [
+   {
+    "texto": "Perguntar à SESAB ou na CIB se algum município atendido está na lista dos 641 veículos (SAMU, Caminhos da Saúde, UOM) e conferir pedidos em andamento.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Seguir cobrando mpox (notificação em 24 horas) em São Sebastião do Passé, Serrinha e Ilhéus.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Lembrar os gestores do Censo de mamografia, com resposta até 16/01/2027, e do Mais Médicos, com inscrições dos médicos até 26/12.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Pedir busca ativa de menores de 2 anos e idosos sem vacina de covid-19 em dia.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Sem issues abertas com labels nova-fonte ou instagram-post.",
+   "Itens menores do MS (3 mil doses de mpox para São Paulo, curso de clima e saúde) e notícias institucionais de hospitais da SESAB de 18/12 ficaram de fora por não afetarem os municípios atendidos."
+  ]
+ },
+ {
+  "data": "2026-12-19",
+  "hora": "10:15",
+  "conferidas": 8,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-17",
-    "hora": "10:30",
-    "conferidas": 8,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "ok",
-      "conasems": "sem novidade",
-      "cosemsba": "ok",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "O destaque do dia é o aviso do FNS que prorroga o cronograma das emendas individuais e coletivas de 2026: envio da proposta e do plano de trabalho até 19/12 (sábado), análise e ajustes até 23/12 e decisão final até 28/12. O valor por município não foi informado. Prazo curto para os 10 municípios atendidos que tenham emenda de saúde a receber. Na Legislação Diária de 17/12 (DOU, 23 atos conferidos nos PDFs) nenhum município atendido aparece nos anexos. Na Bahia aparecem só Itaguaçu da Bahia (R$ 1.000.000,00, emenda de custeio da Atenção Especializada, Portaria GM/MS nº 12.772) e dois serviços de Salvador (APAE e HUPES) habilitados em aconselhamento genético (Portaria SAES/MS nº 5.527). O restante são renovações de UPA de outros estados, repasses de emendas fora da Bahia e habilitações do Agora Tem Especialistas, sem efeito direto. Na SESAB, a notícia do El Niño cita 80 municípios baianos prioritários, mas não traz a lista. Não saiu resolução CIB nova (última segue a nº 330) nem post novo no Instagram; as issues abertas estão zeradas.",
-    "acoes": [
-      {
-        "texto": "Até 19/12: perguntar a cada município atendido se há emenda de saúde de 2026 sem proposta e plano de trabalho enviados ao Ministério da Saúde (InvestSUS) e cobrar o envio.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Acompanhar análise e ajustes (até 23/12) e a decisão final (até 28/12) das propostas de emenda dos municípios atendidos.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Pedir à Suvisa/SESAB a lista dos 80 municípios prioritários do plano El Niño 2026/2027 e conferir se algum município atendido está nela.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Testar o TabNetBD, nova plataforma de dados do SUS, com os dados dos municípios atendidos e avisar as equipes de planejamento.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Pedir ao COSEMS-BA a lista dos 110 municípios premiados no Prêmio Santa Dulce dos Pobres e ver se algum município atendido consta.",
-        "nivel": "Baixo"
-      },
-      {
-        "texto": "Conferir quantas vagas do Mais Médicos cada município atendido ocupa e se há vaga aberta.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Conasems: a última notícia (14/12) já estava coletada.",
-      "Instagram: nenhuma issue instagram-post ou nova-fonte aberta."
-    ]
+  "analise": "Sábado de pouco movimento. Não há edição nova da Legislação Diária (a última é a de 18/12, já registrada) e a CIB segue na Resolução nº 330. O destaque é a entrega de 641 veículos do Novo PAC Saúde (R$ 206,1 milhões): 227 ambulâncias do SAMU 192 (R$ 69,7 milhões), 394 veículos do Caminhos da Saúde e 20 unidades odontológicas móveis. A notícia não traz a lista de municípios, então não dá para dizer se Serrinha, Ilhéus ou outro município atendido recebe algo. Ilhéus aparece na SESAB como ponto de saída de duas UTIs aéreas com gêmeos prematuros do Hospital Materno-Infantil, sem efeito financeiro para o município. Os prazos abertos continuam os de ontem: mpox (notificação em até 24 horas), Censo de mamografia até 16/01/2027 e inscrições do Mais Médicos até 26/12. O resto (agrotóxicos, guia de IA da Auditoria, covid, doulas) pode ficar de lado.",
+  "acoes": [
+   {
+    "texto": "Perguntar à SESAB ou na CIB se algum município atendido está na lista dos 641 veículos (SAMU, Caminhos da Saúde, UOM) e conferir pedidos em andamento.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Seguir cobrando mpox (notificação em 24 horas) em São Sebastião do Passé, Serrinha e Ilhéus.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Lembrar os gestores do Censo de mamografia, com resposta até 16/01/2027, e do Mais Médicos, com inscrições dos médicos até 26/12.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Pedir busca ativa de menores de 2 anos e idosos sem vacina de covid-19 em dia.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Sem issues abertas com labels nova-fonte ou instagram-post.",
+   "COSEMS-BA: última notícia em 16/12 (Prêmio Santa Dulce), já registrada.",
+   "FNS: sem notícia nova desde a Cartilha de Emendas 2027."
+  ]
+ },
+ {
+  "data": "2026-12-18",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-16",
-    "hora": "10:05",
-    "conferidas": 8,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "sem novidade",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "ok",
-      "ig": "sem novidade"
-    },
-    "analise": "Dois municípios atendidos aparecem na CIB-BA. A Resolução CIB nº 327 aprova ad referendum o pedido de Conceição do Coité ao Fundo Nacional de Investimento em Infraestrutura Social (FIIS): proposta nº 36000021810/2025, total de R$ 40.100.000,00, para obras da 2ª e 3ª etapas do hospital (R$ 30.000.000,00) e equipamentos (R$ 10.100.000,00, com contrapartida municipal). A decisão final é do Ministério da Saúde. A Resolução CIB nº 326 dá parecer favorável ao Plano de Ação Regional da Rede de Atenção Psicossocial da Região de Saúde de Serrinha. Recuperadas as resoluções 319 a 330 (a coleta anterior parava na 318); as demais tratam de transporte sanitário, Teto MAC (Santa Maria da Vitória, Gandu, Jitaúna, Mutuípe), FIIS de Feira de Santana (R$ 15.961.890,00) e Rede Vigidesastres, que pede ponto focal municipal. Na Legislação Diária de 16/12 (DOU) nenhum dos 10 municípios atendidos aparece nos anexos. O destaque nacional é a Portaria GM/MS nº 12.741, que institui a Rename 2026 e exige revisão das listas municipais. Há ainda emendas de incremento da APS e obras (nenhuma para os municípios atendidos; Antonio Cardoso, BA, recebe R$ 800.000,00) e 21 portarias da SAES (CEBAS, hospital dia, Agora Tem Especialistas) sem efeito direto. As três retificações de portarias da SCTIE nº 78, 79 e 80 não geraram ficha.",
-    "acoes": [
-      {
-        "texto": "Conceição do Coité: confirmar com a SMS o andamento da proposta FIIS nº 36000021810/2025 (R$ 40,1 milhões), a contrapartida e o custeio do hospital.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Serrinha: obter o Plano de Ação Regional da RAPS aprovado na CIB (Res. 326) e ver quais serviços e metas atingem o município e a região.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Comparar a REMUME dos municípios atendidos com a Rename 2026 (Portaria GM/MS nº 12.741) e ajustar as compras de 2027.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Indicar o ponto focal municipal da Rede Vigidesastres (Res. CIB nº 323).",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Usar a Res. CIB nº 324 (FIIS de Feira de Santana) como modelo de itens aceitos para propostas FIIS dos municípios atendidos.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Recuperadas as resoluções CIB nº 319 a 330 (data das resoluções de 02 a 14/12/2026); a fonte tinha ficado em 318.",
-      "Sem issues abertas com labels nova-fonte ou instagram-post.",
-      "Retificações da SCTIE nº 78, 79 e 80 e a republicação da Portaria SAES nº 5.173 não geraram ficha nova (a 5.173 já existe).",
-      "Sem acesso à API do FNS e do COSEMS-BA com novidades: páginas lidas, sem posts novos."
-    ]
+  "analise": "O destaque do dia é a mpox na Bahia. A SESAB informa 79 casos confirmados até 16/12 (eram 25 no mesmo período de 2025) e São Sebastião do Passé aparece com 2 casos. Serrinha e Ilhéus estão entre os 36 municípios que recebem as primeiras doses da vacina; a Bahia recebe 1.000 doses e o público ainda é restrito (pessoas com HIV e imunossupressão grave). Os serviços devem notificar suspeitas em até 24 horas. Outro prazo é o Censo Nacional de Equipamentos Oncológicos (mamografia): gestores municipais devem responder até 16/01/2027, mesmo sem mamógrafo. O Mais Médicos abriu o 46º ciclo, com inscrições dos médicos até 26/12 e lista de municípios não informada. A CIT pactuou a Estratégia Lilás (R$ 36 mil por mês por serviço de referência 24 horas) e o e-SUS AF para medicamentos do câncer. Na Legislação Diária de 18/12 há só a Portaria INC nº 526 (lista de concluintes de mestrado), sem efeito nos municípios atendidos. O restante pode ficar de lado: malária, medula óssea, residências, Padilha e Medalha Oswaldo Cruz.",
+  "acoes": [
+   {
+    "texto": "Falar com a vigilância de São Sebastião do Passé, Serrinha e Ilhéus sobre mpox: notificação em até 24 horas e, em Serrinha e Ilhéus, o serviço que recebe as doses.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Até 19/12: seguir cobrando dos 10 municípios atendidos o envio da proposta e do plano de trabalho das emendas 2026 (cronograma prorrogado pelo FNS; decisão final até 28/12).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Até 16/01/2027: avisar os 10 municípios sobre o Censo Nacional de Equipamentos Oncológicos e definir quem responde por cada um.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Até 26/12: conferir no edital do 46º ciclo do Mais Médicos se algum município atendido tem vaga e divulgar aos médicos.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Verificar a versão do prontuário e-SUS APS usada em cada município (versão 6.0 já saiu) e acompanhar a portaria da Estratégia Lilás.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Nenhuma fonte falhou. A API do CONASEMS respondeu normalmente. A edição da Legislação Diária de 18/12 tinha só 1 ato no momento da coleta (10h); o restante do DOU pode entrar depois.",
+   "Sem resolução CIB nova (última segue a nº 330). Sem issues abertas com labels nova-fonte ou instagram-post. COSEMS-BA e FNS sem notícia nova."
+  ]
+ },
+ {
+  "data": "2026-12-17",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "sem novidade",
+   "cosemsba": "ok",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-15",
-    "hora": "10:15",
-    "conferidas": 8,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "ok",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "A API do CONASEMS voltou a responder e a Legislação Diária de 14/12 (DOU) foi recuperada: 32 portarias. Dois municípios atendidos aparecem em repasses. Serra Preta recebe R$ 600.000,00 na Portaria GM/MS nº 12.727, de parcelas suplementares de custeio da Atenção Primária (R$ 300.000,00 em cada um de dois programas de trabalho do anexo). Itacaré recebe R$ 400.000,00 na Portaria GM/MS nº 12.731, de parcelas suplementares de custeio da Média e Alta Complexidade (R$ 200.000,00 em cada um de dois programas de trabalho do anexo). Os dois atos pedem conferência do pagamento no FNS e plano de execução com prestação de contas no RAG. As demais portarias não citam os outros oito municípios atendidos. Houve ainda habilitações do Agora Tem Especialistas, incrementos temporários e a republicação da Portaria SAES nº 5.173 (OCI), todas sem efeito direto. A CIB-BA segue na Resolução nº 318. A edição de 15/12 da Legislação Diária ainda não saiu no momento da coleta. Atualização das 10:15: a Legislação Diária de 15/12 saiu e foi lida (27 atos do Ministério da Saúde). Nenhum dos 10 municípios atendidos aparece nos anexos. Destaques: a Portaria GM/MS nº 12.748 cria a ação Dose Certa no Farmácia Popular (medicamentos manipulados gratuitos para crianças, começando nas capitais, R$ 7,3 milhões por ano a partir de 2027). Seis portarias de emendas e equipamentos (12.742 a 12.747) somam R$ 15.183.827,00, com só uma proposta baiana (Macaúbas, R$ 200.000,00). Houve cinco incorporações no SUS (Portarias SCTIE 78 a 82) e nove consultas públicas da Conitec.",
-    "acoes": [
-      {
-        "texto": "Conferir no FNS o pagamento de R$ 600.000,00 a Serra Preta (Portaria GM/MS nº 12.727, Atenção Primária) e definir a destinação com a gestão municipal.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Conferir no FNS o pagamento de R$ 400.000,00 a Itacaré (Portaria GM/MS nº 12.731, Média e Alta Complexidade) e orientar o uso e a prestação de contas.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Avisar a assistência farmacêutica dos municípios atendidos sobre a ação Dose Certa (Portaria GM/MS nº 12.748): por ora só capitais.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Avaliar o impacto regional do fechamento do Hospital Lopes Rodrigues (Feira de Santana) até 31/01/2027 para a regulação de saúde mental.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Portarias de 14/12: colunas do anexo mantidas como no DOU; a divisão por finalidade deve ser conferida no PDF.",
-      "Nenhuma issue aberta com label nova-fonte ou instagram-post.",
-      "Dias 12 a 14/12 da Legislação Diária foram recuperados nesta coleta (edição de 14/12).",
-      "Legislação Diária de 15/12 lida às 10:15, após a primeira coleta (09:50). Anexos do DOU conferidos por busca dos 10 municípios e do IBGE.",
-      "Páginas dos atos 12.742 a 12.747 não tiveram o anexo completo copiado na íntegra; conferir no DOU se necessário."
-    ]
+  "analise": "O destaque do dia é o aviso do FNS que prorroga o cronograma das emendas individuais e coletivas de 2026: envio da proposta e do plano de trabalho até 19/12 (sábado), análise e ajustes até 23/12 e decisão final até 28/12. O valor por município não foi informado. Prazo curto para os 10 municípios atendidos que tenham emenda de saúde a receber. Na Legislação Diária de 17/12 (DOU, 23 atos conferidos nos PDFs) nenhum município atendido aparece nos anexos. Na Bahia aparecem só Itaguaçu da Bahia (R$ 1.000.000,00, emenda de custeio da Atenção Especializada, Portaria GM/MS nº 12.772) e dois serviços de Salvador (APAE e HUPES) habilitados em aconselhamento genético (Portaria SAES/MS nº 5.527). O restante são renovações de UPA de outros estados, repasses de emendas fora da Bahia e habilitações do Agora Tem Especialistas, sem efeito direto. Na SESAB, a notícia do El Niño cita 80 municípios baianos prioritários, mas não traz a lista. Não saiu resolução CIB nova (última segue a nº 330) nem post novo no Instagram; as issues abertas estão zeradas.",
+  "acoes": [
+   {
+    "texto": "Até 19/12: perguntar a cada município atendido se há emenda de saúde de 2026 sem proposta e plano de trabalho enviados ao Ministério da Saúde (InvestSUS) e cobrar o envio.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Acompanhar análise e ajustes (até 23/12) e a decisão final (até 28/12) das propostas de emenda dos municípios atendidos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Pedir à Suvisa/SESAB a lista dos 80 municípios prioritários do plano El Niño 2026/2027 e conferir se algum município atendido está nela.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Testar o TabNetBD, nova plataforma de dados do SUS, com os dados dos municípios atendidos e avisar as equipes de planejamento.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Pedir ao COSEMS-BA a lista dos 110 municípios premiados no Prêmio Santa Dulce dos Pobres e ver se algum município atendido consta.",
+    "nivel": "Baixo"
+   },
+   {
+    "texto": "Conferir quantas vagas do Mais Médicos cada município atendido ocupa e se há vaga aberta.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Conasems: a última notícia (14/12) já estava coletada.",
+   "Instagram: nenhuma issue instagram-post ou nova-fonte aberta."
+  ]
+ },
+ {
+  "data": "2026-12-16",
+  "hora": "10:05",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "ok",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-14",
-    "hora": "10:15",
-    "conferidas": 8,
-    "status": {
-      "legis": "falhou",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "falhou",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "Segunda-feira sem destaque para os municípios atendidos. Três fichas novas, todas de nível Baixo: condenação inédita de empresa pela Lei Anticorrupção (multa de quase R$ 8,4 milhões), projeto do Proadi-SUS de R$ 6,7 milhões para o sistema prisional (2027 a 2029) e balanço das áreas de controle da Sesab. Nenhum município atendido foi citado. A CIB-BA segue na Resolução nº 318. O FNS não trouxe nada novo; a live \"Sem Dúvidas FNS\" sobre Ordem de Pagamento de Parceria é hoje. O COSEMS-BA não publica novidade. A Legislação Diária do CONASEMS não pôde ser lida de novo, então portarias do DOU de sexta a segunda ficam sem conferência.",
-    "acoes": [
-      {
-        "texto": "Conferir manualmente a Legislação Diária do CONASEMS e o DOU (portarias de financiamento e habilitação com a Bahia).",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Acompanhar a live Sem Dúvidas FNS sobre Ordem de Pagamento de Parceria, hoje, se houver convênio ou emenda em execução.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Conferir se fornecedores de TI dos municípios atendidos estão regulares.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Legislação Diária e notícias do CONASEMS: API institucional.api.conasems.app inacessível pelo proxy (sem resposta). Conferir manualmente.",
-      "Nenhuma issue aberta com label nova-fonte ou instagram-post."
-    ]
+  "analise": "Dois municípios atendidos aparecem na CIB-BA. A Resolução CIB nº 327 aprova ad referendum o pedido de Conceição do Coité ao Fundo Nacional de Investimento em Infraestrutura Social (FIIS): proposta nº 36000021810/2025, total de R$ 40.100.000,00, para obras da 2ª e 3ª etapas do hospital (R$ 30.000.000,00) e equipamentos (R$ 10.100.000,00, com contrapartida municipal). A decisão final é do Ministério da Saúde. A Resolução CIB nº 326 dá parecer favorável ao Plano de Ação Regional da Rede de Atenção Psicossocial da Região de Saúde de Serrinha. Recuperadas as resoluções 319 a 330 (a coleta anterior parava na 318); as demais tratam de transporte sanitário, Teto MAC (Santa Maria da Vitória, Gandu, Jitaúna, Mutuípe), FIIS de Feira de Santana (R$ 15.961.890,00) e Rede Vigidesastres, que pede ponto focal municipal. Na Legislação Diária de 16/12 (DOU) nenhum dos 10 municípios atendidos aparece nos anexos. O destaque nacional é a Portaria GM/MS nº 12.741, que institui a Rename 2026 e exige revisão das listas municipais. Há ainda emendas de incremento da APS e obras (nenhuma para os municípios atendidos; Antonio Cardoso, BA, recebe R$ 800.000,00) e 21 portarias da SAES (CEBAS, hospital dia, Agora Tem Especialistas) sem efeito direto. As três retificações de portarias da SCTIE nº 78, 79 e 80 não geraram ficha.",
+  "acoes": [
+   {
+    "texto": "Conceição do Coité: confirmar com a SMS o andamento da proposta FIIS nº 36000021810/2025 (R$ 40,1 milhões), a contrapartida e o custeio do hospital.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Serrinha: obter o Plano de Ação Regional da RAPS aprovado na CIB (Res. 326) e ver quais serviços e metas atingem o município e a região.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Comparar a REMUME dos municípios atendidos com a Rename 2026 (Portaria GM/MS nº 12.741) e ajustar as compras de 2027.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Indicar o ponto focal municipal da Rede Vigidesastres (Res. CIB nº 323).",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Usar a Res. CIB nº 324 (FIIS de Feira de Santana) como modelo de itens aceitos para propostas FIIS dos municípios atendidos.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Recuperadas as resoluções CIB nº 319 a 330 (data das resoluções de 02 a 14/12/2026); a fonte tinha ficado em 318.",
+   "Sem issues abertas com labels nova-fonte ou instagram-post.",
+   "Retificações da SCTIE nº 78, 79 e 80 e a republicação da Portaria SAES nº 5.173 não geraram ficha nova (a 5.173 já existe).",
+   "Sem acesso à API do FNS e do COSEMS-BA com novidades: páginas lidas, sem posts novos."
+  ]
+ },
+ {
+  "data": "2026-12-15",
+  "hora": "10:15",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-13",
-    "hora": "10:05",
-    "conferidas": 8,
-    "status": {
-      "legis": "falhou",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "falhou",
-      "cosemsba": "sem novidade",
-      "sesab": "sem novidade",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "Domingo calmo. Única ficha nova: inauguração da base da Força Nacional do SUS em Recife, em 12/12, com investimento de R$ 31,5 milhões nas nove bases. A base de Salvador atende a Bahia, mas não há repasse nem prazo para os municípios atendidos. A CIB-BA segue na Resolução nº 318. A Legislação Diária do CONASEMS não pôde ser lida (API fora do alcance); domingo não costuma ter edição normal do DOU. COSEMS-BA não publica desde 25/11. Nenhum município atendido citado hoje. Pode ficar de lado: notícias de inauguração em outros estados.",
-    "acoes": [
-      {
-        "texto": "Conferir a Legislação Diária de segunda (14/12), que cobre o DOU de sexta a segunda.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Live \"Sem Dúvidas FNS\" sobre Ordem de Pagamento de Parceria na segunda (14/12), se houver convênio ou emenda em execução.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Legislação Diária (CONASEMS): site carrega por API institucional.api.conasems.app, inacessível pelo proxy (502). Conferir manualmente.",
-      "Conasems notícias usa a mesma API (página sem conteúdo no HTML): não foi possível ler."
-    ]
+  "analise": "A API do CONASEMS voltou a responder e a Legislação Diária de 14/12 (DOU) foi recuperada: 32 portarias. Dois municípios atendidos aparecem em repasses. Serra Preta recebe R$ 600.000,00 na Portaria GM/MS nº 12.727, de parcelas suplementares de custeio da Atenção Primária (R$ 300.000,00 em cada um de dois programas de trabalho do anexo). Itacaré recebe R$ 400.000,00 na Portaria GM/MS nº 12.731, de parcelas suplementares de custeio da Média e Alta Complexidade (R$ 200.000,00 em cada um de dois programas de trabalho do anexo). Os dois atos pedem conferência do pagamento no FNS e plano de execução com prestação de contas no RAG. As demais portarias não citam os outros oito municípios atendidos. Houve ainda habilitações do Agora Tem Especialistas, incrementos temporários e a republicação da Portaria SAES nº 5.173 (OCI), todas sem efeito direto. A CIB-BA segue na Resolução nº 318. A edição de 15/12 da Legislação Diária ainda não saiu no momento da coleta. Atualização das 10:15: a Legislação Diária de 15/12 saiu e foi lida (27 atos do Ministério da Saúde). Nenhum dos 10 municípios atendidos aparece nos anexos. Destaques: a Portaria GM/MS nº 12.748 cria a ação Dose Certa no Farmácia Popular (medicamentos manipulados gratuitos para crianças, começando nas capitais, R$ 7,3 milhões por ano a partir de 2027). Seis portarias de emendas e equipamentos (12.742 a 12.747) somam R$ 15.183.827,00, com só uma proposta baiana (Macaúbas, R$ 200.000,00). Houve cinco incorporações no SUS (Portarias SCTIE 78 a 82) e nove consultas públicas da Conitec.",
+  "acoes": [
+   {
+    "texto": "Conferir no FNS o pagamento de R$ 600.000,00 a Serra Preta (Portaria GM/MS nº 12.727, Atenção Primária) e definir a destinação com a gestão municipal.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Conferir no FNS o pagamento de R$ 400.000,00 a Itacaré (Portaria GM/MS nº 12.731, Média e Alta Complexidade) e orientar o uso e a prestação de contas.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Avisar a assistência farmacêutica dos municípios atendidos sobre a ação Dose Certa (Portaria GM/MS nº 12.748): por ora só capitais.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Avaliar o impacto regional do fechamento do Hospital Lopes Rodrigues (Feira de Santana) até 31/01/2027 para a regulação de saúde mental.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Portarias de 14/12: colunas do anexo mantidas como no DOU; a divisão por finalidade deve ser conferida no PDF.",
+   "Nenhuma issue aberta com label nova-fonte ou instagram-post.",
+   "Dias 12 a 14/12 da Legislação Diária foram recuperados nesta coleta (edição de 14/12).",
+   "Legislação Diária de 15/12 lida às 10:15, após a primeira coleta (09:50). Anexos do DOU conferidos por busca dos 10 municípios e do IBGE.",
+   "Páginas dos atos 12.742 a 12.747 não tiveram o anexo completo copiado na íntegra; conferir no DOU se necessário."
+  ]
+ },
+ {
+  "data": "2026-12-14",
+  "hora": "10:15",
+  "conferidas": 8,
+  "status": {
+   "legis": "falhou",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "falhou",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-12",
-    "hora": "10:30",
-    "conferidas": 8,
-    "status": {
-      "legis": "sem novidade",
-      "ms": "ok",
-      "fns": "ok",
-      "conasems": "ok",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "Sábado sem edição nova da Legislação Diária: a última é a de 11/12, já coletada. Nenhum ato, notícia ou resolução cita os municípios atendidos. O destaque é o alerta do Ministério da Saúde para a alta de casos graves de Covid-19, que já começa a chegar à Bahia. O Ministério enviou 4,5 milhões de doses em novembro e prevê mais 2,69 milhões extras em dezembro. A Sesab diz que a Bahia segue controlada, com casos graves 58,9% menores que em 2025, mas há alta de casos leves em Vitória da Conquista. O FNS fará uma live sobre a Ordem de Pagamento de Parceria (OPP) na segunda, 14/12, às 15h. A CIB-BA segue na resolução nº 318. O resto (Mais Médicos Especialistas, edital do Conasems) é só para conhecimento.",
-    "acoes": [
-      {
-        "texto": "Conferir estoque de vacina Covid e de teste rápido nas UBS dos municípios atendidos antes das festas de fim de ano.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Anotar a live Sem Dúvidas FNS sobre a OPP, segunda 14/12 às 15h, e avisar os setores de convênios e emendas.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Seguir acompanhando as próximas resoluções da CIB-BA (após a nº 318).",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Instagram: nenhuma issue com label instagram-post aberta.",
-      "Nenhuma issue nova-fonte aberta.",
-      "COSEMS-BA sem notícia nova (páginas antigas na home)."
-    ]
+  "analise": "Segunda-feira sem destaque para os municípios atendidos. Três fichas novas, todas de nível Baixo: condenação inédita de empresa pela Lei Anticorrupção (multa de quase R$ 8,4 milhões), projeto do Proadi-SUS de R$ 6,7 milhões para o sistema prisional (2027 a 2029) e balanço das áreas de controle da Sesab. Nenhum município atendido foi citado. A CIB-BA segue na Resolução nº 318. O FNS não trouxe nada novo; a live \"Sem Dúvidas FNS\" sobre Ordem de Pagamento de Parceria é hoje. O COSEMS-BA não publica novidade. A Legislação Diária do CONASEMS não pôde ser lida de novo, então portarias do DOU de sexta a segunda ficam sem conferência.",
+  "acoes": [
+   {
+    "texto": "Conferir manualmente a Legislação Diária do CONASEMS e o DOU (portarias de financiamento e habilitação com a Bahia).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Acompanhar a live Sem Dúvidas FNS sobre Ordem de Pagamento de Parceria, hoje, se houver convênio ou emenda em execução.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Conferir se fornecedores de TI dos municípios atendidos estão regulares.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Legislação Diária e notícias do CONASEMS: API institucional.api.conasems.app inacessível pelo proxy (sem resposta). Conferir manualmente.",
+   "Nenhuma issue aberta com label nova-fonte ou instagram-post."
+  ]
+ },
+ {
+  "data": "2026-12-13",
+  "hora": "10:05",
+  "conferidas": 8,
+  "status": {
+   "legis": "falhou",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "falhou",
+   "cosemsba": "sem novidade",
+   "sesab": "sem novidade",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-11",
-    "hora": "10:30",
-    "conferidas": 8,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "sem novidade",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "A Legislação Diária de 11/12 trouxe 11 atos do Ministério da Saúde (páginas 173 a 176 do DOU). Nenhum cita os municípios atendidos e nenhuma linha da Bahia aparece nos anexos. São suspensões de repasse de CER e CEREST em Avaré (SP), Ipojuca (PE), Porto Alegre (RS) e Picos (PI), renovações de UPA e SAMU em outros estados e atos internos. O destaque é a notícia da Sesab: o Estado fecha o Hospital Lopes Rodrigues, de Feira de Santana, até 31/01/2027 e devolve os pacientes de outras cidades à rede dos seus municípios. Vale checar se há paciente dos municípios atendidos lá. O Ministério da Saúde recebeu 25 mil doses da vacina de mpox, só para grupos de risco, e divulgou que o gasto público com o SUS chegou a R$ 514,5 bilhões em 2024. FNS e Conasems não tiveram nada novo, e a CIB-BA segue na resolução 318. Pode ficar de lado a série de portarias de outros estados.",
-    "acoes": [
-      {
-        "texto": "Perguntar à Sesab ou à CIB se há pacientes dos municípios atendidos internados no Hospital Lopes Rodrigues (Feira de Santana) e preparar o acolhimento na rede de saúde mental local antes de 31/01/2027.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Alinhar com a vigilância dos municípios atendidos quem pode receber a vacina de mpox e onde (grupos de risco, serviços de referência).",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Seguir acompanhando o prazo de recurso do Edital 11/2026 dos Conselhos Locais de Saúde (portaria 12.710), que terminava em 11/12.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Guardar os dados do SHA-BR (R$ 514,5 bilhões em 2024) para relatórios e pedidos de recurso.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Instagram: nenhuma issue com label instagram-post aberta.",
-      "Nenhuma issue com label nova-fonte aberta.",
-      "Conasems e COSEMS-BA: só havia notícias já registradas ou antigas."
-    ]
+  "analise": "Domingo calmo. Única ficha nova: inauguração da base da Força Nacional do SUS em Recife, em 12/12, com investimento de R$ 31,5 milhões nas nove bases. A base de Salvador atende a Bahia, mas não há repasse nem prazo para os municípios atendidos. A CIB-BA segue na Resolução nº 318. A Legislação Diária do CONASEMS não pôde ser lida (API fora do alcance); domingo não costuma ter edição normal do DOU. COSEMS-BA não publica desde 25/11. Nenhum município atendido citado hoje. Pode ficar de lado: notícias de inauguração em outros estados.",
+  "acoes": [
+   {
+    "texto": "Conferir a Legislação Diária de segunda (14/12), que cobre o DOU de sexta a segunda.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Live \"Sem Dúvidas FNS\" sobre Ordem de Pagamento de Parceria na segunda (14/12), se houver convênio ou emenda em execução.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Legislação Diária (CONASEMS): site carrega por API institucional.api.conasems.app, inacessível pelo proxy (502). Conferir manualmente.",
+   "Conasems notícias usa a mesma API (página sem conteúdo no HTML): não foi possível ler."
+  ]
+ },
+ {
+  "data": "2026-12-12",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-10",
-    "hora": "10:30",
-    "conferidas": 8,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "ok",
-      "conasems": "sem novidade",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "sem novidade"
-    },
-    "analise": "A Legislação Diária de 10/12 trouxe 42 atos do DOU. Nenhum cita os municípios atendidos, e nenhum recurso novo para eles aparece nos anexos. O destaque é a Portaria GM/MS nº 12.710: resultado provisório retificado do Edital 11/2026 dos Conselhos Locais de Saúde, com prazo de recurso de 10 a 11/12. Na Bahia só apareceu a UBS Barra do Bernardo, em Dom Basílio, e o anexo continua na página seguinte do DOU, que não foi lida. Também há ajuste no crédito financeiro de terapia renal substitutiva (Agora Tem Especialistas, Portaria 12.681) e renovação da UPA Cidade Baixa, em Salvador (R$ 3.000.000,00 por ano). A portaria 5.500 reconsidera, sub judice, o cancelamento do CEBAS da Santa Casa de Cruz das Almas. O FNS faz hoje a live sobre a Ordem de Pagamento de Parceria (OPP). A Sesab publicou nota sobre repasses e prestação de contas em Vitória da Conquista (Mãe Bahia, R$ 413 mil). Podem ficar de lado as 28 portarias de CEBAS e de equipamentos e emendas de outros estados. CIB-BA segue na resolução 318 e o Conasems não teve notícia nova.",
-    "acoes": [
-      {
-        "texto": "Conferir hoje se algum município atendido se inscreveu no Edital 11/2026 (Conselhos Locais de Saúde) e, se estiver desabilitado, recorrer até 11/12.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Ler a página seguinte do DOU (anexo da Portaria 12.710) e procurar os municípios atendidos.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Conferir a conta da parceria e o gov.br nível Ouro dos responsáveis por emendas e convênios nos municípios atendidos, antes da OPP chegar ao Sudeste em 14/12; ver a live do FNS de hoje.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Verificar se há serviço de terapia renal contratado nos municípios atendidos com a habilitação 38.09.",
-        "nivel": "Baixo"
-      },
-      {
-        "texto": "Conferir se as prestações de contas de incentivos estaduais (como o Mãe Bahia) dos municípios atendidos estão em dia.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Nenhuma fonte falhou. A página da Legislação Diária do Conasems carrega por JavaScript; o conteúdo veio da API da própria página.",
-      "O anexo da Portaria 12.710 continua em página do DOU não lida.",
-      "Sem issues abertas com labels nova-fonte ou instagram-post."
-    ]
+  "analise": "Sábado sem edição nova da Legislação Diária: a última é a de 11/12, já coletada. Nenhum ato, notícia ou resolução cita os municípios atendidos. O destaque é o alerta do Ministério da Saúde para a alta de casos graves de Covid-19, que já começa a chegar à Bahia. O Ministério enviou 4,5 milhões de doses em novembro e prevê mais 2,69 milhões extras em dezembro. A Sesab diz que a Bahia segue controlada, com casos graves 58,9% menores que em 2025, mas há alta de casos leves em Vitória da Conquista. O FNS fará uma live sobre a Ordem de Pagamento de Parceria (OPP) na segunda, 14/12, às 15h. A CIB-BA segue na resolução nº 318. O resto (Mais Médicos Especialistas, edital do Conasems) é só para conhecimento.",
+  "acoes": [
+   {
+    "texto": "Conferir estoque de vacina Covid e de teste rápido nas UBS dos municípios atendidos antes das festas de fim de ano.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Anotar a live Sem Dúvidas FNS sobre a OPP, segunda 14/12 às 15h, e avisar os setores de convênios e emendas.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Seguir acompanhando as próximas resoluções da CIB-BA (após a nº 318).",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Instagram: nenhuma issue com label instagram-post aberta.",
+   "Nenhuma issue nova-fonte aberta.",
+   "COSEMS-BA sem notícia nova (páginas antigas na home)."
+  ]
+ },
+ {
+  "data": "2026-12-11",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-09",
-    "hora": "12:38",
-    "conferidas": 8,
-    "status": {
-      "legis": "sem novidade",
-      "ms": "sem novidade",
-      "fns": "sem novidade",
-      "conasems": "ok",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "ok"
-    },
-    "analise": "Coleta complementar do dia. O destaque é a nova Ordem de Pagamento de Parcerias (OPP) do Transferegov.br, que aparece no post do Fundo Nacional de Saúde e no guia do Conasems. A OPP muda a forma de pagar convênios, parcerias e Emendas Pix; a última região, o Sudeste, entra em 14/12. Exige conta bancária regular e usuário com gov.br nível Ouro. Nenhum valor para os municípios atendidos foi informado. O Conasems também trouxe a ampliação da vacina HPV para pessoas com HIV/aids e usuárias de PrEP acima de 45 anos (3 doses). A Sesab teve duas experiências selecionadas sobre câncer do colo do útero, só para conhecimento. A Legislação Diária de 09/12 já estava toda registrada e a CIB-BA segue na resolução 318. A nota do FNS sobre o documento CIB no InvestSUS é de setembro de 2025 e ficou de fora.",
-    "acoes": [
-      {
-        "texto": "Conferir nos municípios atendidos que recebem emendas ou convênios se a conta da parceria está regular e se o responsável tem gov.br nível Ouro, antes da OPP chegar à região.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Repassar a Nota Técnica Conjunta nº 10/2026 (vacina HPV) às UBS e serviços de HIV/PrEP.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Pedir à Sesab o manual do teste DNA-HPV quando sair.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Nenhuma fonte falhou.",
-      "Legislação Diária e notícias do Conasems lidas pela API pública do portal."
-    ]
+  "analise": "A Legislação Diária de 11/12 trouxe 11 atos do Ministério da Saúde (páginas 173 a 176 do DOU). Nenhum cita os municípios atendidos e nenhuma linha da Bahia aparece nos anexos. São suspensões de repasse de CER e CEREST em Avaré (SP), Ipojuca (PE), Porto Alegre (RS) e Picos (PI), renovações de UPA e SAMU em outros estados e atos internos. O destaque é a notícia da Sesab: o Estado fecha o Hospital Lopes Rodrigues, de Feira de Santana, até 31/01/2027 e devolve os pacientes de outras cidades à rede dos seus municípios. Vale checar se há paciente dos municípios atendidos lá. O Ministério da Saúde recebeu 25 mil doses da vacina de mpox, só para grupos de risco, e divulgou que o gasto público com o SUS chegou a R$ 514,5 bilhões em 2024. FNS e Conasems não tiveram nada novo, e a CIB-BA segue na resolução 318. Pode ficar de lado a série de portarias de outros estados.",
+  "acoes": [
+   {
+    "texto": "Perguntar à Sesab ou à CIB se há pacientes dos municípios atendidos internados no Hospital Lopes Rodrigues (Feira de Santana) e preparar o acolhimento na rede de saúde mental local antes de 31/01/2027.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Alinhar com a vigilância dos municípios atendidos quem pode receber a vacina de mpox e onde (grupos de risco, serviços de referência).",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Seguir acompanhando o prazo de recurso do Edital 11/2026 dos Conselhos Locais de Saúde (portaria 12.710), que terminava em 11/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Guardar os dados do SHA-BR (R$ 514,5 bilhões em 2024) para relatórios e pedidos de recurso.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Instagram: nenhuma issue com label instagram-post aberta.",
+   "Nenhuma issue com label nova-fonte aberta.",
+   "Conasems e COSEMS-BA: só havia notícias já registradas ou antigas."
+  ]
+ },
+ {
+  "data": "2026-12-10",
+  "hora": "10:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "sem novidade"
   },
-  {
-    "data": "2026-12-09",
-    "hora": "12:40",
-    "conferidas": 8,
-    "status": {
-      "legis": "sem novidade",
-      "ms": "ok",
-      "fns": "sem novidade",
-      "conasems": "sem novidade",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "sem novidade",
-      "ig": "ok"
-    },
-    "analise": "Segunda coleta do dia, só com o que faltava. O destaque é a nota da Sesab sobre mpox: São Sebastião do Passé, município atendido, tem 2 casos confirmados entre os 28 da Bahia em 2026. A vigilância local deve notificar, investigar contatos e coletar amostras. A Sesab também começa hoje a distribuir 335.010 doses de vacina contra Covid-19 aos municípios; não há quantidade por município informada. A edição da Legislação Diária de 09/12 já estava toda registrada e a CIB-BA segue na resolução 318. As demais notícias novas do Ministério (Mais Médicos, Força Nacional do SUS em Fortaleza) são só para conhecimento. O post do Conasems sobre a Mostra de APS no Congresso em Fortaleza é de 30/11 e não cita os municípios atendidos. Nada com valor em dinheiro novo para os municípios atendidos.",
-    "acoes": [
-      {
-        "texto": "São Sebastião do Passé: confirmar notificação, isolamento e busca de contatos dos 2 casos de mpox.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Perguntar à regional quando e quantas doses de Covid-19 cada município atendido recebe a partir de 09/12.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Perguntar aos municípios se algum teve experiência selecionada na Mostra de APS do Conasems.",
-        "nivel": "Baixo"
-      }
-    ],
-    "avisos": [
-      "Portal Legislação Diária do CONASEMS carrega por API; usei a API pública do portal para conferir a lista.",
-      "Nenhuma fonte falhou."
-    ]
+  "analise": "A Legislação Diária de 10/12 trouxe 42 atos do DOU. Nenhum cita os municípios atendidos, e nenhum recurso novo para eles aparece nos anexos. O destaque é a Portaria GM/MS nº 12.710: resultado provisório retificado do Edital 11/2026 dos Conselhos Locais de Saúde, com prazo de recurso de 10 a 11/12. Na Bahia só apareceu a UBS Barra do Bernardo, em Dom Basílio, e o anexo continua na página seguinte do DOU, que não foi lida. Também há ajuste no crédito financeiro de terapia renal substitutiva (Agora Tem Especialistas, Portaria 12.681) e renovação da UPA Cidade Baixa, em Salvador (R$ 3.000.000,00 por ano). A portaria 5.500 reconsidera, sub judice, o cancelamento do CEBAS da Santa Casa de Cruz das Almas. O FNS faz hoje a live sobre a Ordem de Pagamento de Parceria (OPP). A Sesab publicou nota sobre repasses e prestação de contas em Vitória da Conquista (Mãe Bahia, R$ 413 mil). Podem ficar de lado as 28 portarias de CEBAS e de equipamentos e emendas de outros estados. CIB-BA segue na resolução 318 e o Conasems não teve notícia nova.",
+  "acoes": [
+   {
+    "texto": "Conferir hoje se algum município atendido se inscreveu no Edital 11/2026 (Conselhos Locais de Saúde) e, se estiver desabilitado, recorrer até 11/12.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ler a página seguinte do DOU (anexo da Portaria 12.710) e procurar os municípios atendidos.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Conferir a conta da parceria e o gov.br nível Ouro dos responsáveis por emendas e convênios nos municípios atendidos, antes da OPP chegar ao Sudeste em 14/12; ver a live do FNS de hoje.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Verificar se há serviço de terapia renal contratado nos municípios atendidos com a habilitação 38.09.",
+    "nivel": "Baixo"
+   },
+   {
+    "texto": "Conferir se as prestações de contas de incentivos estaduais (como o Mãe Bahia) dos municípios atendidos estão em dia.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Nenhuma fonte falhou. A página da Legislação Diária do Conasems carrega por JavaScript; o conteúdo veio da API da própria página.",
+   "O anexo da Portaria 12.710 continua em página do DOU não lida.",
+   "Sem issues abertas com labels nova-fonte ou instagram-post."
+  ]
+ },
+ {
+  "data": "2026-12-09",
+  "hora": "12:38",
+  "conferidas": 8,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "sem novidade",
+   "fns": "sem novidade",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "ok"
   },
-  {
-    "data": "2026-12-09",
-    "hora": "13:30",
-    "conferidas": 8,
-    "status": {
-      "legis": "ok",
-      "ms": "ok",
-      "fns": "ok",
-      "conasems": "ok",
-      "cosemsba": "sem novidade",
-      "sesab": "ok",
-      "cib": "ok",
-      "ig": "ok"
-    },
-    "analise": "O destaque do dia é a Portaria GM/MS nº 12.645: a 13ª parcela do complemento do Piso da Enfermagem chega aos 10 municípios atendidos, somando R$ 2.020.263,45. Serrinha recebe o maior valor (R$ 601.686,86) e Ilhéus teve desconto por saldo parado em conta. Pelo Instagram chegou um alerta sério: a Portaria GM/MS nº 12.655 pode descontar o Teto MAC de dezembro de quem tem saldo do Agora Tem Especialistas sem execução comprovada. Também saíram os resultados 2025 do PQA-VS (Portaria 12.452), com 180 dias para pedir retificação, e os ciclos de dezembro da Parcela Suplementar no InvestSUS. Pedem atenção ainda a Cartilha de Emendas 2027 e a nota jurídica do CONASEMS sobre ACS e ACE. Das outras 25 portarias do dia, nenhuma cita os municípios atendidos. A CIB-BA publicou as resoluções 313 a 318.",
-    "acoes": [
-      {
-        "texto": "Avisar os 10 municípios do valor da 13ª parcela do piso da enfermagem e garantir o repasse aos profissionais em dezembro.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Teto MAC: levantar saldo em conta de 01/12 e execução do Agora Tem Especialistas de cada município (Portaria 12.655).",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Ilhéus: regularizar o saldo do piso em conta, que gerou desconto de R$ 26.625,91.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Consultar o resultado 2025 do PQA-VS de cada município e pedir retificação se houver erro.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Cadastrar no InvestSUS as propostas de Parcela Suplementar no ciclo de dezembro.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Ler a nota jurídica sobre a EC 140/2026 (ACS e ACE) e orientar RH e procuradorias.",
-        "nivel": "Alto"
-      },
-      {
-        "texto": "Planejar com cada município os pedidos de emenda para 2027 usando a Cartilha do FNS.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Orientar a regulação municipal sobre o novo fluxo do Cican.",
-        "nivel": "Médio"
-      },
-      {
-        "texto": "Inscrever experiências da APS na Rede ColaboraAPS até 23/12/2026.",
-        "nivel": "Médio"
-      }
-    ],
-    "avisos": [
-      "COSEMS-BA: sem publicação nova desde 25/11/2026.",
-      "Coleta de demonstração feita durante a montagem do sistema. A tarefa diária automática ainda não está ativa."
-    ]
-  }
+  "analise": "Coleta complementar do dia. O destaque é a nova Ordem de Pagamento de Parcerias (OPP) do Transferegov.br, que aparece no post do Fundo Nacional de Saúde e no guia do Conasems. A OPP muda a forma de pagar convênios, parcerias e Emendas Pix; a última região, o Sudeste, entra em 14/12. Exige conta bancária regular e usuário com gov.br nível Ouro. Nenhum valor para os municípios atendidos foi informado. O Conasems também trouxe a ampliação da vacina HPV para pessoas com HIV/aids e usuárias de PrEP acima de 45 anos (3 doses). A Sesab teve duas experiências selecionadas sobre câncer do colo do útero, só para conhecimento. A Legislação Diária de 09/12 já estava toda registrada e a CIB-BA segue na resolução 318. A nota do FNS sobre o documento CIB no InvestSUS é de setembro de 2025 e ficou de fora.",
+  "acoes": [
+   {
+    "texto": "Conferir nos municípios atendidos que recebem emendas ou convênios se a conta da parceria está regular e se o responsável tem gov.br nível Ouro, antes da OPP chegar à região.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Repassar a Nota Técnica Conjunta nº 10/2026 (vacina HPV) às UBS e serviços de HIV/PrEP.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Pedir à Sesab o manual do teste DNA-HPV quando sair.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Nenhuma fonte falhou.",
+   "Legislação Diária e notícias do Conasems lidas pela API pública do portal."
+  ]
+ },
+ {
+  "data": "2026-12-09",
+  "hora": "12:40",
+  "conferidas": 8,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "sem novidade",
+   "ig": "ok"
+  },
+  "analise": "Segunda coleta do dia, só com o que faltava. O destaque é a nota da Sesab sobre mpox: São Sebastião do Passé, município atendido, tem 2 casos confirmados entre os 28 da Bahia em 2026. A vigilância local deve notificar, investigar contatos e coletar amostras. A Sesab também começa hoje a distribuir 335.010 doses de vacina contra Covid-19 aos municípios; não há quantidade por município informada. A edição da Legislação Diária de 09/12 já estava toda registrada e a CIB-BA segue na resolução 318. As demais notícias novas do Ministério (Mais Médicos, Força Nacional do SUS em Fortaleza) são só para conhecimento. O post do Conasems sobre a Mostra de APS no Congresso em Fortaleza é de 30/11 e não cita os municípios atendidos. Nada com valor em dinheiro novo para os municípios atendidos.",
+  "acoes": [
+   {
+    "texto": "São Sebastião do Passé: confirmar notificação, isolamento e busca de contatos dos 2 casos de mpox.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Perguntar à regional quando e quantas doses de Covid-19 cada município atendido recebe a partir de 09/12.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Perguntar aos municípios se algum teve experiência selecionada na Mostra de APS do Conasems.",
+    "nivel": "Baixo"
+   }
+  ],
+  "avisos": [
+   "Portal Legislação Diária do CONASEMS carrega por API; usei a API pública do portal para conferir a lista.",
+   "Nenhuma fonte falhou."
+  ]
+ },
+ {
+  "data": "2026-12-09",
+  "hora": "13:30",
+  "conferidas": 8,
+  "status": {
+   "legis": "ok",
+   "ms": "ok",
+   "fns": "ok",
+   "conasems": "ok",
+   "cosemsba": "sem novidade",
+   "sesab": "ok",
+   "cib": "ok",
+   "ig": "ok"
+  },
+  "analise": "O destaque do dia é a Portaria GM/MS nº 12.645: a 13ª parcela do complemento do Piso da Enfermagem chega aos 10 municípios atendidos, somando R$ 2.020.263,45. Serrinha recebe o maior valor (R$ 601.686,86) e Ilhéus teve desconto por saldo parado em conta. Pelo Instagram chegou um alerta sério: a Portaria GM/MS nº 12.655 pode descontar o Teto MAC de dezembro de quem tem saldo do Agora Tem Especialistas sem execução comprovada. Também saíram os resultados 2025 do PQA-VS (Portaria 12.452), com 180 dias para pedir retificação, e os ciclos de dezembro da Parcela Suplementar no InvestSUS. Pedem atenção ainda a Cartilha de Emendas 2027 e a nota jurídica do CONASEMS sobre ACS e ACE. Das outras 25 portarias do dia, nenhuma cita os municípios atendidos. A CIB-BA publicou as resoluções 313 a 318.",
+  "acoes": [
+   {
+    "texto": "Avisar os 10 municípios do valor da 13ª parcela do piso da enfermagem e garantir o repasse aos profissionais em dezembro.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Teto MAC: levantar saldo em conta de 01/12 e execução do Agora Tem Especialistas de cada município (Portaria 12.655).",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ilhéus: regularizar o saldo do piso em conta, que gerou desconto de R$ 26.625,91.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Consultar o resultado 2025 do PQA-VS de cada município e pedir retificação se houver erro.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Cadastrar no InvestSUS as propostas de Parcela Suplementar no ciclo de dezembro.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Ler a nota jurídica sobre a EC 140/2026 (ACS e ACE) e orientar RH e procuradorias.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Planejar com cada município os pedidos de emenda para 2027 usando a Cartilha do FNS.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Orientar a regulação municipal sobre o novo fluxo do Cican.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Inscrever experiências da APS na Rede ColaboraAPS até 23/12/2026.",
+    "nivel": "Médio"
+   }
+  ],
+  "avisos": [
+   "COSEMS-BA: sem publicação nova desde 25/11/2026.",
+   "Coleta de demonstração feita durante a montagem do sistema. A tarefa diária automática ainda não está ativa."
+  ]
+ }
 ]
