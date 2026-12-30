@@ -1,5 +1,68 @@
 [
   {
+    "data": "2026-12-30",
+    "hora": "10:25",
+    "conferidas": 17,
+    "status": {
+      "legis": "ok",
+      "ms": "ok",
+      "fns": "sem novidade",
+      "conasems": "ok",
+      "cosemsba": "sem novidade",
+      "sesab": "ok",
+      "cib": "ok",
+      "ig": "sem novidade",
+      "do-itirucu": "ok",
+      "do-ubata": "sem novidade",
+      "do-itacare": "sem novidade",
+      "do-urucuca": "sem novidade",
+      "do-sspasse": "ok",
+      "do-serrinha": "falhou",
+      "do-serrapreta": "ok",
+      "do-buritirama": "sem novidade",
+      "noticias-municipios": "ok"
+    },
+    "analise": "Destaque do dia: a Portaria GM/MS 13.000 (DOU de 30/12) autoriza parcelas suplementares da Média e Alta Complexidade (total do anexo R$ 737.399.187,00) e cita três municípios atendidos: Ilhéus R$ 2.500.000,00, Ubatã R$ 2.900.118,00 e Uruçuca R$ 200.000,00 (total impresso de cada linha; na maior parte das linhas a coluna VI repete o valor das colunas I a V, então vale conferir no DOU o valor líquido). O repasse só sai depois da resolução da CIB que aprove os valores (art. 6º) e a portaria não traz prazo. As outras 26 portarias da edição não citam município atendido; a 13.001 e a 12.986 trazem Atenção Primária para 7 municípios baianos cada, e a 12.999 e a 13.007 têm propostas de emenda de municípios da Bahia que não são atendidos. A CIB-BA publicou 26 resoluções de uma vez (331 a 356): a 355 redistribui o Agora Tem Especialistas 2026 e dá ao componente ambulatorial Serrinha R$ 1.404.992,70, Ilhéus R$ 886.324,45, Conceição do Coité R$ 849.109,10, São Sebastião do Passé R$ 96.496,10 e Itacaré R$ 2.386,80 (soma R$ 3.239.309,15), com a regra de só liberar a quem executou todo o recurso de 2025 (art. 5º). A 356 aprova os coordenadores das CIR de 2027, incluindo as regiões de Serrinha e Ilhéus. Itiruçu reforçou o Fundo de Saúde em R$ 673.103,20 (decretos 253, 254, 259, 260 e 261), São Sebastião do Passé publicou R$ 263.107,24 em contratos da Saúde e Serra Preta abriu duas dispensas (assessoria do financiamento da APS e hospedagem de TFD em Salvador). Podem ficar de lado as 19 portarias de emendas de outros estados e as notícias de calor, exceto como orientação às UBS.",
+    "acoes": [
+      {
+        "texto": "Conferir no DOU (pág. 96 a 98, Portaria 13.000) o valor líquido de Ilhéus (R$ 2.500.000,00), Ubatã (R$ 2.900.118,00) e Uruçuca (R$ 200.000,00) e perguntar à CIB-BA quando sai a resolução que aprova esses valores.",
+        "nivel": "Alto"
+      },
+      {
+        "texto": "Verificar com Serrinha, Conceição do Coité, Ilhéus, São Sebastião do Passé e Itacaré se o recurso de 2025 do Agora Tem Especialistas foi 100% executado (art. 5º da Resolução CIB 355); Ilhéus tem só R$ 15.646,80 da Portaria 9.810/2025.",
+        "nivel": "Alto"
+      },
+      {
+        "texto": "Pedir à Secretaria de Serra Preta o valor e a data limite das dispensas D-113/2026 (assessoria da APS) e D-114/2026 (TFD em Salvador).",
+        "nivel": "Alto"
+      },
+      {
+        "texto": "Conferir com Itiruçu se os R$ 192.863,19 do decreto 254 (recursos próprios) cobrem a folha da saúde e se as fontes 600 e 604 dos decretos 259 e 260 batem com o saldo no FNS.",
+        "nivel": "Médio"
+      },
+      {
+        "texto": "Verificar a dotação da LOA 2027 de São Sebastião do Passé para os contratos de R$ 263.107,24 (serviços médicos R$ 183.000,00).",
+        "nivel": "Médio"
+      },
+      {
+        "texto": "Avisar Ilhéus, Itacaré e Uruçuca da nova oferta de diálise do Hospital São Lucas, em Itabuna (CIB 350, R$ 14.431.536,44 por ano), e marcar as datas da CIB de 2027 (primeira reunião em 21/01).",
+        "nivel": "Médio"
+      },
+      {
+        "texto": "Repassar às UBS dos municípios atendidos as orientações de calor extremo do Ministério e da Sesab (953 municípios em alerta até 31/12).",
+        "nivel": "Baixo"
+      }
+    ],
+    "avisos": [
+      "Diário Oficial de Serrinha: o feed https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403 (página 'Attention Required! | Cloudflare'). Não tentei contornar. Fonte marcada como falhou.",
+      "Lista de municípios: a API do CC Gestor respondeu normalmente (10 municípios).",
+      "CIB: o arquivo da Resolução 334 no portal repete o texto da 332 (Urandi, FIIS); a ficha 334 avisa disso. A 354 traz a data impressa 18/11/2026, mas cita a reunião de 15/12/2026; registrada com data 18/12/2026.",
+      "Portaria GM/MS 12.887 (UPA 24h de São Bernardo do Campo) reaparece na edição de 30/12 com asterisco na data; já havia ficha de 29/12 e não foi duplicada.",
+      "Despacho da SCTIE de 29/12 (CNCPC, prazo 15/02/2027) virou ficha própria.",
+      "COSEMS-BA: as notícias do topo do site são de novembro (CIB de 23/11, congresso do Paraná); sem notícia nova. FNS: sem notícia nova desde 23/12. Instagram: nenhuma issue instagram-post ou nova-fonte aberta."
+    ]
+  },
+  {
     "data": "2026-12-29",
     "hora": "10:35",
     "conferidas": 17,
