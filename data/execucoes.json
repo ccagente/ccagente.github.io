@@ -1,5 +1,73 @@
 [
   {
+    "data": "2026-12-31",
+    "hora": "10:25",
+    "conferidas": 17,
+    "status": {
+      "legis": "ok",
+      "ms": "ok",
+      "fns": "ok",
+      "conasems": "ok",
+      "cosemsba": "sem novidade",
+      "sesab": "ok",
+      "cib": "ok",
+      "ig": "sem novidade",
+      "do-itirucu": "sem novidade",
+      "do-ubata": "sem novidade",
+      "do-itacare": "ok",
+      "do-urucuca": "sem novidade",
+      "do-sspasse": "sem novidade",
+      "do-serrinha": "falhou",
+      "do-serrapreta": "ok",
+      "do-buritirama": "sem novidade",
+      "noticias-municipios": "ok"
+    },
+    "analise": "Destaque do dia: três portarias do DOU de 31/12 citam municípios atendidos. A Portaria GM/MS 13.025 reserva R$ 1 bilhão do Agora Tem Especialistas para entidades sem fins lucrativos e maternidades: Conceição do Coité tem R$ 59.525,36 na gestão municipal (mais R$ 43.405,69 na estadual) para o Hospital Português, e Ilhéus tem R$ 95.356,12 na gestão municipal (mais R$ 115.303,48 na estadual) para o Hospital São José e o ISCJ; o pagamento é em até 2 parcelas em 2027 e o município só repassa ao hospital. A 13.026 (Média e Alta Complexidade) dá a Serrinha R$ 1.536.000,00 (programas III R$ 222.000,00 e IV R$ 1.314.000,00; o total impresso de R$ 3.072.000,00 repete a coluna VI) e só sai com resolução da CIB-BA. A 13.002 homologa 12 equipes de Saúde Bucal 40 h (Serrinha 7, Ilhéus 2, Conceição do Coité, São Sebastião do Passé e Ubatã 1 cada) com efeito financeiro a partir da parcela 10/12 de 2026. A 13.024 fixa o limite de R$ 250.229.265,69 da Bahia no Agora Tem Especialistas 2027, a ser dividido na CIB-BA. Em Itacaré, o diário de 31/12 traz 9 decretos financeiros (R$ 45,5 milhões; Fundo de Saúde suplementado em R$ 9,36 milhões e anulado em R$ 5,09 milhões) e a LC 516, que reorganiza a prefeitura; Serra Preta reforçou o Fundo de Saúde em R$ 159.793,95 líquidos (decreto 239). Podem ficar de lado as 66 portarias de emendas, CEBAS, transplantes e Pronon de outros estados.",
+    "acoes": [
+      {
+        "texto": "Avisar Conceição do Coité e Ilhéus dos valores da Portaria 13.025 por hospital (Coité R$ 59.525,36; Ilhéus R$ 95.356,12 no fundo municipal) e combinar com a SESAB as linhas de gestão estadual (Coité R$ 43.405,69; Ilhéus R$ 115.303,48); lembrar do prazo de 30 dias para comunicar impossibilidade de repasse.",
+        "nivel": "Alto"
+      },
+      {
+        "texto": "Perguntar à CIB-BA quando sai a resolução que aprova os valores da Portaria 13.026 (Serrinha R$ 1.536.000,00) e de 13.000 (Ilhéus, Ubatã e Uruçuca); sem ela o dinheiro não é pago.",
+        "nivel": "Alto"
+      },
+      {
+        "texto": "Conferir no SCNES os 12 INE de Saúde Bucal da Portaria 13.002 (Serrinha 7, Ilhéus 2, Coité 1, São Sebastião do Passé 1, Ubatã 1) antes da parcela 10/12 de 2026.",
+        "nivel": "Alto"
+      },
+      {
+        "texto": "Acompanhar na CIB-BA a divisão do limite de R$ 250.229.265,69 do Agora Tem Especialistas 2027 (Portaria 13.024) e orientar os municípios atendidos a registrar a produção nas séries próprias do SIA/SIH.",
+        "nivel": "Médio"
+      },
+      {
+        "texto": "Alertar as vigilâncias de Ilhéus, Itacaré e Uruçuca (Serra Grande) sobre os 6 trechos de praia impróprios para banho (boletim do Inema de 25/12) e a onda de calor do réveillon.",
+        "nivel": "Médio"
+      },
+      {
+        "texto": "Pedir ao contador de Itacaré a conferência do saldo do Fundo Municipal de Saúde após os decretos 13 a 21/2026 e confirmar quem assume o Fundo e o SIOPS pela LC 516.",
+        "nivel": "Médio"
+      },
+      {
+        "texto": "Lembrar os Fundos Municipais com emendas em execução de pagar fornecedores pela OPP no Transferegov.br (FNS: R$ 1 bilhão em 3 semanas).",
+        "nivel": "Médio"
+      },
+      {
+        "texto": "Conasems tem ponto facultativo em 4 e 5 de janeiro: não deixar pedido federal para esses dias.",
+        "nivel": "Baixo"
+      }
+    ],
+    "avisos": [
+      "Diário Oficial de Serrinha: o feed https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403 (página Cloudflare). Não tentei contornar. Fonte marcada como falhou; dias sem leitura: 30 e 31/12.",
+      "Lista de municípios: a API do CC Gestor respondeu normalmente (10 municípios).",
+      "Portaria GM/MS 13.026: o DOU não separa por coluna no texto; li a linha de Serrinha na tabela HTML (colunas III e IV preenchidas, VI repete a soma, total impresso R$ 3.072.000,00). Os nomes dos programas III e IV seguem o cabeçalho da Portaria 13.000.",
+      "Itacaré: edição 5981 do diário tem 75 páginas; li os decretos financeiros 13 a 21 e a LC 516 (resumo dos artigos de saúde). O Plano Anual de Contratações 2027 (edição 5980) não foi lido.",
+      "Itiruçu (edições 5129 e 5130), Ubatã (5475), São Sebastião do Passé (5699, 5700), Uruçuca e Buritirama (2471, 2472) trouxeram só contratos, dispensas e atos de outras áreas; nada de saúde. Serra Preta: decretos 237 e 238 são de educação.",
+      "CIB: resoluções 357 a 359 (Canavieiras, Muniz Ferreira e Macaúbas) sem município atendido; ultimo_numero atualizado para 359.",
+      "COSEMS-BA: sem notícia nova desde 16/12. Instagram: nenhuma issue instagram-post ou nova-fonte aberta."
+    ]
+  },
+  {
     "data": "2026-12-30",
     "hora": "10:25",
     "conferidas": 17,
