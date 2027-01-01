@@ -83366,5 +83366,840 @@
     "Só para conhecimento."
    ]
   }
+ },
+ {
+  "id": "fns-55-mil-propostas-44-7-bilhoes-2026-12-31",
+  "fonte": "fns",
+  "data": "2026-12-31",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Fundo Nacional de Saúde",
+  "titulo": "Mais de 55 mil propostas para o SUS somam R$ 44,7 bilhões em 2026",
+  "tema": "Financiamento",
+  "assunto": "Dinheiro e prazos",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Até a manhã de 31/12/2026, cerca de 55,4 mil propostas de financiamento do SUS tiveram portaria publicada no ano. Juntas, somam R$ 44,7 bilhões, alta de 16% no número de propostas em relação a 2025. Os dados do InvestSUS são parciais.",
+  "pontos": [
+   "55,4 mil propostas com portaria publicada em 2026, somando R$ 44,7 bilhões (dados parciais do InvestSUS).",
+   "Mais de 113 mil propostas foram cadastradas no ano; cerca de 47,4 mil já foram pagas (R$ 34,9 bilhões).",
+   "Fundo a fundo: 54,1 mil instrumentos em 2026 (eram 28,4 mil em 2022): R$ 39,9 bilhões para manter serviços e R$ 2,1 bilhões para estruturar a rede.",
+   "Os planos incluem cerca de 540 ambulâncias e 330 aparelhos de ultrassom; é etapa anterior à compra e à entrega.",
+   "Publicar a portaria e empenhar são etapas diferentes: o pagamento depende das condições de cada projeto.",
+   "Acompanhe obras no SISMOB Cidadão, escolhendo estado e município."
+  ],
+  "impacto": "Ajuda a conferir no InvestSUS se as propostas dos municípios atendidos viraram portaria, empenho e pagamento antes de 2026 fechar. A notícia não cita município atendido.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Mais de 55 mil propostas para o SUS somam R$ 44,7 bilhões em 2026"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O número de propostas com portaria publicada cresceu 16% em relação a 2025. Os instrumentos de transferência fundo a fundo alcançam mais de 5.500 municípios."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Até a manhã desta quinta-feira (31/12), cerca de 55,4 mil propostas de financiamento do Sistema Único de Saúde (SUS) tiveram portaria publicada em 2026. Juntas, somam R$ 44,7 bilhões. Os dados do InvestSUS são parciais e podem aumentar até o encerramento do dia."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O que acontece depois do cadastro: em 2026, gestores e entidades cadastraram mais de 113 mil propostas no InvestSUS. Centenas de pareceristas das secretarias do Ministério da Saúde avaliam as necessidades apresentadas, verificam custos e orientam ajustes nos projetos. Quando atende às diretrizes de financiamento, a proposta pode se tornar um instrumento. A publicação da portaria e o empenho são etapas distintas. O pagamento depende do cumprimento das condições de cada projeto. Até a consulta, o InvestSUS registrava cerca de 47,4 mil propostas pagas, no valor de R$ 34,9 bilhões."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Da manutenção dos serviços à construção de unidades: na modalidade fundo a fundo, o número de instrumentos passou de 28,4 mil em 2022 para 54,1 mil em 2026, um aumento de 90%. Neste ano, os instrumentos preveem R$ 39,9 bilhões para manter os serviços e R$ 2,1 bilhões para estruturar a rede. Esses instrumentos indicam cerca de 12,7 mil estabelecimentos de saúde como beneficiários. Os planos de trabalho de 2026 incluem cerca de 540 ambulâncias para o transporte de pacientes e 330 aparelhos de ultrassom para diagnóstico. A previsão nos planos é uma etapa anterior à compra e à entrega dos equipamentos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre as propostas de 2022 a 2026, mais de 250 obras foram concluídas neste ano. Cerca de 220 são construções, ampliações ou reformas de unidades básicas de saúde. Outras 16 são de centros de atenção psicossocial (CAPS). Em Camocim de São Félix (PE), a proposta de 2024 para construir um CAPS resultou em uma unidade concluída em agosto de 2026 e já em funcionamento. Para acompanhar as obras financiadas fundo a fundo, acesse o SISMOB Cidadão e selecione o estado e o município."
+   }
+  ],
+  "anexos": [],
+  "link": "https://portalfns.saude.gov.br/mais-de-55-mil-propostas-para-o-sus-somam-r-447-bilhoes-em-2026/",
+  "analise": {
+   "nivel": "Médio",
+   "financeiro": "R$ 44,7 bilhões em 55,4 mil propostas com portaria em 2026 (R$ 39,9 bilhões de custeio e R$ 2,1 bilhões de estrutura no fundo a fundo). Pagas: R$ 34,9 bilhões.",
+   "afetados": "Gestores de saúde que cadastram propostas no InvestSUS, inclusive os dos municípios atendidos.",
+   "riscos": "Portaria publicada não é dinheiro na conta: falta empenho e pagamento. Proposta sem ajuste pode ficar parada em 2027.",
+   "acoes": [
+    "Conferir no InvestSUS a situação das propostas de cada município atendido (portaria, empenho, pago).",
+    "Separar as propostas que ainda não foram pagas para cobrar no início de 2027."
+   ]
+  },
+  "imagens": [
+   "data/img/1856139f360d.jpg"
+  ],
+  "coletado": "2027-01-01"
+ },
+ {
+  "id": "ms-idosos-calor-rio-21-9-milhoes-2026-12-31",
+  "fonte": "ms",
+  "data": "2026-12-31",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Ministério da Saúde destina R$ 21,9 milhões para reforçar cuidado com idosos durante calor extremo no Rio de Janeiro",
+  "tema": "Financiamento",
+  "assunto": "Dinheiro e prazos",
+  "municipios": [],
+  "prazo": "",
+  "resumo": "Portaria publicada em 31/12/2026 destina R$ 21,9 milhões extras ao município do Rio de Janeiro para atendimento domiciliar e Atenção Primária a idosos no calor extremo. A notícia não cita a Bahia.",
+  "pontos": [
+   "R$ 21,9 milhões extras para o município do Rio de Janeiro, por portaria de 31/12/2026.",
+   "Recurso amplia atendimento domiciliar, visitas, busca ativa e orientação às famílias.",
+   "Entrega de 30 mil sachês de soro de reidratação oral e acionamento da Força Nacional do SUS no Rio.",
+   "Nota Técnica de 29/12 orienta equipes a achar idosos mais vulneráveis ao calor.",
+   "424 municípios com previsão de excesso de calor em 31/12 (136 baixo, 283 severo, 5 extremo).",
+   "Sinais de alerta: tontura, fraqueza, confusão mental, náusea e febre alta; em caso grave, chamar o SAMU (192)."
+  ],
+  "impacto": "Não afeta diretamente os municípios atendidos. Serve de modelo: a Bahia tem alerta de onda de calor, e a Nota Técnica vale para as equipes da Atenção Primária daqui.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Ministério da Saúde destina R$ 21,9 milhões para reforçar cuidado com idosos durante calor extremo no Rio de Janeiro"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde destinou R$ 21,9 milhões em recursos extras para reforçar a assistência às pessoas idosas no município do Rio de Janeiro diante do calor extremo. A medida, publicada por meio de portaria nesta quinta-feira (31), vai ampliar o atendimento domiciliar e fortalecer as ações da Atenção Primária à Saúde, com visitas domiciliares, busca ativa e orientação às famílias."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O objetivo é identificar precocemente as pessoas mais vulneráveis às altas temperaturas e garantir o acompanhamento contínuo de idosos e pessoas domiciliadas."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O reforço financeiro se soma a outras medidas, como a entrega de 30 mil sachês de soro de reidratação oral à capital, realizada em 31/12, e o acionamento da base descentralizada da Força Nacional do SUS (FN-SUS), cujas equipes já atuam junto aos gestores municipais. Na terça-feira (29), a pasta também publicou Nota Técnica com orientações para a identificação e o acompanhamento de pessoas idosas mais vulneráveis às ondas de calor e a outros eventos climáticos extremos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Entre as recomendações do documento: avaliar as condições de saúde e de moradia dos idosos, as dificuldades de locomoção e a existência de apoio familiar. Nas visitas, observar ventilação, acesso à água potável, hidratação e uso de medicamentos que aumentam a sensibilidade ao calor. Atentar a tontura, fraqueza, confusão mental, náuseas e temperatura elevada, e mobilizar a rede de apoio, a assistência social e a Defesa Civil."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Segundo o Painel de Excesso de Calor, 424 municípios brasileiros têm previsão de excesso de calor em 31/12: 136 em nível baixo, 283 severo e cinco extremo. Recomenda-se oferecer água ao longo do dia, manter ambientes frescos, usar roupas leves e evitar sol nos horários mais quentes. Sinais de gravidade exigem atendimento imediato; acione o SAMU (192)."
+   }
+  ],
+  "anexos": [],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-destina-r-21-9-milhoes-para-reforcar-cuidado-com-idosos-durante-calor-extremo-no-rio-de-janeiro",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "R$ 21,9 milhões para o município do Rio de Janeiro. Nada para os municípios atendidos.",
+   "afetados": "Equipes de Atenção Primária e idosos do Rio de Janeiro; a Nota Técnica orienta todo o país.",
+   "riscos": "Sem risco direto. A Bahia está em alerta de calor; idosos sem busca ativa ficam expostos.",
+   "acoes": [
+    "Repassar a Nota Técnica de 29/12 às equipes de Atenção Primária dos municípios atendidos."
+   ]
+  },
+  "imagens": [
+   "data/img/e1d9705ca9ce.jpg"
+  ],
+  "coletado": "2027-01-01"
+ },
+ {
+  "id": "noticias-municipios-serrinha-zera-fila-2027-01-2026-12-31",
+  "fonte": "noticias-municipios",
+  "data": "2026-12-31",
+  "tipo": "Notícia",
+  "numero": "",
+  "orgao": "Prefeitura de Serrinha",
+  "titulo": "Programa Zera Fila Serrinha terá nova edição de 11 a 31 de janeiro de 2027",
+  "tema": "Regulação",
+  "assunto": "Dinheiro e prazos",
+  "municipios": [
+   "Serrinha"
+  ],
+  "prazo": "2027-01-11",
+  "resumo": "A Secretaria de Saúde de Serrinha fará nova edição do Zera Fila, do Pacote Acelera Saúde, de 11 a 31/01/2027 (21 dias), no CPCT. Oferece cinco especialidades e exames a quem já está na fila da Regulação Municipal.",
+  "pontos": [
+   "Atendimentos de 11 a 31/01/2027, no Centro de Pesquisa, Cultura e Tecnologia (CPCT), Praça Morena Bela.",
+   "Especialidades: Ginecologia, Ortopedia, Mastologia, Oftalmologia e Cardiologia.",
+   "Exames: ultrassonografia, YAG Laser, ecocardiograma, teste ergométrico e eletrocardiograma.",
+   "O call center da Mais Saúde liga para confirmar: (75) 3512-5197. Depois, procurar a Regulação Municipal a partir de 04/01/2027 com o protocolo.",
+   "Levar CPF, RG, comprovante de residência e a solicitação da consulta ou exame.",
+   "Edição anterior (maio e junho de 2026): 3.454 exames e 1.220 consultas especializadas."
+  ],
+  "impacto": "Reduz a fila da regulação em Serrinha. A notícia não informa valor nem fonte do recurso.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "Programa Zera Fila Serrinha terá nova edição em janeiro de 2027"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "A Prefeitura de Serrinha, por meio da Secretaria Municipal de Saúde, realizará uma nova edição do Programa Zera Fila Serrinha, iniciativa que integra o Pacote Acelera Saúde e tem como objetivo ampliar o acesso da população a consultas e exames especializados, reduzindo o tempo de espera na fila da Regulação Municipal."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os atendimentos acontecerão entre os dias 11 e 31 de janeiro de 2027, totalizando 21 dias de assistência, no Centro de Pesquisa, Cultura e Tecnologia (CPCT), na Praça Astrogilda Guimarães (Praça Morena Bela). A iniciativa é destinada aos pacientes que já possuem consultas ou exames pendentes na Regulação Municipal."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Nesta edição, serão disponibilizados atendimentos em cinco especialidades médicas: Ginecologia, Ortopedia, Mastologia, Oftalmologia e Cardiologia. Também haverá ultrassonografia, YAG Laser, ecocardiograma, teste ergométrico e eletrocardiograma."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Agendamento: o call center da Mais Saúde está entrando em contato com os pacientes que possuem demandas pendentes para confirmar os agendamentos, pelo número (75) 3512-5197. Após a mensagem de confirmação, o paciente deverá procurar a Regulação Municipal, a partir de 4 de janeiro de 2027, com o protocolo em mãos, para retirar o documento necessário. A Regulação fica na Rua Campos Filho, s/n, Centro, e funciona de segunda a quinta, das 8h às 12h e das 14h às 16h, e na sexta, das 8h às 14h."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Documentos: CPF, RG, comprovante de residência e solicitação da consulta ou do exame."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na edição anterior, em maio e junho de 2026, foram contabilizados 3.454 exames e 1.220 consultas especializadas."
+   }
+  ],
+  "anexos": [],
+  "link": "https://www.serrinha.ba.gov.br/programa-zera-fila-serrinha-tera-nova-edicao-em-janeiro-de-2027/",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Não informado (valor e origem do recurso não constam na notícia).",
+   "afetados": "Pacientes de Serrinha na fila da Regulação Municipal e a equipe da Secretaria de Saúde.",
+   "riscos": "Quem não atender a ligação do call center pode perder a vaga. O prazo curto de 21 dias pode não zerar a fila.",
+   "acoes": [
+    "Perguntar a Serrinha a fonte do recurso (própria, teto MAC ou emenda) para registrar no Relatório de Gestão.",
+    "Lembrar a Regulação de Serrinha de divulgar o número (75) 3512-5197 e o início da retirada de documentos em 04/01/2027."
+   ]
+  },
+  "imagens": [
+   "data/img/a26e81f9e3c4.jpg"
+  ],
+  "coletado": "2027-01-01"
+ },
+ {
+  "id": "do-ubata-5477-lei-354-loa-2027-2026-12-31",
+  "fonte": "do-ubata",
+  "data": "2026-12-31",
+  "tipo": "Lei",
+  "numero": "Lei Municipal nº 354/2026",
+  "orgao": "Prefeitura de Ubatã",
+  "titulo": "Ubatã sanciona o orçamento de 2027 com veto parcial: R$ 119.912.983,54, dos quais R$ 25.623.543,82 para a Saúde",
+  "tema": "Financiamento",
+  "assunto": "Legislação",
+  "municipios": [
+   "Ubatã"
+  ],
+  "prazo": "",
+  "resumo": "A Lei nº 354/2026 (30/12/2026) estima a receita e fixa a despesa de Ubatã para 2027 em R$ 119.912.983,54. A Secretaria de Saúde recebe R$ 25.623.543,82 (21,4% do total). O prefeito vetou a regra que limitava em 10% as suplementações por anulação e o aumento da Câmara.",
+  "pontos": [
+   "Receita e despesa de 2027: R$ 119.912.983,54 (Orçamento Fiscal R$ 90.958.907,36; Seguridade Social R$ 28.954.076,18).",
+   "Saúde (função 10): R$ 25.623.543,82, que é 21,4% do total. Educação: R$ 45.144.614,30. Assistência Social: R$ 3.330.532,36 na função.",
+   "Transferências correntes previstas: R$ 114.822.021,09; operações de crédito: R$ 5.493.112,73.",
+   "Art. 7º: o Executivo pode abrir créditos suplementares por superávit, excesso de arrecadação, operações de crédito, convênios e transferências fundo a fundo da União e do Estado, e reserva de contingência.",
+   "Veto à alínea 'c' do art. 7º (Emenda 004/2026), que limitava a 10% (R$ 11.991.298,35) as suplementações por anulação de dotações. Em 2026 os tetos foram 37% (Lei 351) e 42% (Lei 353).",
+   "Veto à Emenda 006/2026, que elevava a Câmara de R$ 4.374.749,00 para R$ 4.975.728,00 (+ R$ 600.979,00) sem indicar de onde sairia o dinheiro.",
+   "Sem a alínea 'c', o texto não diz quanto o prefeito pode remanejar por anulação; o veto segue para a Câmara.",
+   "Vigência: 1º de janeiro a 31 de dezembro de 2027."
+  ],
+  "impacto": "Define o teto da despesa de saúde de Ubatã em 2027 e a margem para remanejar dotações da Saúde por decreto.",
+  "altera": "Leis municipais nº 351/2026 e nº 353/2026 (limites de suplementação em 2026); LDO 2027 (Lei nº 352/2026).",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "LEI MUNICIPAL Nº 354/2026, DE 30 DE DEZEMBRO DE 2026"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Estima a Receita e fixa a Despesa do orçamento anual do Município de Ubatã, para o exercício financeiro de 2027, e dá outras providências. O Prefeito de Ubatã sanciona, com vetos parciais, a lei aprovada pela Câmara Municipal."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 1º. Esta Lei estima a Receita e fixa a Despesa do orçamento anual para 2027, compreendendo o Orçamento Fiscal (Legislativo e Executivo, fundos, órgãos e entidades) e o Orçamento da Seguridade Social (saúde, previdência e assistência social). Valores a preços de julho de 2026."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 2º. A Receita Total é estimada em R$ 119.912.983,54."
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "Receita",
+     "Valor (R$)"
+    ],
+    "linhas": [
+     [
+      "Receitas correntes",
+      "121.733.522,50"
+     ],
+     [
+      "Impostos, taxas e contribuições de melhoria",
+      "5.462.333,17"
+     ],
+     [
+      "Contribuições",
+      "439.721,34"
+     ],
+     [
+      "Receita patrimonial",
+      "985.277,19"
+     ],
+     [
+      "Transferências correntes",
+      "114.822.021,09"
+     ],
+     [
+      "Outras receitas correntes",
+      "24.169,71"
+     ],
+     [
+      "Receitas de capital",
+      "9.612.947,27"
+     ],
+     [
+      "Operações de crédito",
+      "5.493.112,73"
+     ],
+     [
+      "Transferências de capital",
+      "4.119.834,54"
+     ],
+     [
+      "Deduções das receitas",
+      "-11.433.486,23"
+     ],
+     [
+      "Receita total",
+      "119.912.983,54"
+     ]
+    ]
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 5º. A Despesa Total, igual à Receita, é fixada em R$ 119.912.983,54: Orçamento Fiscal R$ 90.958.907,36 e Orçamento da Seguridade Social R$ 28.954.076,18."
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "Órgão",
+     "Despesa fixada (R$)"
+    ],
+    "linhas": [
+     [
+      "Câmara Municipal",
+      "4.374.749,00"
+     ],
+     [
+      "Gabinete do Prefeito",
+      "2.185.000,00"
+     ],
+     [
+      "Secretaria de Administração",
+      "8.053.327,11"
+     ],
+     [
+      "Secretaria de Finanças",
+      "1.975.357,47"
+     ],
+     [
+      "Secretaria de Planejamento",
+      "713.000,00"
+     ],
+     [
+      "Meio Ambiente e Recursos Hídricos",
+      "622.849,00"
+     ],
+     [
+      "Cultura, Desporto e Lazer",
+      "1.553.769,48"
+     ],
+     [
+      "Agricultura e Desenvolvimento Rural",
+      "591.000,00"
+     ],
+     [
+      "Infraestrutura e Serviços Públicos",
+      "17.557.850,21"
+     ],
+     [
+      "Controladoria Geral",
+      "332.000,00"
+     ],
+     [
+      "Procuradoria Geral",
+      "417.000,00"
+     ],
+     [
+      "Assistência Social",
+      "3.409.532,36"
+     ],
+     [
+      "Secretaria de Saúde",
+      "25.623.543,82"
+     ],
+     [
+      "Secretaria de Educação",
+      "45.144.614,30"
+     ],
+     [
+      "Operações especiais",
+      "4.712.189,92"
+     ],
+     [
+      "Reserva de contingência",
+      "2.647.200,87"
+     ],
+     [
+      "Total",
+      "119.912.983,54"
+     ]
+    ]
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "Função",
+     "Despesa fixada (R$)"
+    ],
+    "linhas": [
+     [
+      "10 Saúde",
+      "25.623.543,82"
+     ],
+     [
+      "12 Educação",
+      "45.144.614,30"
+     ],
+     [
+      "08 Assistência social",
+      "3.330.532,36"
+     ],
+     [
+      "04 Administração",
+      "18.161.684,58"
+     ],
+     [
+      "15 Urbanismo",
+      "13.998.850,21"
+     ],
+     [
+      "28 Encargos especiais",
+      "4.712.189,92"
+     ],
+     [
+      "99 Reserva de contingência",
+      "2.647.200,87"
+     ]
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Por categoria econômica: despesas correntes R$ 98.760.092,55 (pessoal e encargos R$ 53.118.427,11; outras despesas correntes R$ 45.621.665,44; juros R$ 20.000,00); despesas de capital R$ 18.505.690,12 (investimentos R$ 14.475.690,12; amortização da dívida R$ 4.030.000,00); reserva de contingência R$ 2.647.200,87."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 7º. O Executivo fica autorizado a abrir créditos suplementares: a) por superávit financeiro; b) por excesso de arrecadação; c) VETADO; d) com recursos de operações de crédito, até o limite autorizado em lei; e) com transferências da União e do Estado por convênios, contratos ou instrumentos congêneres, inclusive fundo a fundo; f) à conta da reserva de contingência, nos termos da LDO."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 10. É vedada despesa com recursos do Tesouro Municipal acima dos valores fixados nas programações bimestrais."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 11. Reservas para emendas impositivas não destinadas a projeto ou atividade até setembro seguem os parâmetros da Reserva de Contingência (art. 44, parágrafo único, da LDO 2027)."
+   },
+   {
+    "tipo": "artigo",
+    "texto": "Art. 12. Esta Lei vigorará de 1º de janeiro a 31 de dezembro de 2027."
+   },
+   {
+    "tipo": "assinatura",
+    "texto": "Gabinete do Prefeito, 30/12/2026. Vinicius do Vale de Souza, Prefeito Municipal."
+   },
+   {
+    "tipo": "titulo",
+    "texto": "MENSAGEM DE VETO PARCIAL Nº 001/2026 (Projeto de Lei do Executivo nº 008/2026)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Veto parcial, integral, às Emendas Modificativas nº 004/2026 (contrariedade ao interesse público) e nº 006/2026 (inconstitucionalidade e contrariedade ao interesse público)."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Emenda 004/2026: limitava a 10% da despesa fixada (R$ 11.991.298,35) as suplementações por anulação. O prefeito lembra que a Lei nº 351, de 13/11/2026, autorizou 37% e a Lei nº 353, de 18/12/2026, elevou o teto global a 42%, e vê risco de rigidez excessiva. Diz que eventual autorização será proposta própria, com limite fundamentado, e que o texto original não se restabelece automaticamente."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Emenda 006/2026: elevava o orçamento da Câmara de R$ 4.374.749,00 para R$ 4.975.728,00 (+ R$ 600.979,00) sem indicar as dotações a anular, o que a Constituição e a LDO (Lei nº 352/2026, art. 41) exigem. Sem compensação, a despesa iria a R$ 120.513.962,54 e não se poderia verificar a preservação dos mínimos de saúde e educação. O limite estimado do Legislativo no demonstrativo era R$ 4.849.876,13; a emenda o superava em R$ 125.851,87."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Diário Oficial de Ubatã, edição nº 5477 (PDF)",
+    "url": "https://sai.io.org.br/Handler.ashx?f=diario&query=5477&c=795&m=0"
+   }
+  ],
+  "link": "https://sai.io.org.br/Handler.ashx?f=diario&query=5477&c=795&m=0",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Despesa total de 2027: R$ 119.912.983,54. Saúde: R$ 25.623.543,82 (21,4%). A Câmara fica com R$ 4.374.749,00 (a emenda de + R$ 600.979,00 foi vetada).",
+   "afetados": "Secretaria e Fundo Municipal de Saúde de Ubatã, gestores e equipes; Câmara Municipal, que decide sobre o veto.",
+   "riscos": "Sem a alínea 'c', falta teto claro para remanejar dotações por anulação: a Câmara pode derrubar o veto e reabrir o limite de 10%, o que travaria remanejamentos da Saúde. Conferir se os 15% mínimos em saúde estão cobertos com receita própria.",
+   "acoes": [
+    "Conferir nos anexos da LOA se as ações da Saúde (atenção primária, média complexidade, vigilância) têm dotação e fonte (SUS) compatíveis com o PPA e a LDO 2027.",
+    "Acompanhar a votação do veto na Câmara de Ubatã em 2027 e o limite final de suplementação por anulação.",
+    "Checar o cálculo do percentual mínimo de saúde (15% das receitas de impostos) na LOA."
+   ]
+  },
+  "imagens": [],
+  "coletado": "2027-01-01"
+ },
+ {
+  "id": "do-itirucu-5131-decretos-264-266-saude-2026-12-31",
+  "fonte": "do-itirucu",
+  "data": "2026-12-31",
+  "tipo": "Decreto",
+  "numero": "Decretos nº 263 a 269/2026",
+  "orgao": "Prefeitura de Itiruçu",
+  "titulo": "Itiruçu: decreto 264 reforça a Atenção Primária com R$ 18.450,02 tirados da Média e Alta Complexidade; decreto 266 tira R$ 5.937,66 da Saúde",
+  "tema": "Financiamento",
+  "assunto": "Legislação",
+  "municipios": [
+   "Itiruçu"
+  ],
+  "prazo": "",
+  "resumo": "O Diário Oficial de Itiruçu nº 5131 (31/12/2026) publica os decretos 263 a 269. Dois mexem no Fundo Municipal de Saúde: o nº 264 remaneja R$ 18.450,02 da Média e Alta Complexidade para a Atenção Primária e demais programas; o nº 266 anula R$ 5.937,66 de dotações da Saúde.",
+  "pontos": [
+   "Decreto 264 (28/12): crédito de R$ 46.259,83 por anulação. O Fundo de Saúde recebe R$ 18.450,02: Atenção Primária R$ 11.232,02 (material de consumo) e demais programas R$ 7.218,00 (material R$ 1.207,20; serviços R$ 6.010,80), fonte 600.",
+   "Decreto 264: a Saúde anula R$ 18.450,02 da Média e Alta Complexidade (material R$ 7.380,01; serviços R$ 11.070,01) e R$ 108,39 de despesas de exercícios anteriores.",
+   "Decreto 266 (30/12): R$ 12.136,79 para Finanças e Assistência Social; a Saúde cede R$ 5.937,66 (gestão R$ 2.375,73; Atenção Primária R$ 3.561,93, com obrigações patronais e material).",
+   "Decretos 263, 265, 267 e 268: Obras e Educação (excesso de arrecadação e anulação), sem Saúde.",
+   "Decreto 269: normas para alteração do Quadro de Detalhamento da Despesa (QDD)."
+  ],
+  "impacto": "Pequeno remanejamento dentro da Saúde de Itiruçu, no fechamento do ano, com recurso do SUS (fonte 600).",
+  "altera": "Lei Municipal nº 369/2025 (autoriza os créditos); Lei nº 360/2025 (LDO).",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "DECRETOS Nº 263 A 269/2026 (Diário Oficial de Itiruçu, edição 5131, 31/12/2026)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os decretos abrem créditos com base na Lei Municipal nº 369/2025, assinados pelo prefeito Ubiratan Moraes da Silva."
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "Decreto",
+     "Data",
+     "Tipo",
+     "Valor (R$)",
+     "Saúde"
+    ],
+    "linhas": [
+     [
+      "263",
+      "28/12",
+      "Excesso de arrecadação",
+      "41.858,58",
+      "Não (Obras)"
+     ],
+     [
+      "264",
+      "28/12",
+      "Anulação de dotação",
+      "46.259,83",
+      "Recebe 18.450,02; cede 18.558,41"
+     ],
+     [
+      "265",
+      "29/12",
+      "Crédito suplementar",
+      "75.798,87",
+      "Não (Educação)"
+     ],
+     [
+      "266",
+      "30/12",
+      "Anulação de dotação",
+      "12.136,79",
+      "Cede 5.937,66"
+     ],
+     [
+      "267",
+      "30/12",
+      "Excesso de arrecadação",
+      "188.510,23",
+      "Não (Educação)"
+     ],
+     [
+      "268",
+      "30/12",
+      "Excesso de arrecadação",
+      "154.980,40",
+      "Não (Educação)"
+     ],
+     [
+      "269",
+      "30/12",
+      "Normas para o QDD",
+      "não informado",
+      "Não"
+     ]
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Decreto 264: suplementa Administração (R$ 108,39), Fundo Municipal de Saúde (R$ 18.450,02) e Fundo de Educação (R$ 27.701,42). Anula dotações do Fundo de Saúde (R$ 18.558,41) e do Fundo de Educação."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Decreto 266: suplementa Finanças (R$ 8.136,79) e Assistência Social (R$ 4.000,00). Anula R$ 900,00 de Finanças, R$ 5.937,66 do Fundo de Saúde, R$ 4.000,00 da Assistência Social e R$ 1.299,13 da Educação."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Diário Oficial de Itiruçu, edição nº 5131 (PDF)",
+    "url": "https://sai.io.org.br/Handler.ashx?f=diario&query=5131&c=399&m=0"
+   }
+  ],
+  "link": "https://sai.io.org.br/Handler.ashx?f=diario&query=5131&c=399&m=0",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Saúde: + R$ 18.450,02 (decreto 264, dentro da própria Saúde) e - R$ 5.937,66 (decreto 266). Movimento líquido pequeno.",
+   "afetados": "Fundo Municipal de Saúde de Itiruçu, Atenção Primária e Média e Alta Complexidade.",
+   "riscos": "Tirar da Média e Alta Complexidade (fonte SUS 600) para pagar material da Atenção Primária pode deixar faltar dotação para serviços de terceiros em janeiro.",
+   "acoes": [
+    "Conferir se a Média e Alta Complexidade de Itiruçu ficou com saldo para janeiro após o decreto 264.",
+    "Confirmar que o remanejamento manteve a fonte 600 e cabe na aplicação mínima em saúde."
+   ]
+  },
+  "imagens": [],
+  "coletado": "2027-01-01"
+ },
+ {
+  "id": "do-itacare-5980-plano-anual-contratacoes-2027-2026-12-30",
+  "fonte": "do-itacare",
+  "data": "2026-12-30",
+  "tipo": "Publicação",
+  "numero": "Plano Anual de Contratações 2027",
+  "orgao": "Prefeitura de Itacaré",
+  "titulo": "Itacaré publica o Plano Anual de Contratações 2027: a Saúde pede cerca de R$ 40,5 milhões em 15 demandas, com R$ 23,3 milhões para médicos PJ",
+  "tema": "Gestão",
+  "assunto": "Notícias",
+  "municipios": [
+   "Itacaré"
+  ],
+  "prazo": "",
+  "resumo": "O Diário Oficial de Itacaré nº 5980 (30/12/2026) traz o Plano Anual de Contratações de 2027. A Secretaria de Saúde lista 15 demandas, somando cerca de R$ 40,5 milhões. Os maiores itens são médicos e profissionais PJ (R$ 23.319.635,00) e medicamentos (R$ 7.438.775,70).",
+  "pontos": [
+   "Secretaria de Saúde: 15 demandas, cerca de R$ 40,5 milhões (soma das estimativas lidas no PDF; confira no original).",
+   "Médicos e profissionais PJ: R$ 23.319.635,00.",
+   "Medicamentos: R$ 7.438.775,70. Material de penso: R$ 2.984.771,70. Material gráfico (várias secretarias): R$ 1.971.665,62.",
+   "Resíduos de saúde (coleta, transporte e destinação): R$ 2.059.200,00. Manutenção de equipamentos: R$ 909.000,00.",
+   "Equipes multiprofissionais: R$ 420.044,40. Clínica veterinária: R$ 469.293,30. Insumos laboratoriais: R$ 292.000,80.",
+   "Consultoria em gestão financeira: R$ 259.200,00. Locação de veículos com condutor: R$ 300.000,00. Casa de apoio em Salvador: R$ 62.634,00. Software de laboratório: R$ 20.800,00.",
+   "Tablets para agentes comunitários e exames de Holter: valor não lido no PDF (não informado).",
+   "O plano completo tem 117 demandas de todas as secretarias (cerca de R$ 137 milhões em estimativas)."
+  ],
+  "impacto": "Mostra o que a Saúde de Itacaré pretende comprar e contratar em 2027 e quanto de recurso precisará, principalmente com pessoal PJ e medicamentos.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "PLANO ANUAL DE CONTRATAÇÕES 2027 - ITACARÉ (Diário Oficial nº 5980, 30/12/2026)"
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "O plano lista, para cada demanda: secretaria, tipo (serviço ou aquisição), objeto, justificativa, estimativa de gastos, data desejada, modalidade, prioridade e se há renovação de contrato. Abaixo, as demandas da Secretaria de Saúde lidas no PDF."
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "Nº",
+     "Objeto (Saúde)",
+     "Estimativa (R$)"
+    ],
+    "linhas": [
+     [
+      "7",
+      "Material gráfico para várias secretarias",
+      "1.971.665,62"
+     ],
+     [
+      "12",
+      "Tablets para agentes comunitários de saúde",
+      "não informado"
+     ],
+     [
+      "18",
+      "Medicamentos para as unidades de saúde",
+      "7.438.775,70"
+     ],
+     [
+      "23",
+      "Material de penso diversos",
+      "2.984.771,70"
+     ],
+     [
+      "26",
+      "Insumos laboratoriais",
+      "292.000,80"
+     ],
+     [
+      "33",
+      "Clínica veterinária (procedimentos)",
+      "469.293,30"
+     ],
+     [
+      "42",
+      "Profissionais liberais para equipes multiprofissionais",
+      "420.044,40"
+     ],
+     [
+      "57",
+      "Profissionais habilitados como pessoa jurídica (serviços médicos)",
+      "23.319.635,00"
+     ],
+     [
+      "67",
+      "Consultoria em gestão e gerenciamento financeiro",
+      "259.200,00"
+     ],
+     [
+      "69",
+      "Credenciamento de MEI: locação de veículos com condutor",
+      "300.000,00"
+     ],
+     [
+      "86",
+      "Manutenção preventiva e corretiva de equipamentos",
+      "909.000,00"
+     ],
+     [
+      "88",
+      "Coleta, transporte, tratamento e destinação de resíduos de saúde",
+      "2.059.200,00"
+     ],
+     [
+      "91",
+      "Software para laboratório de análises clínicas",
+      "20.800,00"
+     ],
+     [
+      "93",
+      "Diárias em casa de apoio em Salvador para pacientes",
+      "62.634,00"
+     ],
+     [
+      "116",
+      "Exames de Holter 24 horas e monitorização",
+      "não informado"
+     ]
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Observação: o item 7 (material gráfico) atende várias secretarias e está lançado na Saúde. Os valores vêm da leitura automática do PDF e devem ser conferidos no original."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Diário Oficial de Itacaré, edição nº 5980 (PDF)",
+    "url": "https://sai.io.org.br/Handler.ashx?f=diario&query=5980&c=355&m=0"
+   }
+  ],
+  "link": "https://sai.io.org.br/Handler.ashx?f=diario&query=5980&c=355&m=0",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Cerca de R$ 40,5 milhões de estimativa para a Saúde em 2027; R$ 23.319.635,00 só em médicos PJ.",
+   "afetados": "Secretaria de Saúde de Itacaré, fornecedores e profissionais PJ; o Fundo Municipal de Saúde.",
+   "riscos": "Estimativas altas para pessoal PJ podem pressionar o limite de gasto com pessoal. Contratações só valem se a LOA 2027 tiver dotação.",
+   "acoes": [
+    "Comparar as estimativas da Saúde com a LOA 2027 de Itacaré e com o teto de pessoal.",
+    "Acompanhar os processos de médicos PJ e de medicamentos nos próximos diários."
+   ]
+  },
+  "imagens": [],
+  "coletado": "2027-01-01"
+ },
+ {
+  "id": "do-serrapreta-2026-12-30-contratos-medicamentos-cajiense",
+  "fonte": "do-serrapreta",
+  "data": "2026-12-30",
+  "tipo": "Publicação",
+  "numero": "Contratos nº 682/2026 e 683/2026 (pregões 009/2024 e 013/2025)",
+  "orgao": "Prefeitura de Serra Preta",
+  "titulo": "Serra Preta contrata medicamentos e insumos da Cajiense Distribuidora Farmacêutica por R$ 392.252,98 (dois contratos)",
+  "tema": "Gestão",
+  "assunto": "Notícias",
+  "municipios": [
+   "Serra Preta"
+  ],
+  "prazo": "",
+  "resumo": "A edição nº 465 do diário de Serra Preta (30/12/2026) publica dois extratos de contrato com a Cajiense Distribuidora Farmacêutica: R$ 152.350,41 (medicamentos, pregão 009/2024) e R$ 239.902,57 (medicamentos, materiais e insumos, pregão 013/2025), ambos só até 31/12/2026.",
+  "pontos": [
+   "Contrato 682/2026 (pregão 009/2024): medicamentos, R$ 152.350,41, vigência de 15/12 a 31/12/2026, Secretaria de Saúde, ação 2034, fonte 16000000.",
+   "Contrato 683/2026 (pregão 013/2025): medicamentos, materiais e insumos, R$ 239.902,57, vigência de 17/12 a 31/12/2026, Fundo Municipal de Saúde, ação 2034, fonte 16000000.",
+   "Total dos dois: R$ 392.252,98, com vigência de só 15 a 17 dias, no fim do exercício.",
+   "A mesma página traz o credenciamento 018/2026 de manutenção de ar-condicionado para várias secretarias (R$ 32.966,72, de 17/12/2026 a 31/12/2027, inclui Saúde) e um termo aditivo de obra (sem Saúde)."
+  ],
+  "impacto": "Garante a reposição de medicamentos da rede de Serra Preta até o fim do ano; depois de 31/12 será preciso nova contratação ou prorrogação.",
+  "altera": "",
+  "integra": [
+   {
+    "tipo": "titulo",
+    "texto": "DIÁRIO OFICIAL DE SERRA PRETA, EDIÇÃO Nº 465 (30/12/2026): EXTRATOS DE CONTRATO"
+   },
+   {
+    "tipo": "tabela",
+    "cabecalho": [
+     "Contrato",
+     "Origem",
+     "Objeto",
+     "Vigência",
+     "Valor (R$)",
+     "Dotação"
+    ],
+    "linhas": [
+     [
+      "PE-682-2026",
+      "Pregão eletrônico SRP 009/2024, processo 211/2024",
+      "Aquisição de medicamentos para a Secretaria Municipal de Saúde",
+      "15/12/2026 a 31/12/2026",
+      "152.350,41",
+      "06.06 Secretaria de Saúde, ação 2034, fonte 16000000, 33.90.30"
+     ],
+     [
+      "683/2026",
+      "Pregão eletrônico SRP 013/2025",
+      "Aquisição de medicamentos, materiais e insumos para a Secretaria de Saúde",
+      "17/12/2026 a 31/12/2026",
+      "239.902,57",
+      "06.06 Fundo Municipal de Saúde, ação 2034, fonte 16000000, 33.90.30"
+     ]
+    ]
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Contratada nos dois casos: Cajiense Distribuidora Farmacêutica Ltda. (CNPJ 01.333.682/0001-17). Fundamentação: Lei Federal nº 14.133/2021. Assinatura: Franklin Leite da Silva, prefeito."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Na mesma edição: extrato do contrato CR-683/2026, credenciamento 018/2026 (Wender Santana Ferreira, manutenção de ar-condicionado sob demanda, R$ 32.966,72, de 17/12/2026 a 31/12/2027, com dotações de Administração, Educação, Saúde e Assistência Social) e V termo aditivo de prazo (oito meses) ao contrato 203/2024 (ASCN Construtora)."
+   }
+  ],
+  "anexos": [
+   {
+    "nome": "Diário de Serra Preta, 30/12/2026, extratos de contrato (PDF)",
+    "url": "https://pmserrapreta.transparenciaoficialba.com/arquivos/publicacoes/2026/PM_SERRA_PRETA_30_12_26_07.pdf"
+   }
+  ],
+  "link": "https://pmserrapreta.transparenciaoficialba.com/arquivos/publicacoes/2026/PM_SERRA_PRETA_30_12_26_07.pdf",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "R$ 392.252,98 em medicamentos e insumos (R$ 152.350,41 + R$ 239.902,57), fonte 16000000.",
+   "afetados": "Secretaria e Fundo Municipal de Saúde, farmácia e unidades de Serra Preta.",
+   "riscos": "Vigência termina em 31/12/2026: sem nova contratação em janeiro, pode faltar medicamento. Confira se o pagamento cabe no empenho de 2026.",
+   "acoes": [
+    "Perguntar a Serra Preta se a ata dos pregões 009/2024 e 013/2025 segue vigente em 2027 e quem abastece a farmácia em janeiro.",
+    "Conferir o empenho dos dois contratos antes do fechamento de 2026."
+   ]
+  },
+  "imagens": [],
+  "coletado": "2027-01-01"
  }
 ]
