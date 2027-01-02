@@ -1,5 +1,252 @@
 [
  {
+  "coletado": "2027-01-02",
+  "numero": "",
+  "prazo": "",
+  "altera": "",
+  "municipios": [],
+  "anexos": [],
+  "imagens": [],
+  "id": "ms-sanitaristas-9-mil-registros-2027-01-02",
+  "fonte": "ms",
+  "data": "2027-01-02",
+  "tipo": "Notícia",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Brasil passa de 9 mil registros profissionais de sanitaristas",
+  "tema": "Gestão de pessoas",
+  "assunto": "Notícias",
+  "resumo": "O Brasil chegou a 9.037 registros de sanitaristas deferidos ou homologados em 2026. O Sistema de Registro Profissional do Ministério da Saúde (SIRP-MS) recebeu 15.813 solicitações até 22 de dezembro.",
+  "pontos": [
+   "9.037 registros deferidos ou homologados em 2026.",
+   "15.813 solicitações recebidas até 22/12/2026.",
+   "Nordeste tem 5.064 solicitações; Sudeste, 5.668.",
+   "Especialização é o critério de 49,4% dos pedidos; mestrado ou doutorado, 20,3%."
+  ],
+  "impacto": "Sem efeito direto nos municípios atendidos. Serve de referência para equipes de gestão e vigilância que queiram o registro de sanitarista.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Brasil chegou a 9.037 registros profissionais de sanitaristas deferidos ou homologados em 2026. Ao todo, 15.813 solicitações foram recebidas pelo SIRP-MS até 22 de dezembro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Os dados saem no Dia do Sanitarista (2 de janeiro). Entre os solicitantes, 65,5% são mulheres e 46% se declaram pretos ou pardos. A média de idade é de 40,6 anos."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Distribuição regional das solicitações: Sudeste 5.668; Nordeste 5.064; Centro-Oeste 2.009; Sul 1.806; Norte 1.266."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Texto completo no link oficial."
+   }
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2027/janeiro/brasil-ultrapassa-9-mil-registros-profissionais-de-sanitaristas",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Não informado. Sem repasse ou valor para municípios.",
+   "afetados": "Profissionais de gestão, vigilância e planejamento em saúde.",
+   "riscos": "Nenhum risco identificado.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "coletado": "2027-01-02",
+  "numero": "",
+  "prazo": "",
+  "altera": "",
+  "municipios": [],
+  "anexos": [],
+  "imagens": [
+   "data/img/173da111a090.jpg"
+  ],
+  "id": "ms-prontuario-esus-navios-marinha-2026-12-31",
+  "fonte": "ms",
+  "data": "2026-12-31",
+  "tipo": "Notícia",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Prontuário eletrônico e-SUS APS chega a navios de assistência da Marinha",
+  "tema": "Sistemas de informação",
+  "assunto": "Notícias",
+  "resumo": "Dois Navios de Assistência Hospitalar da Marinha já usam o prontuário eletrônico e-SUS APS, o mesmo das UBS. Os registros das populações ribeirinhas da Amazônia Legal passam a ficar numa base única.",
+  "pontos": [
+   "NAsH Soares de Meirelles (Manaus, AM) começou em agosto.",
+   "NAsH Anna Nery (Belém, PA) entrou no fim de dezembro.",
+   "20 profissionais treinados em dois dias, na Ilha de Cotijuba (PA).",
+   "Histórico do paciente acessível em qualquer território."
+  ],
+  "impacto": "Sem efeito direto nos municípios atendidos, que não estão na Amazônia Legal. Mostra a direção do e-SUS APS como prontuário único.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "O Ministério da Saúde iniciou parceria com os Navios de Assistência Hospitalar (NAsH) da Marinha do Brasil. Duas embarcações já usam o e-SUS APS."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Segundo a secretária de Atenção Primária, os registros ficam unificados numa base: o histórico da pessoa pode ser acessado por profissionais de qualquer território."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Texto completo no link oficial."
+   }
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/saude-amplia-uso-do-prontuario-eletronico-das-ubs-em-navios-da-marinha-e-fortalece-cuidado-com-populacoes-ribeirinhas",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Não informado.",
+   "afetados": "Populações ribeirinhas da Amazônia Legal; equipes de APS em geral, como referência.",
+   "riscos": "Nenhum risco para os municípios atendidos.",
+   "acoes": [
+    "Só para conhecimento."
+   ]
+  }
+ },
+ {
+  "coletado": "2027-01-02",
+  "numero": "",
+  "prazo": "",
+  "altera": "",
+  "municipios": [],
+  "anexos": [],
+  "imagens": [
+   "data/img/273681ddcaa4.jpg"
+  ],
+  "id": "ms-forca-nacional-sus-rio-calor-2026-12-31",
+  "fonte": "ms",
+  "data": "2026-12-31",
+  "tipo": "Notícia",
+  "orgao": "Ministério da Saúde",
+  "titulo": "Força Nacional do SUS apoia o Rio de Janeiro no calor extremo",
+  "tema": "Vigilância",
+  "assunto": "Notícias",
+  "resumo": "A Força Nacional do SUS começou ação no Rio de Janeiro contra os efeitos do calor extremo. Foram enviados 30 mil insumos de hidratação. As equipes visitam serviços de saúde de São Gonçalo, Duque de Caxias, Nova Iguaçu e Niterói.",
+  "pontos": [
+   "Reunião com municípios do RJ em 30/12/2026.",
+   "30 mil insumos de hidratação enviados.",
+   "Guia do Ministério sobre calor extremo orienta casos graves e estoque de soros e medicamentos.",
+   "RJ teve alta de mais de 30% nas internações por calor em 2026."
+  ],
+  "impacto": "Sem ação direta na Bahia. O Guia sobre calor extremo serve de base para a rede dos municípios atendidos, que estão em alerta de onda de calor.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Acionada pelo Ministério da Saúde, a base descentralizada da Força Nacional do SUS fez em 30/12 a primeira reunião com os municípios do Rio de Janeiro."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Foram enviados 30 mil insumos de hidratação. As equipes visitam os serviços de São Gonçalo, Duque de Caxias, Nova Iguaçu e Niterói."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Texto completo no link oficial."
+   }
+  ],
+  "link": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/forca-nacional-do-sus-inicia-acao-no-rio-de-janeiro-para-reforcar-a-resposta-da-rede-de-saude-ao-calor-extremo",
+  "analise": {
+   "nivel": "Baixo",
+   "financeiro": "Não informado.",
+   "afetados": "Rede de saúde do RJ. Na Bahia, o Guia de calor extremo é referência.",
+   "riscos": "Onda de calor na Bahia (alerta vermelho até 2/1) pode elevar a demanda nas unidades.",
+   "acoes": [
+    "Rever o Guia de calor extremo do Ministério com as equipes das UBS e UPAs."
+   ]
+  }
+ },
+ {
+  "coletado": "2027-01-02",
+  "numero": "",
+  "prazo": "",
+  "altera": "",
+  "municipios": [
+   "Ilhéus"
+  ],
+  "anexos": [],
+  "imagens": [],
+  "id": "noticias-municipios-ilheus-alerta-mpox-2026-12-28",
+  "fonte": "noticias-municipios",
+  "data": "2026-12-28",
+  "tipo": "Notícia",
+  "orgao": "Ilhéus Eventos",
+  "titulo": "Ilhéus reforça alerta sobre mpox com aumento de casos na Bahia",
+  "tema": "Vigilância",
+  "assunto": "Notícias",
+  "resumo": "Notícia do site Ilhéus Eventos informa que Ilhéus reforça o alerta sobre mpox diante do aumento de casos na Bahia. Texto completo não disponível: só o título veio pelo Google Notícias.",
+  "pontos": [
+   "Ilhéus reforça o alerta sobre mpox.",
+   "Aumento de casos na Bahia.",
+   "Bahia recebeu doses de vacina contra mpox (ver ficha da Sesab)."
+  ],
+  "impacto": "Ilhéus é município atendido. Vale conferir a orientação da vigilância local e a chegada das doses de vacina.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Título: Ilhéus reforça alerta sobre Mpox diante do aumento de casos na Bahia. Fonte: Ilhéus Eventos, 28/12/2026."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Texto completo não disponível: o endereço original da notícia não pôde ser resolvido."
+   }
+  ],
+  "link": "https://ilheuseventos.com.br",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Não informado.",
+   "afetados": "Vigilância e rede de saúde de Ilhéus; população em geral.",
+   "riscos": "Aumento de casos na Bahia; risco de pressão sobre a rede.",
+   "acoes": [
+    "Confirmar com a Secretaria de Saúde de Ilhéus a situação e o plano de vacinação."
+   ]
+  }
+ },
+ {
+  "coletado": "2027-01-02",
+  "numero": "",
+  "prazo": "",
+  "altera": "",
+  "municipios": [
+   "Serrinha"
+  ],
+  "anexos": [],
+  "imagens": [],
+  "id": "noticias-municipios-serrinha-concurso-180-vagas-2026-12-30",
+  "fonte": "noticias-municipios",
+  "data": "2026-12-30",
+  "tipo": "Notícia",
+  "orgao": "Site GLP4",
+  "titulo": "Concurso de Serrinha: 180 vagas imediatas e 106 de cadastro reserva; inscrições em janeiro",
+  "tema": "Gestão de pessoas",
+  "assunto": "Notícias",
+  "resumo": "Site GLP4 e Imprensa 24h noticiam concurso de Serrinha com 180 vagas imediatas e 106 de cadastro reserva, com inscrições em janeiro. Texto completo não disponível; não foi possível confirmar quantas vagas são da saúde.",
+  "pontos": [
+   "180 vagas imediatas e 106 de cadastro reserva.",
+   "Inscrições em janeiro de 2027 (data exata não informada).",
+   "Vagas da saúde: não informado."
+  ],
+  "impacto": "Serrinha é município atendido. Se houver vagas de saúde, muda a folha de pessoal e o prazo de inscrições interessa à gestão.",
+  "integra": [
+   {
+    "tipo": "paragrafo",
+    "texto": "Título: Concurso de Serrinha (BA) tem 180 vagas imediatas e 106 para cadastro reserva; inscrições em janeiro. Fonte: Site GLP4, 30/12/2026."
+   },
+   {
+    "tipo": "paragrafo",
+    "texto": "Texto completo não disponível: o endereço original da notícia não pôde ser resolvido."
+   }
+  ],
+  "link": "https://glp4.com",
+  "analise": {
+   "nivel": "Alto",
+   "financeiro": "Não informado. Impacto na folha de pessoal não informado.",
+   "afetados": "Secretaria de Saúde e RH de Serrinha; candidatos.",
+   "riscos": "Prazo de inscrição em janeiro sem data confirmada.",
+   "acoes": [
+    "Achar o edital oficial e ver se há vagas de saúde e a data de inscrição."
+   ]
+  }
+ },
+ {
   "id": "dou-12982-gm",
   "fonte": "legis",
   "data": "2026-12-30",

@@ -1,5 +1,54 @@
 [
  {
+  "data": "2027-01-02",
+  "hora": "10:30",
+  "conferidas": 17,
+  "status": {
+   "legis": "sem novidade",
+   "ms": "ok",
+   "fns": "sem novidade",
+   "conasems": "sem novidade",
+   "cosemsba": "sem novidade",
+   "sesab": "sem novidade",
+   "cib": "sem novidade",
+   "ig": "sem novidade",
+   "do-itirucu": "sem novidade",
+   "do-ubata": "sem novidade",
+   "do-itacare": "sem novidade",
+   "do-urucuca": "sem novidade",
+   "do-sspasse": "sem novidade",
+   "do-serrinha": "falhou",
+   "do-serrapreta": "sem novidade",
+   "do-buritirama": "sem novidade",
+   "noticias-municipios": "ok"
+  },
+  "analise": "Sábado, sem edição nova do DOU: a última Legislação Diária do CONASEMS continua a de 31/12, já lida. Nenhuma fonte citou município atendido em norma nova. CIB-BA segue sem resolução acima da 359 (a página de 2027 ainda não existe). Os diários de Itiruçu, Ubatã, Itacaré, São Sebastião do Passé e Serra Preta só trouxeram atos já lidos ou sem ligação com saúde (contratos, portaria de educação). Em Ilhéus, um site local noticia reforço do alerta de mpox com aumento de casos na Bahia (texto completo não disponível). Em Serrinha, sites locais noticiam concurso com 180 vagas imediatas e 106 de cadastro reserva, inscrições em janeiro; não se sabe se há vagas de saúde. O diário oficial de Serrinha respondeu 403 e não foi lido. No federal, o MS publicou notícias de baixo impacto (sanitaristas, prontuário nos navios da Marinha, Força Nacional do SUS no Rio). Pode ficar de lado: as notícias do MS.",
+  "acoes": [
+   {
+    "texto": "Achar o edital do concurso de Serrinha: data de inscrição em janeiro e se há vagas de saúde.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Confirmar com a Secretaria de Saúde de Ilhéus o alerta de mpox e a chegada das doses de vacina.",
+    "nivel": "Alto"
+   },
+   {
+    "texto": "Abrir o diário de Serrinha no navegador: o RSS bloqueia leitura automática (403) desde a última coleta.",
+    "nivel": "Médio"
+   },
+   {
+    "texto": "Acompanhar o alerta de onda de calor na Bahia (até 2/1) e o Guia de calor extremo do Ministério da Saúde com as UBS e UPAs.",
+    "nivel": "Médio"
+   }
+  ],
+  "avisos": [
+   "do-serrinha: https://pmserrinhaba.imprensaoficial.org/feed/ respondeu 403 (bloqueio); sem leitura hoje e na coleta anterior.",
+   "Lista de municípios do CC Gestor respondeu normalmente (10 municípios).",
+   "CIB: página de resoluções de 2027 ainda não existe (404); última resolução lida: 359/2026.",
+   "Google Notícias: não foi possível resolver o endereço original das 2 notícias municipais; fichas com o link do site de origem."
+  ]
+ },
+ {
   "data": "2027-01-01",
   "hora": "10:25",
   "conferidas": 17,
